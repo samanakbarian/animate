@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Snabb förhandsvisning: sparar enstaka bildrutor som PNG.
 //   pnpm frames -- 12 47.5 118 --out out/preview --w 1280 --h 720
+//   pnpm frames -- 3 44 --film gryning --w 540 --h 960   (annan film: packages/film-<namn>)
 import { createServer } from 'node:http';
 import { existsSync, mkdirSync, createReadStream, statSync } from 'node:fs';
 import { extname, join, resolve } from 'node:path';
@@ -8,12 +9,13 @@ import { fileURLToPath } from 'node:url';
 
 // Repo-roten; utdata hamnar i out/ där.
 const root = resolve(fileURLToPath(import.meta.url), '../../..');
-const filmDir = join(root, 'packages/film');
 const argv = process.argv.slice(2).filter((a) => a !== '--');
 const opt = (k, d) => {
   const i = argv.indexOf('--' + k);
   return i >= 0 ? argv[i + 1] : d;
 };
+const filmName = opt('film', '');
+const filmDir = join(root, filmName ? `packages/film-${filmName}` : 'packages/film');
 const times = argv.filter((a, i) => !a.startsWith('--') && !(i > 0 && argv[i - 1].startsWith('--'))).map(Number);
 const W = Number(opt('w', 1280)),
   H = Number(opt('h', 720));
@@ -21,7 +23,14 @@ const out = resolve(root, opt('out', 'out/preview'));
 const q = opt('q', 'high');
 mkdirSync(out, { recursive: true });
 const dist = join(filmDir, 'dist');
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff' };
+const MIME = {
+  '.html': 'text/html',
+  '.js': 'text/javascript',
+  '.css': 'text/css',
+  '.woff2': 'font/woff2',
+  '.woff': 'font/woff',
+  '.jpg': 'image/jpeg',
+};
 const server = createServer((req, res) => {
   const url = decodeURIComponent((req.url || '/').split('?')[0]);
   const p = join(dist, url === '/' ? 'index.html' : url);

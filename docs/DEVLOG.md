@@ -5,6 +5,37 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-12 – GRYNING: ny kortfilm och motorn Lumen (provbilder)
+
+**Vad**
+
+- Ny film `packages/film-gryning`: en minut, stående 9:16, från elden till 2026, i 80-talsfilmens gryningsljus.
+  Klipplistan (30 tagningar, texter, källor, faktakontroller) ligger i `src/timeline.ts` och i README.
+- Ny motor `packages/lumen` (ADR 0013): ren WebGL2, en helbildsshader per tagning, övertoningar som vikter,
+  filmpass med halation, blom, darr, flimmer, tonkurva, gradering, korn, damm och vit övertoning.
+- Byggt: eld, arkivfilm (tryckpressen, Prelinger 1959, allmän egendom), skärm med Lean-kod (Riemann) och
+  slutets soluppgång. Övriga tagningar är scenen `utkast` (platshållare).
+- `pnpm frames` tar `--film gryning` för andra filmpaket.
+
+**Varför**
+
+- Grundaren vill ha en lågmäld film i stämning som M83:s Solitude, till TikTok. Musiken läggs på i TikTok
+  (licensierad där), därför har filmen inget ljud.
+
+**Återstår**
+
+- Bygga de 24 utkasttagningarna. Hämta fler arkivklipp (ånglok, Wright, ENIAC, Apollo 11), allt fritt.
+- Faktakolla alla händelser från 2024–26 (kolumnen ”Kolla” i README). Riemann är ej granskat: texten säger ”Bevisad?”.
+- Rendera MP4 (24 bilder/s, 1080×1920) – ett exportskript för Lumen saknas än.
+
+**Fällor**
+
+- Gradera efter gammakorrigering: en lyft svärta på 0,06 i linjärt ljus blev grå dimma (0,28 på skärmen).
+- Lagret med text (uTex1) får inte läsas utanför [0,1]: kanterna smetas ut till streck.
+- Textskyltar sitter på 30 % från toppen: under är motivet, längst ner ligger TikToks egna texter.
+
+---
+
 ## 2026-10-10 (2) – Spola i kortfilmen
 
 **Vad**

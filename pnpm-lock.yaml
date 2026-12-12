@@ -197,6 +197,19 @@ importers:
         specifier: ^7.1.0
         version: 7.3.6(lightningcss@1.33.0)(yaml@2.9.1)
 
+  packages/film-gryning:
+    dependencies:
+      '@fontsource/ibm-plex-mono':
+        specifier: ^5.3.2
+        version: 5.3.2
+      '@nastasteg/lumen':
+        specifier: workspace:*
+        version: link:../lumen
+    devDependencies:
+      vite:
+        specifier: ^7.1.0
+        version: 7.3.6(lightningcss@1.33.0)(yaml@2.9.1)
+
   packages/game-agentbyggaren:
     dependencies:
       '@nastasteg/engine':
@@ -277,6 +290,8 @@ importers:
       '@nastasteg/engine':
         specifier: workspace:*
         version: link:../engine
+
+  packages/lumen: {}
 
   packages/module-agenten:
     dependencies:
@@ -908,6 +923,9 @@ packages:
 
   '@fontsource/atkinson-hyperlegible@5.3.0':
     resolution: {integrity: sha512-Sp8Ve8+rQmENY2Lv02VH7sLpntzTTvnncnJMTbRE7DX6TLxGraN4ykZfzaUWIoCFmaomwkvNiqmlPkrKBuDoSA==}
+
+  '@fontsource/ibm-plex-mono@5.3.2':
+    resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
 
   '@fontsource/inter@5.3.0':
     resolution: {integrity: sha512-RofMylZmjlJEfELXeNHFWBRcSs75rGU/6bV2S2jfnvv/3rPXPGe0LgUJTklcHZ9lM4OZmAVFhcJPnACfb91A3g==}
@@ -3510,6 +3528,8 @@ snapshots:
   '@fontsource-variable/fraunces@5.3.0': {}
 
   '@fontsource/atkinson-hyperlegible@5.3.0': {}
+
+  '@fontsource/ibm-plex-mono@5.3.2': {}
 
   '@fontsource/inter@5.3.0': {}
 

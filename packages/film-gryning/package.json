@@ -1,0 +1,20 @@
+{
+  "name": "@nastasteg/film-gryning",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GRYNING – en minut från elden till 2026, stående 9:16, i 80-talsfilmens ljus. Byggd på @nastasteg/lumen.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "arkiv": "node scripts/arkiv.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@nastasteg/lumen": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}

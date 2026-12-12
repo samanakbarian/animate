@@ -2,10 +2,13 @@
 
 _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 
-**Senast uppdaterad:** 2026-10-10
+**Senast uppdaterad:** 2026-12-12
 
 ## Nuläge
 
+- **GRYNING** (ny kortfilm, 1 min, 9:16, för TikTok): `packages/film-gryning` på motorn `packages/lumen`
+  (ADR 0013). Fyra tagningar byggda (eld, tryckpressen i arkivfilm, Riemann på skärm, soluppgång), resten
+  platshållare. Klipplista med faktakontroller i paketets README.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),
   `packages/engine`, `packages/film`, `packages/module-*` (18), `packages/game-*` (12), `tools/render`.
 - **Väg in:** startsidan leder till lärvägen `/lar/forsta-ai` (”Förstå hur AI fungerar på 20 minuter”, sex steg:
@@ -44,6 +47,8 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 
 ## Nästa (i prioritetsordning)
 
+0. **GRYNING:** grundaren godkänner stilen på provbilderna, sedan bygga utkasttagningarna, hämta fria arkivklipp,
+   faktakolla 2024–26 och skriva export till MP4 för Lumen.
 1. **Videoreserven:** på en dator med GPU, kör
    `pnpm render -- --w 1280 --h 720 --crf 26 --out apps/web/public/film/nasta-steg.mp4` och committa filen
    (~20 MB). Spelaren använder den automatiskt utan WebGL2 och på svaga enheter. Filen finns **inte** än.

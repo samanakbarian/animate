@@ -1,0 +1,14 @@
+{
+  "name": "@nastasteg/lumen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Liten shadermotor för filmkänsla: helbildsshaders per tagning, emulering av gammal film (korn, halation, darr, gradering) och textskyltar. Ren WebGL2, inget three.js.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}
