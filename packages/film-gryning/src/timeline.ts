@@ -15,122 +15,140 @@ interface Row extends Omit<Shot, 'start' | 'end' | 'caption'> {
   vad: string;
   /** Vad bilden visar och var den kommer ifrån. */
   bild: string;
+  /** Överlapp mot förra tagningen (sekunder); 0 = hårt klipp. */
+  x?: number;
   /** Faktauppgift att ha koll på. */
   verifiera?: string;
 }
 
-const tryck = { dir: 'frames/tryck', count: 86 };
-const anga = { dir: 'frames/anga', count: 96 };
-const flyg = { dir: 'frames/flyg', count: 96 };
-const manen = { dir: 'frames/manen', count: 96 };
+const clip = (dir: string, count: number) => ({ dir: `frames/${dir}`, count });
+const sol = clip('sol', 96);
+const hjul = clip('hjul', 108);
+const skrift = clip('skrift', 96);
+const tryck = clip('tryck', 86);
+const anga = clip('anga', 96);
+const el = clip('el', 96);
+const flyg = clip('flyg', 96);
+const dator = clip('dator', 96);
+const bildanalys = clip('bildanalys', 120);
+const manen = clip('manen', 96);
+const uppskjutning = clip('uppskjutning', 120);
+const raket = clip('raket', 144);
+const jorden = clip('jorden', 312);
+
+/** Arkivtagning. p = [inzoomning, ljusstyrka, värme, färg]. */
+type P = readonly [number, number, number, number];
+const BW: P = [0.05, 0, 0.5, 0];
+
+// Accelerationen: korta glimtar av allt vi sett, allt snabbare (hårda klipp).
+const FLASH: [Row['clip'], P, number][] = [
+  [sol, [0, 0, 2.6, 0], 30],
+  [hjul, BW, 50],
+  [skrift, BW, 40],
+  [tryck, BW, 30],
+  [anga, [0, 0.72, 0.3, 0], 40],
+  [el, [0, 0, 0.3, 0.6], 40],
+  [flyg, [0, 0.6, 0.4, 0], 40],
+  [dator, [0, 0, 0.2, 0.6], 40],
+  [bildanalys, [0, 0, 0.2, 0.6], 80],
+  [manen, [0, 0.68, 0.25, 0], 40],
+];
+const flashes: Row[] = [];
+{
+  let d = 0.7;
+  for (let round = 0; round < 4; round++) {
+    FLASH.forEach(([c, p, from], i) => {
+      flashes.push({ d, x: 0, scene: 'arkiv', params: p, clip: { ...c!, from: from + round * 13 }, vad: 'accelerationen', bild: 'glimt' });
+      // Varannan glimt är en skärm: AI tar över allt mer av bilden.
+      if (round > 0 && i % 3 === 2)
+        flashes.push({ d, x: 0, scene: 'skarm', params: [0.5 + (i % 2) * 0.1, 1.15, 3 + (i % 2), 0], vad: 'accelerationen', bild: 'kod' });
+      d = Math.max(0.083, d * 0.93);
+    });
+  }
+}
 
 const rows: Row[] = [
+  // Den första elden: solen.
   {
-    d: 5.0,
-    scene: 'eld',
-    params: [0.06, 0.06, 0, 0],
-    fadeIn: 1.2,
-    vad: 'för en miljon år sedan · elden',
-    bild: 'Gestalt vid eld, stjärnor, första ljuset',
+    d: 4.6,
+    scene: 'arkiv',
+    params: [0.08, 0, 2.6, 0],
+    clip: { ...sol, speed: 0.8 },
+    fadeIn: 1.5,
+    vad: 'elden',
+    bild: 'Solens yta, NASA/SDO',
   },
-  { d: 2.4, scene: 'hjul', params: [-0.14, 0.04, 0, 0], vad: '3500 f.Kr. · hjulet', bild: 'Massivt trähjul rullar i motljus' },
-  { d: 2.4, scene: 'skrift', vad: '3200 f.Kr. · skriften', bild: 'Kilskrift trycks i lera, släpljus' },
+  {
+    d: 3.0,
+    scene: 'arkiv',
+    params: [0.06, 0, 0.55, 0],
+    clip: { ...hjul, speed: 0.85 },
+    vad: 'hjulet',
+    bild: 'Händer formar lera på en drejskiva (1940)',
+  },
+  { d: 2.8, scene: 'arkiv', params: [0.06, 0, 0.55, 0], clip: skrift, vad: 'skriften', bild: 'En hand skriver med pensel (1940)' },
   {
     d: 2.6,
     scene: 'arkiv',
     params: [0.06, 0, 0.6, 0],
     clip: { ...tryck, from: 6, speed: 0.75 },
-    vad: '1440 · tryckpressen',
-    bild: 'Arkiv: händer med satta typer (Learning to Set Type, 1959)',
+    vad: 'tryckpressen',
+    bild: 'Händer med satta typer (1959)',
   },
+  { d: 2.4, scene: 'arkiv', params: [0.05, 0.72, 0.3, 0], clip: anga, vad: 'ångmaskinen', bild: 'Ångloksdrivhjul (1950)' },
+  { d: 2.4, scene: 'arkiv', params: [0.05, 0, 0.3, 0.6], clip: el, vad: 'elektriciteten', bild: 'Kraftledningar (1945)' },
+  { d: 2.3, scene: 'arkiv', params: [0.04, 0.6, 0.4, 0], clip: flyg, vad: 'flyget', bild: 'Wrights flygplan i luften (1908–09)' },
+  { d: 2.2, scene: 'arkiv', params: [0.05, 0, 0.2, 0.6], clip: dator, vad: 'datorn', bild: 'Lamppanel på en dator (1964)' },
   {
-    d: 2.4,
+    d: 2.6,
     scene: 'arkiv',
-    params: [0.05, 0.72, 0.3, 0],
-    clip: { ...anga, from: 1 },
-    vad: '1769 · ångmaskinen',
-    bild: 'Arkiv: ångloksdrivhjul (The Big Train, 1950)',
+    params: [0.04, 0, 0.2, 0.6],
+    clip: bildanalys,
+    vad: 'maskiner som ser',
+    bild: 'En bild blir siffror: datorseende (1964)',
   },
-  { d: 2.4, scene: 'glodlampa', vad: '1879 · glödlampan', bild: 'En glödtråd värms upp i mörkret' },
-  {
-    d: 2.3,
-    scene: 'arkiv',
-    params: [0.04, 0.6, 0.4, 0],
-    clip: { ...flyg, from: 1 },
-    vad: '1903 · flyget',
-    bild: 'Arkiv: Wrights flygplan i luften (Wright Brothers, Part I, US DoD)',
-  },
-  { d: 2.3, scene: 'dator', vad: '1946 · datorn', bild: 'En vägg av blinkande lampor, som ENIAC' },
-  {
-    d: 2.5,
-    scene: 'arkiv',
-    params: [0.05, 1.0, 0.25, 0],
-    clip: { ...manen, from: 1 },
-    vad: '1969 · månen',
-    bild: 'Arkiv: Apollo 11, NASA',
-  },
-  { d: 2.2, scene: 'webb', vad: '1991 · webben', bild: 'Ljuspunkter knyts ihop över ett mörkt landskap' },
-  { d: 2.1, scene: 'telefon', vad: '2007 · telefonen', bild: 'En telefon på ett bord tänds' },
-  { d: 2.0, scene: 'nat', vad: '2012 · maskiner som ser', bild: 'Lager av ljuspunkter, en våg av aktivering' },
-  { d: 2.0, scene: 'go', vad: '2016 · AlphaGo', bild: 'Gobräde i lampljus, en sten läggs' },
-  { d: 2.0, scene: 'uppmarksamhet', vad: '2017 · transformern', bild: 'Bågar av ljus mellan ord' },
-  { d: 2.3, scene: 'skarm', params: [0.5, 1.15, 1, 0], vad: '2022 · ChatGPT', bild: 'Ett svar skrivs fram på en skärm' },
-  {
-    d: 1.9,
-    scene: 'protein',
-    vad: '2024 · AlphaFold, Nobelpris',
-    bild: 'Ett protein veckar sig',
-    verifiera: 'Nobelpriset i kemi 2024 (Hassabis, Jumper, Baker)',
-  },
+  { d: 2.2, scene: 'arkiv', params: [0.05, 0.68, 0.25, 0], clip: manen, vad: 'månen', bild: 'Apollo 11 på månen (1969)' },
+  // AI-eran: skärmarna.
+  { d: 2.2, scene: 'skarm', params: [0.5, 1.15, 4, 0], vad: '2012 · neurala nätverk lär sig', bild: 'Träningslogg: felet sjunker' },
+  { d: 2.3, scene: 'skarm', params: [0.5, 1.15, 1, 0], vad: '2022 · ChatGPT', bild: 'Ett svar skrivs fram' },
   {
     d: 1.8,
-    scene: 'papper',
-    vad: '2025 · guld i matte-OS',
-    bild: 'Ett bevis skrivs på papper under en lampa',
-    verifiera: 'IMO 2025: AI-modeller på guldnivå',
-  },
-  // 2026: allt går fortare.
-  {
-    d: 1.7,
     scene: 'skarm',
     params: [0.42, 1.15, 2, 0],
     vad: '2026 · Erdősproblem faller',
     bild: 'En lista där problem bockas av',
-    verifiera: 'Erdősproblem lösta med AI under 2026 (Quanta, aug 2026)',
-  },
-  { d: 1.7, scene: 'skarmar', vad: '2026 · agenter som arbetar själva', bild: 'Rader av skärmar som arbetar i ett mörkt rum' },
-  { d: 1.7, scene: 'server', vad: '2026 · datorhallarna växer', bild: 'Korridor av rack med tusentals lampor' },
-  {
-    d: 1.7,
-    scene: 'punkter',
-    vad: '2026 · Erdős hade fel',
-    bild: 'Punkter på avstånd ett, ett mönster som inte borde finnas',
-    verifiera: 'Motexempel till enhetsavståndsproblemet, maj 2026',
+    verifiera: 'Erdősproblem lösta med AI under 2026',
   },
   {
-    d: 3.8,
+    d: 3.2,
     scene: 'skarm',
     params: [0.62, 1.2, 0, 0],
     vad: 'november 2026 · Riemannhypotesen bevisad',
-    bild: 'Lean-beviset rullar på en skärm i mörker',
+    bild: 'Lean-beviset rullar på en skärm',
     verifiera: 'Alpoge med Claude, nov 2026: bevis verifierat i Lean',
   },
-  // Flimmer av allt som händer på en gång.
-  { d: 0.9, scene: 'skarm', params: [0.55, 1.15, 3, 0], vad: 'flimmer', bild: 'kod' },
-  { d: 0.85, scene: 'nat', params: [7, 0, 0, 0], vad: 'flimmer', bild: 'ljuspunkter' },
-  { d: 0.8, scene: 'server', vad: 'flimmer', bild: 'serverhall' },
-  { d: 0.75, scene: 'arkiv', params: [0.0, 0, 0.6, 0], clip: { ...tryck, from: 40 }, vad: 'flimmer', bild: 'tryckpressen igen' },
-  { d: 0.7, scene: 'glodlampa', params: [0.8, 0, 0, 0], vad: 'flimmer', bild: 'glödlampan igen' },
-  { d: 0.65, scene: 'arkiv', params: [0.0, 0.6, 0.4, 0], clip: { ...flyg, from: 50 }, vad: 'flimmer', bild: 'flyget igen' },
-  { d: 0.6, scene: 'eld', params: [0.0, 0.1, 0, 0], vad: 'flimmer', bild: 'elden igen, en glimt' },
-  // Tystnad. Solen går upp.
+  // Allt går fortare.
+  ...flashes,
+  // Uppskjutningen och rymden.
+  {
+    d: 3.4,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.7, 0.1, 1],
+    clip: { ...uppskjutning, from: 24 },
+    vad: 'uppskjutningen',
+    bild: 'Saturn V lyfter (1969)',
+  },
+  { d: 3.4, scene: 'arkiv', params: [0.06, 0, 0.1, 1], clip: raket, vad: 'uppåt', bild: 'Raketen stiger med lågan bakom sig' },
+  // Gryningen över jorden, ljuset tar över.
   {
     d: 0,
-    scene: 'gryning',
-    params: [0.05, -0.1, 0.03, 0],
+    scene: 'arkiv',
+    params: [0.1, 0, 0.1, 1],
+    clip: { ...jorden, speed: 1.3 },
     fadeOut: 0.01,
-    vad: 'nu',
-    bild: 'Soluppgång bakom kullar, bilden bleks till vitt',
+    vad: 'singulariteten',
+    bild: 'Soluppgång över jorden från rymdstationen, bilden blir vit (2018)',
   },
 ];
 
@@ -140,7 +158,8 @@ function build(list: Row[]): Shot[] {
   let t = 0;
   list.forEach((r, i) => {
     const last = i === list.length - 1;
-    const start = i === 0 ? 0 : t - X;
+    const x = r.x ?? X;
+    const start = i === 0 ? 0 : t - x;
     const end = last ? DURATION : start + r.d;
     out.push({
       start,
@@ -149,8 +168,8 @@ function build(list: Row[]): Shot[] {
       params: r.params,
       clip: r.clip,
       look: r.look,
-      fadeIn: r.fadeIn ?? (i === 0 ? 0 : X),
-      fadeOut: r.fadeOut ?? (last ? 0 : X),
+      fadeIn: r.fadeIn ?? (i === 0 ? 0 : x),
+      fadeOut: r.fadeOut ?? (last ? 0 : (list[i + 1]?.x ?? X)),
     });
     t = end;
   });
@@ -160,9 +179,23 @@ function build(list: Row[]): Shot[] {
 export const SHOTS = build(rows);
 export const ROWS = rows;
 
-/** Vit övertoning sist; korn och damm mattas av när ljuset tar över. */
+const ACC_START = SHOTS.find((s, i) => i > 0 && s.fadeIn === 0)!.start;
+const LAUNCH = SHOTS[SHOTS.length - 3].start;
+
+/**
+ * Accelerationen: flimmer, darr och exponering ökar mot uppskjutningen.
+ * Sist: bilden överexponeras till vitt, korn och damm mattas av.
+ */
 export function lookAt(t: number) {
-  const k = Math.min(1, Math.max(0, (t - 55.5) / 4));
+  const acc = Math.min(1, Math.max(0, (t - ACC_START) / (LAUNCH - ACC_START))) * (t < LAUNCH ? 1 : 0);
+  const k = Math.min(1, Math.max(0, (t - 57.6) / 2.2));
   const w = k * k * (3 - 2 * k);
-  return { white: w, grain: 0.55 * (1 - 0.5 * w), dust: 0.5 * (1 - w) };
+  return {
+    white: w,
+    exposure: 0.35 * acc * acc + 0.6 * w,
+    flicker: 0.5 + 1.5 * acc,
+    weave: 1 + 2.5 * acc,
+    grain: 0.55 * (1 + 0.4 * acc) * (1 - 0.5 * w),
+    dust: 0.5 * (1 + acc) * (1 - w),
+  };
 }

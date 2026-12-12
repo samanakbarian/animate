@@ -2,7 +2,7 @@
 
 En minut, stående 9:16. Från elden till 2026, i gryningsljus och 80-talsfilm (korn, halation, darr, varm
 gradering). Lågmäld, sorgsen. Tiden pressas ihop: tusentals år först, sedan decennier, sist månader.
-Ingen text i bild och inga människor i närbild.
+Ingen text i bild. Allt utom AI-skärmarna är fri arkivfilm; slutet accelererar mot singulariteten.
 
 Byggd på `@nastasteg/lumen` (ADR 0013). Ingen musik i filmen: den görs för att få _Solitude_ (M83) som
 ljud i TikTok, där låten är licensierad. Den får inte bakas in i filen eller användas på ilearnai.se.
@@ -19,43 +19,49 @@ RENDER_GL=swiftshader pnpm reel -- --film gryning --out out/gryning.mp4   # hela
 
 ## Filer
 
-- `src/timeline.ts` – klipplistan (data). Ändra längder, texter och scener här.
-- `src/scenes/*.ts` – en shader per scen (18 st). `skarm` har lägen: Lean, chatt, Erdőslista, kod.
-- `arkiv/klipp.json` + `arkiv/*.mp4` – korta arkivklipp med källa och licens. Bara allmän egendom.
+- `src/timeline.ts` – klipplistan (data). Ändra längder, klipp och ordning här.
+- `src/scenes/arkiv.ts` – visar en arkivruta (inzoomning, ljus, värme, färg i `params`).
+- `src/scenes/skarm.ts` – skärm i ett mörkt rum. Lägen: Lean, chatt, Erdőslista, kod, träningslogg.
+- `arkiv/klipp.json` + `arkiv/*.mp4` – korta arkivklipp med källa och licens. Bara fritt material.
 
 ## Klipplista
 
-Ingen text i bild – filmen får tala. Kolumnen ”Steg” är bara för oss.
+Ingen text i bild – filmen får tala. Kolumnen ”Steg” är bara för oss. Elden saknas som fri arkivfilm,
+så solens yta står för den första elden.
 
-| Tid (s)   | Steg                                     | Bild                                                               | Kolla                                                   |
-| --------- | ---------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------- |
-| 0.0–5.0   | för en miljon år sedan · elden           | Gestalt vid eld, stjärnor, första ljuset                           |                                                         |
-| 4.7–7.1   | 3500 f.Kr. · hjulet                      | Massivt trähjul rullar i motljus                                   |                                                         |
-| 6.8–9.2   | 3200 f.Kr. · skriften                    | Kilskrift trycks i lera, släpljus                                  |                                                         |
-| 8.9–11.5  | 1440 · tryckpressen                      | Arkiv: händer med satta typer (Learning to Set Type, 1959)         |                                                         |
-| 11.2–13.6 | 1769 · ångmaskinen                       | Arkiv: ångloksdrivhjul (The Big Train, 1950)                       |                                                         |
-| 13.3–15.7 | 1879 · glödlampan                        | En glödtråd värms upp i mörkret                                    |                                                         |
-| 15.4–17.7 | 1903 · flyget                            | Arkiv: Wrights flygplan i luften (Wright Brothers, Part I, US DoD) |                                                         |
-| 17.4–19.7 | 1946 · datorn                            | En vägg av blinkande lampor, som ENIAC                             |                                                         |
-| 19.4–21.9 | 1969 · månen                             | Arkiv: Apollo 11, NASA                                             |                                                         |
-| 21.6–23.8 | 1991 · webben                            | Ljuspunkter knyts ihop över ett mörkt landskap                     |                                                         |
-| 23.5–25.6 | 2007 · telefonen                         | En telefon på ett bord tänds                                       |                                                         |
-| 25.3–27.3 | 2012 · maskiner som ser                  | Lager av ljuspunkter, en våg av aktivering                         |                                                         |
-| 27.0–29.0 | 2016 · AlphaGo                           | Gobräde i lampljus, en sten läggs                                  |                                                         |
-| 28.7–30.7 | 2017 · transformern                      | Bågar av ljus mellan ord                                           |                                                         |
-| 30.4–32.7 | 2022 · ChatGPT                           | Ett svar skrivs fram på en skärm                                   |                                                         |
-| 32.4–34.3 | 2024 · AlphaFold, Nobelpris              | Ett protein veckar sig                                             | Nobelpriset i kemi 2024 (Hassabis, Jumper, Baker)       |
-| 34.0–35.8 | 2025 · guld i matte-OS                   | Ett bevis skrivs på papper under en lampa                          | IMO 2025: AI-modeller på guldnivå                       |
-| 35.5–37.2 | 2026 · Erdősproblem faller               | En lista där problem bockas av                                     | Erdősproblem lösta med AI under 2026 (Quanta, aug 2026) |
-| 36.9–38.6 | 2026 · agenter som arbetar själva        | Rader av skärmar som arbetar i ett mörkt rum                       |                                                         |
-| 38.3–40.0 | 2026 · datorhallarna växer               | Korridor av rack med tusentals lampor                              |                                                         |
-| 39.7–41.4 | 2026 · Erdős hade fel                    | Punkter på avstånd ett, ett mönster som inte borde finnas          | Motexempel till enhetsavståndsproblemet, maj 2026       |
-| 41.1–44.9 | november 2026 · Riemannhypotesen bevisad | Lean-beviset rullar på en skärm i mörker                           | Alpoge med Claude, nov 2026: bevis verifierat i Lean    |
-| 44.6–45.5 | flimmer                                  | kod                                                                |                                                         |
-| 45.2–46.1 | flimmer                                  | ljuspunkter                                                        |                                                         |
-| 45.8–46.6 | flimmer                                  | serverhall                                                         |                                                         |
-| 46.3–47.0 | flimmer                                  | tryckpressen igen                                                  |                                                         |
-| 46.7–47.4 | flimmer                                  | glödlampan igen                                                    |                                                         |
-| 47.1–47.8 | flimmer                                  | flyget igen                                                        |                                                         |
-| 47.5–48.1 | flimmer                                  | elden igen, en glimt                                               |                                                         |
-| 47.8–60.0 | nu                                       | Soluppgång bakom kullar, bilden bleks till vitt                    |                                                         |
+| Tid (s)   | Steg                                     | Bild                                                               | Kolla                                                |
+| --------- | ---------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
+| 0.0–4.6   | elden                                    | Solens yta, NASA/SDO                                               |                                                      |
+| 4.3–7.3   | hjulet                                   | Händer formar lera på en drejskiva (1940)                          |                                                      |
+| 7.0–9.8   | skriften                                 | En hand skriver med pensel (1940)                                  |                                                      |
+| 9.5–12.1  | tryckpressen                             | Händer med satta typer (1959)                                      |                                                      |
+| 11.8–14.2 | ångmaskinen                              | Ångloksdrivhjul (1950)                                             |                                                      |
+| 13.9–16.3 | elektriciteten                           | Kraftledningar (1945)                                              |                                                      |
+| 16.0–18.3 | flyget                                   | Wrights flygplan i luften (1908–09)                                |                                                      |
+| 18.0–20.2 | datorn                                   | Lamppanel på en dator (1964)                                       |                                                      |
+| 19.9–22.5 | maskiner som ser                         | En bild blir siffror: datorseende (1964)                           |                                                      |
+| 22.2–24.4 | månen                                    | Apollo 11 på månen (1969)                                          |                                                      |
+| 24.1–26.3 | 2012 · neurala nätverk lär sig           | Träningslogg: felet sjunker                                        |                                                      |
+| 26.0–28.3 | 2022 · ChatGPT                           | Ett svar skrivs fram                                               |                                                      |
+| 28.0–29.8 | 2026 · Erdősproblem faller               | En lista där problem bockas av                                     | Erdősproblem lösta med AI under 2026                 |
+| 29.5–32.7 | november 2026 · Riemannhypotesen bevisad | Lean-beviset rullar på en skärm                                    | Alpoge med Claude, nov 2026: bevis verifierat i Lean |
+| 32.7–43.7 | accelerationen                           | 49 allt kortare glimtar av arkivklippen och skärmarna, hårda klipp |                                                      |
+| 43.7–47.1 | uppskjutningen                           | Saturn V lyfter (1969)                                             |                                                      |
+| 46.8–50.2 | uppåt                                    | Raketen stiger med lågan bakom sig                                 |                                                      |
+| 49.9–60.0 | singulariteten                           | Soluppgång över jorden från rymdstationen, bilden blir vit (2018)  |                                                      |
+
+## Källor
+
+- **tryck** – Learning to Set Type (1959), California Vocational Foundation. Prelinger Archives via Internet Archive, https://archive.org/details/Learning1959 – allmän egendom.
+- **anga** – The Big Train (Part I) (1950). Prelinger Archives via Internet Archive, https://archive.org/details/BigTrain1950 – allmän egendom.
+- **flyg** – Wright Brothers – Part I (1970), US Department of Defense (DIMOC) via Internet Archive, https://archive.org/details/gov.dod.dimoc.21580 – CC0. Flygbilderna är från 1908–09.
+- **manen** – Apollo 11 16mm Onboard Film (1969), NASA, via Internet Archive, https://archive.org/details/Apollo1116mmOnboardFilm – NASA-material är fritt (inte upphovsrättsskyddat i USA).
+- **sol** – SDO Detects Late Phase Solar Flares (2011), NASA/SDO, https://archive.org/details/nasa_tv-SDO_Detects_Late_Phase_Solar_Flares – NASA-material, fritt.
+- **hjul** – People of Western China (1940), Erpi Classroom Films. Prelinger Archives via Internet Archive, https://archive.org/details/Peopleof1940 – allmän egendom.
+- **skrift** – People of Western China (1940), Erpi Classroom Films. Prelinger Archives via Internet Archive, https://archive.org/details/Peopleof1940 – allmän egendom.
+- **el** – Principles of Electricity (1945), General Electric. Prelinger Archives via Internet Archive, https://archive.org/details/principles_of_electricity – allmän egendom.
+- **dator** – US Army Research and Development – Progress Report Number Five (1964), US DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.26063 – CC0.
+- **bildanalys** – US Army Research and Development – Progress Report Number Five (1964), avsnittet Image Processing by the Numbers. US DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.26063 – CC0.
+- **uppskjutning** – Apollo 11 Launch (1969), NASA, https://archive.org/details/apollo-11-launch-07-16-1969 – NASA-material, fritt.
+- **raket** – Apollo 11 Launch (1969), NASA, https://archive.org/details/apollo-11-launch-07-16-1969 – NASA-material, fritt.
+- **jorden** – Sunset, Nighttime and Sunrise from the International Space Station (2018), NASA, https://archive.org/details/nasa_tv-Sunset_Nighttime_and_Sunrise_from_the_International_Space_Station – NASA-material, fritt.

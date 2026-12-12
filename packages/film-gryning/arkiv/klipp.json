@@ -34,5 +34,86 @@
     "cx": 0.62,
     "kalla": "Apollo 11 16mm Onboard Film (1969), NASA, via Internet Archive, https://archive.org/details/Apollo1116mmOnboardFilm – NASA-material är fritt (inte upphovsrättsskyddat i USA).",
     "utdrag": "3113–3117 s"
+  },
+  {
+    "id": "sol",
+    "src": "sol.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.4,
+    "kalla": "SDO Detects Late Phase Solar Flares (2011), NASA/SDO, https://archive.org/details/nasa_tv-SDO_Detects_Late_Phase_Solar_Flares – NASA-material, fritt.",
+    "utdrag": "27.8–31.8 s"
+  },
+  {
+    "id": "hjul",
+    "src": "hjul.mp4",
+    "ss": 0,
+    "t": 4.5,
+    "cx": 0.45,
+    "kalla": "People of Western China (1940), Erpi Classroom Films. Prelinger Archives via Internet Archive, https://archive.org/details/Peopleof1940 – allmän egendom.",
+    "utdrag": "366.5–371 s (drejskiva)"
+  },
+  {
+    "id": "skrift",
+    "src": "skrift.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.15,
+    "kalla": "People of Western China (1940), Erpi Classroom Films. Prelinger Archives via Internet Archive, https://archive.org/details/Peopleof1940 – allmän egendom.",
+    "utdrag": "578–582 s (penselskrift)"
+  },
+  {
+    "id": "el",
+    "src": "el.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.28,
+    "kalla": "Principles of Electricity (1945), General Electric. Prelinger Archives via Internet Archive, https://archive.org/details/principles_of_electricity – allmän egendom.",
+    "utdrag": "740.5–744.5 s (kraftledningar)"
+  },
+  {
+    "id": "dator",
+    "src": "dator.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.5,
+    "kalla": "US Army Research and Development – Progress Report Number Five (1964), US DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.26063 – CC0.",
+    "utdrag": "387–391 s (lamppanel)"
+  },
+  {
+    "id": "bildanalys",
+    "src": "bildanalys.mp4",
+    "ss": 0,
+    "t": 5,
+    "cx": 0.5,
+    "kalla": "US Army Research and Development – Progress Report Number Five (1964), avsnittet Image Processing by the Numbers. US DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.26063 – CC0.",
+    "utdrag": "393.5–398.5 s"
+  },
+  {
+    "id": "uppskjutning",
+    "src": "uppskjutning.mp4",
+    "ss": 0,
+    "t": 5,
+    "cx": 0.5,
+    "kalla": "Apollo 11 Launch (1969), NASA, https://archive.org/details/apollo-11-launch-07-16-1969 – NASA-material, fritt.",
+    "utdrag": "15–20 s"
+  },
+  {
+    "id": "raket",
+    "src": "raket.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.45,
+    "kalla": "Apollo 11 Launch (1969), NASA, https://archive.org/details/apollo-11-launch-07-16-1969 – NASA-material, fritt.",
+    "utdrag": "78–84 s"
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 0,
+    "t": 13,
+    "cx": 0.45,
+    "kalla": "Sunset, Nighttime and Sunrise from the International Space Station (2018), NASA, https://archive.org/details/nasa_tv-Sunset_Nighttime_and_Sunrise_from_the_International_Space_Station – NASA-material, fritt.",
+    "utdrag": "43–56 s"
   }
 ]

@@ -5,6 +5,30 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-12 (3) – GRYNING: arkivfilm rakt igenom, slutet mot singulariteten
+
+**Vad**
+
+- Grundaren ville ha arkivfilm för allt. Alla 3D-scener utom `skarm` är borttagna. 13 fria arkivklipp
+  (Prelinger, DoD/DIMOC CC0, NASA) med källa i `arkiv/klipp.json`; `arkiv.ts` fick parametern färg (`uP.w`).
+- Ersättare där fri film saknas: solens yta (NASA/SDO) är ”elden”, drejskiva och pensel (1940) är hjulet och
+  skriften, kraftledningar (GE 1945) är elen, Army-filmen 1964 (lamppanel, bild blir siffror) är äldre AI.
+  Neurala nät visas som en träningslogg på skärmen (nytt läge 4 i `skarm`), sedan chatt, Erdős, Riemann.
+- Slutet: 49 allt kortare glimtar med hårda klipp (32,7–43,7 s), sedan Saturn V lyfter, raketen stiger och
+  soluppgång över jorden från ISS som bränns ut till vitt. `lookAt` ökar flimmer, darr och ljus i accelerationen.
+
+**Återstår**
+
+- Grundarens omdöme. Army-filmen visar en soldat med gevär som bildexempel – byt om det stör.
+
+**Fällor**
+
+- Wikimedia-API:t strypte oss; archive.org (advancedsearch + metadata) fungerade. Kolla alltid licens på
+  titelrutan: Erpi-filmer kan ha copyright (Kentucky Pioneers användes inte).
+- Solklippet är falskfärgat grönt från SDO; körs svartvitt med hög värme i stället.
+
+---
+
 ## 2026-12-12 (2) – GRYNING: hela filmen, utan text
 
 **Vad**

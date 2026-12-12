@@ -7,7 +7,8 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 ## Nuläge
 
 - **GRYNING** (ny kortfilm, 1 min, 9:16, för TikTok, utan text och ljud): `packages/film-gryning` på motorn
-  `packages/lumen` (ADR 0013). Alla 30 tagningar byggda, fyra fria arkivklipp. `pnpm reel` gör MP4.
+  `packages/lumen` (ADR 0013). Arkivfilm rakt igenom (13 fria klipp) + AI-skärmar, accelererande slut mot
+  uppskjutning och jorden. `pnpm reel` gör MP4.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),
   `packages/engine`, `packages/film`, `packages/module-*` (18), `packages/game-*` (12), `tools/render`.
 - **Väg in:** startsidan leder till lärvägen `/lar/forsta-ai` (”Förstå hur AI fungerar på 20 minuter”, sex steg:

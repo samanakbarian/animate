@@ -126,6 +126,23 @@ function drawCode(ctx: CanvasRenderingContext2D, t: number) {
   }
 }
 
+/** Träningslogg: ett nätverk lär sig känna igen bilder, felet sjunker och träffsäkerheten stiger. */
+function drawTrain(ctx: CanvasRenderingContext2D, t: number) {
+  ctx.textBaseline = 'middle';
+  ctx.font = '400 26px "IBM Plex Mono", monospace';
+  const lineH = 38;
+  const shown = Math.floor(4 + t * 9);
+  const y0 = 330 - Math.max(0, shown - 6) * lineH;
+  for (let i = 0; i < shown; i++) {
+    const y = y0 + i * lineH;
+    if (y < -40 || y > 1064) continue;
+    const loss = 2.3 * Math.exp(-i * 0.16) + 0.08 + ((i * 37) % 7) * 0.004;
+    const acc = 100 * (1 - Math.exp(-i * 0.13)) * 0.84 + 10;
+    ctx.fillStyle = `rgba(255,255,255,${i === shown - 1 ? 0.95 : 0.6})`;
+    ctx.fillText(`epok ${String(i + 1).padStart(2, ' ')}   fel ${loss.toFixed(3)}   rätt ${acc.toFixed(1)} %`, 300, y);
+  }
+}
+
 export const skarm: SceneDef = {
   layer: {
     w: 1024,
@@ -136,6 +153,7 @@ export const skarm: SceneDef = {
       if (mode === 1) return drawChat(ctx, t);
       if (mode === 2) return drawList(ctx, t, k);
       if (mode === 3) return drawCode(ctx, t);
+      if (mode === 4) return drawTrain(ctx, t);
       drawLean(ctx, t, k);
     },
   },
