@@ -5,6 +5,30 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-12 (2) – GRYNING: hela filmen, utan text
+
+**Vad**
+
+- Grundaren ville ha bort all text (”filmen får tala”) och gestalten på kullen. Båda borta; texten finns
+  kvar som fältet `vad` i `timeline.ts` (för oss) och skyltsystemet i Lumen finns kvar men används inte.
+- Alla 30 tagningar byggda: 14 nya scener (hjul, skrift, glödlampa, dator, webb, telefon, nät, go,
+  uppmärksamhet, protein, papper, skärmar, server, punkter) och `skarm` med fyra lägen.
+- Arkivklipp (alla fria): ånglok (The Big Train 1950), Wrights flygplan (DoD, CC0), Apollo 11 (NASA).
+  Källor i `arkiv/klipp.json`.
+- `tools/render/reel.mjs` (`pnpm reel`): renderar en Lumen-film till MP4 utan ljud, ~1,1 s per bildruta i
+  1080×1920 med mjukvaru-GL.
+
+**Återstår**
+
+- Grundarens synpunkter på helheten. Kilskriften ser mer upphöjd än intryckt ut; telefonen är lite ikonartad.
+
+**Fällor**
+
+- Apollo-källan är bara 416×240, så månklippet blir mycket mjukt efter beskärning. Leta en bättre källa vid behov.
+- Glödlampans glas med tydliga konturer såg ut som en ikon – bara svaga reflexer fungerar.
+
+---
+
 ## 2026-12-12 – GRYNING: ny kortfilm och motorn Lumen (provbilder)
 
 **Vad**

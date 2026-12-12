@@ -1,4 +1,4 @@
-// Slutet: solen går upp bakom kullarna, en liten gestalt står på krönet.
+// Slutet: solen går upp bakom kullarna.
 // Ljuset växer tills bilden blir vit (filmpassets `white` sköter sista steget).
 // uP: x = inzoomning, y = solens start (under horisonten), z = solens höjd vid slut.
 import type { SceneDef } from '@nastasteg/lumen/reel';
@@ -33,14 +33,6 @@ vec3 scene(vec2 uv, vec2 p) {
     float rim = exp(-(near - p.y) * 90.0) * 0.25 * dawn;
     col = vec3(0.012, 0.010, 0.011) + vec3(1.0, 0.55, 0.3) * rim;
   }
-
-  // Gestalten på krönet, stilla.
-  vec2 fq = p - vec2(-0.04, near - 0.002);
-  float body = sdSegment(fq, vec2(0.0, 0.012), vec2(0.0, 0.04)) - 0.0065;
-  float legs = min(sdSegment(fq, vec2(-0.003, 0.0), vec2(-0.002, 0.016)), sdSegment(fq, vec2(0.003, 0.0), vec2(0.002, 0.016))) - 0.0035;
-  float head = sdCircle(fq - vec2(0.0, 0.052), 0.0062);
-  float fig = min(min(body, legs), head);
-  col = mix(col, vec3(0.01, 0.008, 0.008), smoothstep(0.0012, -0.0006, fig));
 
   // Damm i luften som lyser i motljuset.
   for (int i = 0; i < 18; i++) {

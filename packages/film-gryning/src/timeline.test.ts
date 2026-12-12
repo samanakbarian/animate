@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DURATION, ROWS, SHOTS } from './timeline';
+import { DURATION, SHOTS } from './timeline';
 import { SCENES } from './scenes';
 
 describe('GRYNING tidslinje', () => {
@@ -20,7 +20,7 @@ describe('GRYNING tidslinje', () => {
   it('varje tagning pekar på en scen som finns', () => {
     for (const s of SHOTS) expect(SCENES[s.scene]).toBeDefined();
   });
-  it('texterna är korta', () => {
-    for (const r of ROWS) if (r.caption) expect(r.caption.text.split(' ').length).toBeLessThanOrEqual(4);
+  it('har ingen text i bild', () => {
+    for (const s of SHOTS) expect(s.caption).toBeUndefined();
   });
 });

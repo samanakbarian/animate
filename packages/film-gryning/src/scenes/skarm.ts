@@ -36,37 +36,107 @@ export const LEAN_LINES = [
   '-- inga mål kvar',
 ];
 
+function drawLean(ctx: CanvasRenderingContext2D, t: number, k: number) {
+  const lineH = 34;
+  // Rullar uppåt och bromsar in så att satsen (rad 22) hamnar i skärpan (canvas-y ≈ 330) mot slutet.
+  const ease = 1 - Math.pow(1 - k, 2.2);
+  const y0 = 330 - ease * 22 * lineH;
+  ctx.font = '400 24px "IBM Plex Mono", monospace';
+  ctx.textBaseline = 'middle';
+  LEAN_LINES.forEach((line, i) => {
+    const y = y0 + i * lineH;
+    if (y < -40 || y > 1064) return;
+    const isThm = line.startsWith('theorem');
+    const isDone = line.startsWith('-- inga');
+    let a = line.startsWith('--') || line.startsWith('/--') ? 0.45 : 0.85;
+    if (isThm) a = 1;
+    if (isDone) a = 0.9 * Math.min(1, Math.max(0, (k - 0.75) / 0.12));
+    ctx.fillStyle = isDone ? `rgba(150,255,170,${a})` : `rgba(255,255,255,${a})`;
+    ctx.fillText(line, 60, y);
+  });
+  if (Math.floor(t * 2) % 2 === 0) {
+    ctx.fillStyle = 'rgba(255,255,255,0.9)';
+    ctx.fillRect(60, y0 + LEAN_LINES.length * lineH - 14, 14, 28);
+  }
+}
+
+const CHAT = [
+  'Hur fungerar en språkmodell?',
+  '',
+  'En språkmodell gissar nästa ord i en text.',
+  'Den har läst väldigt mycket text och lärt sig',
+  'vilka ord som brukar följa på vilka. När du',
+  'ställer en fråga skriver den ett svar, ett ord',
+  'i taget, där varje ord väljs utifrån allt som',
+  'kommit före.',
+];
+
+function drawChat(ctx: CanvasRenderingContext2D, t: number) {
+  ctx.textBaseline = 'middle';
+  ctx.font = '400 30px "IBM Plex Mono", monospace';
+  ctx.fillStyle = 'rgba(255,255,255,0.55)';
+  ctx.fillText(CHAT[0], 300, 250);
+  // Svaret skrivs fram tecken för tecken.
+  let left = Math.floor(t * 55);
+  ctx.fillStyle = 'rgba(255,255,255,0.92)';
+  let y = 330;
+  const x = 300;
+  for (const line of CHAT.slice(2)) {
+    if (left <= 0) break;
+    const part = line.slice(0, left);
+    ctx.fillText(part, x, y);
+    left -= line.length;
+    if (left <= 0) ctx.fillRect(x + ctx.measureText(part).width + 4, y - 15, 15, 30);
+    y += 44;
+  }
+}
+
+function drawList(ctx: CanvasRenderingContext2D, t: number, k: number) {
+  ctx.textBaseline = 'middle';
+  ctx.font = '400 26px "IBM Plex Mono", monospace';
+  const lineH = 40;
+  const y0 = 330 - k * 12 * lineH;
+  for (let i = 0; i < 30; i++) {
+    const y = y0 + i * lineH;
+    if (y < -40 || y > 1064) continue;
+    const n = 1000 + ((i * 7919) % 97) * 11 + i;
+    const solved = i < 4 + t * 6;
+    ctx.fillStyle = `rgba(255,255,255,${solved ? 0.85 : 0.35})`;
+    ctx.fillText(`Erdős #${n}`, 300, y);
+    ctx.fillText(solved ? 'löst' : 'öppet', 650, y);
+    if (solved) {
+      ctx.fillStyle = 'rgba(150,255,170,0.9)';
+      ctx.fillText('✓', 610, y);
+    }
+  }
+}
+
+function drawCode(ctx: CanvasRenderingContext2D, t: number) {
+  ctx.textBaseline = 'middle';
+  ctx.font = '400 22px "IBM Plex Mono", monospace';
+  const words = ['agent', 'plan', 'run', 'tool', 'call', 'await', 'result', 'step', 'think', 'map', 'reduce', 'eval'];
+  const y0 = 600 - t * 900;
+  for (let i = 0; i < 60; i++) {
+    const y = y0 + i * 30;
+    if (y < -30 || y > 1054) continue;
+    let line = ' '.repeat((i * 3) % 12);
+    for (let j = 0; j < 1 + ((i * 5) % 5); j++) line += words[(i * 7 + j * 3) % words.length] + (j % 2 ? '(' : '.');
+    ctx.fillStyle = `rgba(255,255,255,${0.4 + ((i * 13) % 5) * 0.12})`;
+    ctx.fillText(line, 60, y);
+  }
+}
+
 export const skarm: SceneDef = {
   layer: {
     w: 1024,
     h: 1024,
     draw(ctx: CanvasRenderingContext2D, t: number, shot: Shot) {
-      const lineH = 34;
-      // Rullar uppåt och bromsar in så att satsen hamnar i skärpan mot slutet.
-      const dur = shot.end - shot.start;
-      const k = Math.min(1, t / dur);
-      const ease = 1 - Math.pow(1 - k, 2.2);
-      // Skärpan ligger runt canvas-y ≈ 330. Satsen (rad 22) glider in där mot slutet.
-      const focusY = 330;
-      const y0 = focusY - ease * 22 * lineH;
-      ctx.font = '400 24px "IBM Plex Mono", monospace';
-      ctx.textBaseline = 'middle';
-      LEAN_LINES.forEach((line, i) => {
-        const y = y0 + i * lineH;
-        if (y < -40 || y > 1064) return;
-        const isThm = line.startsWith('theorem');
-        const isDone = line.startsWith('-- inga');
-        let a = line.startsWith('--') || line.startsWith('/--') ? 0.45 : 0.85;
-        if (isThm) a = 1;
-        if (isDone) a = 0.9 * Math.min(1, Math.max(0, (k - 0.75) / 0.12));
-        ctx.fillStyle = isDone ? `rgba(150,255,170,${a})` : `rgba(255,255,255,${a})`;
-        ctx.fillText(line, 60, y);
-      });
-      // Markören.
-      if (Math.floor(t * 2) % 2 === 0) {
-        ctx.fillStyle = 'rgba(255,255,255,0.9)';
-        ctx.fillRect(60, y0 + LEAN_LINES.length * lineH - 14, 14, 28);
-      }
+      const mode = shot.params?.[2] ?? 0;
+      const k = Math.min(1, t / (shot.end - shot.start));
+      if (mode === 1) return drawChat(ctx, t);
+      if (mode === 2) return drawList(ctx, t, k);
+      if (mode === 3) return drawCode(ctx, t);
+      drawLean(ctx, t, k);
     },
   },
   frag: /* glsl */ `
@@ -75,7 +145,7 @@ vec3 scene(vec2 uv, vec2 p) {
   vec3 ro = vec3(0.0, 0.0, -1.0);
   vec3 rd = normalize(vec3(p * 0.95, 1.0));
   vec3 n = vec3(sin(ang), 0.0, -cos(ang));
-  vec3 c0 = vec3(0.0, -0.33, 0.15 - 0.05 * uK);
+  vec3 c0 = vec3(0.0, -0.08, 0.15 - 0.05 * uK);
   float tt = dot(c0 - ro, n) / dot(rd, n);
   vec3 hit = ro + rd * tt;
   vec3 ax = vec3(cos(ang), 0.0, sin(ang));

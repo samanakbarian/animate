@@ -19,7 +19,8 @@
     "check": "pnpm typecheck && pnpm lint && pnpm test",
     "render": "pnpm --filter @nastasteg/render render",
     "frames": "pnpm --filter @nastasteg/render preview",
-    "module-frames": "pnpm --filter @nastasteg/render module-frames"
+    "module-frames": "pnpm --filter @nastasteg/render module-frames",
+    "reel": "pnpm --filter @nastasteg/render reel"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",

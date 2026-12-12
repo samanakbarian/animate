@@ -5,7 +5,34 @@
     "ss": 0,
     "t": 3.6,
     "cx": 0.62,
-    "kalla": "Learning to Set Type (1959), California Vocational Foundation. Prelinger Archives via Internet Archive, https://archive.org/details/Learning1959 – allmän egendom (Public Domain Mark).",
+    "kalla": "Learning to Set Type (1959), California Vocational Foundation. Prelinger Archives via Internet Archive, https://archive.org/details/Learning1959 – allmän egendom.",
     "utdrag": "586.3–589.9 s"
+  },
+  {
+    "id": "anga",
+    "src": "anga.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.38,
+    "kalla": "The Big Train (Part I) (1950). Prelinger Archives via Internet Archive, https://archive.org/details/BigTrain1950 – allmän egendom.",
+    "utdrag": "109–113 s"
+  },
+  {
+    "id": "flyg",
+    "src": "flyg.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.62,
+    "kalla": "Wright Brothers – Part I (1970), US Department of Defense (DIMOC) via Internet Archive, https://archive.org/details/gov.dod.dimoc.21580 – CC0. Flygbilderna är från 1908–09.",
+    "utdrag": "471–475 s"
+  },
+  {
+    "id": "manen",
+    "src": "manen.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.62,
+    "kalla": "Apollo 11 16mm Onboard Film (1969), NASA, via Internet Archive, https://archive.org/details/Apollo1116mmOnboardFilm – NASA-material är fritt (inte upphovsrättsskyddat i USA).",
+    "utdrag": "3113–3117 s"
   }
 ]

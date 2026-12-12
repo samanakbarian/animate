@@ -45,6 +45,7 @@ pnpm build          # bygger hemsidan till apps/web/dist
 pnpm frames -- 12 50 118 --w 1280 --h 720   # stillbilder av filmen till out/preview (snabb visuell kontroll)
 pnpm module-frames -- agenten 15 40 --mobile # stillbilder av en modul på sajten (kör pnpm build först)
 pnpm render         # hela filmen till out/nasta-steg.mp4 (kräver GPU för rimlig tid)
+pnpm reel -- --film gryning   # en Lumen-film till out/gryning.mp4 (utan ljud, ~27 min utan GPU)
 ```
 
 ## Regler som inte får brytas
