@@ -34,41 +34,39 @@ const kretskort = clip('kretskort', 360);
 const sol = clip('sol', 96);
 const svartHal = clip('svart-hal', 360);
 const storta = clip('storta', 960);
+const eamesHjarna = clip('eames-hjarna', 67);
+const eamesHuvud = clip('eames-huvud', 106);
+const eamesLjus = clip('eames-ljus', 336);
+const eamesHal = clip('eames-hal', 192);
 
 /** Arkivtagning: p = [inzoomning, ljusstyrka (0 = standard), värme, färg (0 = svartvitt)]. */
 type P = readonly [number, number, number, number];
 const FARG: P = [0.03, 0, 0.15, 0.9];
 
-// Allt går fortare: glimtar med hårda klipp, varje kortare än den förra.
-const GLIMT: [string, Row['clip'] | null, P, number][] = [
-  ['arkiv', kretskort, [0, 0.8, 0.1, 0.8], 40],
-  ['skarm', null, [0.55, 1.15, 3, 0], 0],
-  ['arkiv', solflamma, [0, 0.8, 0.2, 1], 60],
-  ['arkiv', kablar, [0, 0.8, 0.1, 0.8], 200],
-  ['skarm', null, [0.62, 1.2, 0, 0], 0],
-  ['arkiv', sol, [0, 0, 2.6, 0], 20],
-  ['arkiv', tandning, [0, 0.9, 0.1, 1], 100],
-  ['skarm', null, [0.5, 1.15, 4, 0], 0],
-  ['arkiv', hall, [0, 0.8, 0.1, 0.8], 160],
-  ['arkiv', manen, [0, 0.75, 0.1, 0.6], 60],
-  ['arkiv', ring, [0, 0.68, 0.1, 1], 150],
-  ['skarm', null, [0.55, 1.15, 3, 0], 0],
-  ['arkiv', kretskort, [0, 0.8, 0.1, 0.8], 250],
-  ['arkiv', solflamma, [0, 0.8, 0.2, 1], 160],
+// Allt går fortare: glimtar med hårda klipp, varje kortare än den förra. Maskinens bilder blandas
+// med Eames 1950-talsbilder av tankar som ljus och mönster.
+const GLIMT: [Row['clip'], P, number][] = [
+  [kretskort, [0, 0.8, 0.1, 0.8], 40],
+  [eamesLjus, [0, 0.9, 0.2, 0.7], 150],
+  [solflamma, [0, 0.8, 0.2, 1], 60],
+  [kablar, [0, 0.8, 0.1, 0.8], 200],
+  [eamesHjarna, [0, 0.85, 0.2, 0.7], 10],
+  [sol, [0, 0, 2.6, 0], 20],
+  [tandning, [0, 0.9, 0.1, 1], 100],
+  [eamesHal, [0, 0.85, 0.2, 0.6], 40],
+  [hall, [0, 0.8, 0.1, 0.8], 160],
+  [manen, [0, 0.75, 0.1, 0.6], 60],
+  [eamesLjus, [0, 0.9, 0.2, 0.7], 220],
+  [ring, [0, 0.68, 0.1, 1], 150],
+  [eamesHuvud, [0, 0.9, 0.2, 0.7], 80],
+  [kretskort, [0, 0.8, 0.1, 0.8], 250],
+  [solflamma, [0, 0.8, 0.2, 1], 160],
 ];
 const glimtar: Row[] = [];
 {
-  let d = 0.5;
-  for (const [scene, c, params, from] of GLIMT) {
-    glimtar.push({
-      d,
-      x: 0,
-      scene,
-      params,
-      clip: c ? { ...c, from } : undefined,
-      vad: 'accelerationen',
-      bild: scene === 'skarm' ? 'skärm: kod, Lean eller träning' : `glimt: ${c!.dir.slice(7)}`,
-    });
+  let d = 0.45;
+  for (const [c, params, from] of GLIMT) {
+    glimtar.push({ d, x: 0, scene: 'arkiv', params, clip: { ...c!, from }, vad: 'accelerationen', bild: `glimt: ${c!.dir.slice(7)}` });
     d = Math.max(0.125, d * 0.86);
   }
 }
@@ -76,7 +74,7 @@ const glimtar: Row[] = [];
 const rows: Row[] = [
   // Uppåt: andra steget tänds med jorden under, mellansteget faller bort.
   {
-    d: 3.4,
+    d: 3.0,
     scene: 'arkiv',
     params: [0.05, 0.9, 0.1, 1],
     clip: { ...tandning, from: 60 },
@@ -85,7 +83,7 @@ const rows: Row[] = [
     bild: 'Raketens andra steg tänds, jorden blå under (Apollo)',
   },
   {
-    d: 3.6,
+    d: 3.2,
     x: 0,
     scene: 'arkiv',
     params: [0.07, 0.68, 0.1, 1],
@@ -104,7 +102,7 @@ const rows: Row[] = [
     bild: 'Jorden blir allt mindre bakom rymdskeppet',
   },
   {
-    d: 3.6,
+    d: 3.2,
     x: 0.6,
     scene: 'arkiv',
     params: [0.12, 0.85, 0.05, 0.7],
@@ -123,10 +121,20 @@ const rows: Row[] = [
     bild: 'Rader av datorskåp i en superdatorhall',
   },
   { d: 2.0, x: 0, scene: 'arkiv', params: FARG, clip: { ...kablar, from: 30 }, vad: 'maskinen', bild: 'Kablar och fläktar, tätt' },
+  // Tanken: ljus som tänds i ett huvud (Eames, 1953).
+  {
+    d: 2.2,
+    x: 0.3,
+    scene: 'arkiv',
+    params: [0.1, 0.9, 0.2, 0.7],
+    clip: eamesHuvud,
+    vad: 'tanken',
+    bild: 'Ett huvud i siluett där ljuspunkter tänds (A Communications Primer, 1953)',
+  },
   ...glimtar,
   // Händelsehorisonten.
   {
-    d: 3.5,
+    d: 3.3,
     x: 0,
     scene: 'arkiv',
     params: [0.05, 0.45, 0, 1],

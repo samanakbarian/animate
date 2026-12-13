@@ -27,6 +27,12 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
   härifrån. Klipp aldrig med NASA-loggan (slutet av Plunge-reeln är bortklippt).
 - Det liggande svarta-hål-klippet blir utbränt vitt; kör det med låg ljusstyrka (0,45).
 
+**Tillägg samma dag:** grundaren tyckte de egenritade AI-skärmarna såg plastiga ut. HORISONT är nu bara
+arkiv: ett huvud där ljus tänds och ljusmönster ur Eames _A Communications Primer_ (1953, allmän egendom)
+står för tanken/nätverket. Riktig mikroskopfilm av nervceller som tänder finns under CC BY 4.0 (OIST,
+kräver namngivning i TikTok-texten) men gick inte att ladda ned härifrån – grundaren kan lägga in filen.
+Erpi-filmen _The Nervous System_ (1937) har copyright i titelrutan och används inte.
+
 ---
 
 ## 2026-12-12 (3) – GRYNING: arkivfilm rakt igenom, slutet mot singulariteten

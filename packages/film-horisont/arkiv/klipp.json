@@ -111,5 +111,41 @@
     "hd": true,
     "kalla": "Black Holes Vertical Video: Plunge (2024), NASA Goddard/Jeremy Schnittman och Brian Powell, https://svs.gsfc.nasa.gov/14793 – NASA-material, fritt.",
     "utdrag": "Färden in i ett svart hål, genom händelsehorisonten."
+  },
+  {
+    "id": "eames-hjarna",
+    "src": "primer-huvud.mp4",
+    "ss": 1,
+    "t": 2.8,
+    "cx": 0.5,
+    "kalla": "A Communications Primer (1953), Charles och Ray Eames. Prelinger Archives via Internet Archive, https://archive.org/details/communications_primer – allmän egendom.",
+    "utdrag": "Teckning av en hjärna."
+  },
+  {
+    "id": "eames-huvud",
+    "src": "primer-huvud.mp4",
+    "ss": 6.3,
+    "t": 4.4,
+    "cx": 0.4,
+    "kalla": "A Communications Primer (1953), Charles och Ray Eames. Prelinger Archives via Internet Archive, https://archive.org/details/communications_primer – allmän egendom.",
+    "utdrag": "Ett huvud i siluett där ljus tänds, en tanke tar form."
+  },
+  {
+    "id": "eames-ljus",
+    "src": "primer-ljus.mp4",
+    "ss": 6,
+    "t": 14,
+    "cx": 0.5,
+    "kalla": "A Communications Primer (1953), Charles och Ray Eames. Prelinger Archives via Internet Archive, https://archive.org/details/communications_primer – allmän egendom.",
+    "utdrag": "Ljuspunkter tänds i mönster, som signaler i ett nät."
+  },
+  {
+    "id": "eames-hal",
+    "src": "primer-ljus.mp4",
+    "ss": 26,
+    "t": 8,
+    "cx": 0.5,
+    "kalla": "A Communications Primer (1953), Charles och Ray Eames. Prelinger Archives via Internet Archive, https://archive.org/details/communications_primer – allmän egendom.",
+    "utdrag": "Hålkort, information som mönster."
   }
 ]
