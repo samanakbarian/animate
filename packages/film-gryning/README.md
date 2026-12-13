@@ -20,8 +20,8 @@ RENDER_GL=swiftshader pnpm reel -- --film gryning --out out/gryning.mp4   # hela
 ## Filer
 
 - `src/timeline.ts` – klipplistan (data). Ändra längder, klipp och ordning här.
-- `src/scenes/arkiv.ts` – visar en arkivruta (inzoomning, ljus, värme, färg i `params`).
-- `src/scenes/skarm.ts` – skärm i ett mörkt rum. Lägen: Lean, chatt, Erdőslista, kod, träningslogg.
+- `@nastasteg/lumen/scenes/arkiv` – visar en arkivruta (inzoomning, ljus, värme, färg i `params`).
+- `@nastasteg/lumen/scenes/skarm` – skärm i ett mörkt rum. Lägen: Lean, chatt, Erdőslista, kod, träningslogg.
 - `arkiv/klipp.json` + `arkiv/*.mp4` – korta arkivklipp med källa och licens. Bara fritt material.
 
 ## Klipplista

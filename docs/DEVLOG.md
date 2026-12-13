@@ -5,6 +5,30 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-13 – HORISONT: uppföljaren, 28 s in i ett svart hål
+
+**Vad**
+
+- Ny film `packages/film-horisont` (28 s, 9:16, för nedsaktade Solitude i TikTok). Tar vid där GRYNING
+  slutar: Apollos andra steg tänds och mellansteget faller bort, jorden krymper, jorden försvinner bakom
+  månen (Artemis I, 250 × fortare), en superdatorhall (NASA Ames), 14 allt kortare glimtar med AI-skärmar,
+  och sist NASA Goddards simulering av en färd in i ett svart hål, ned till svart. All film är NASA-material.
+- Scenerna `arkiv` och `skarm` flyttade från GRYNING till `lumen/scenes/` så att båda filmerna delar dem.
+- `scripts/arkiv.mjs` flyttad till `tools/render/arkiv.mjs` (`--film`, `--id`) med nya fält `speed`
+  (tidsförvrängning) och `hd` (1080×1920-rutor för skarpa källor).
+
+**Återstår**
+
+- Grundarens omdöme. Klippen i glimtarna är inte lagda på takt; musiken läggs på i TikTok.
+
+**Fällor**
+
+- NASA SVS har ett JSON-API (`svs.gsfc.nasa.gov/api/<id>`) och images-api.nasa.gov ger mp4 per id; båda fungerar
+  härifrån. Klipp aldrig med NASA-loggan (slutet av Plunge-reeln är bortklippt).
+- Det liggande svarta-hål-klippet blir utbränt vitt; kör det med låg ljusstyrka (0,45).
+
+---
+
 ## 2026-12-12 (3) – GRYNING: arkivfilm rakt igenom, slutet mot singulariteten
 
 **Vad**

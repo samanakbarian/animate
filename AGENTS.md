@@ -25,7 +25,8 @@ Läs inte hela kodbasen. Gå direkt till filen som kartan nedan pekar på.
 | `packages/engine`                    | Delad motor: tid, figurrigg, material, mark, regn, efterbehandling, ljudmotor | något som fler än en film behöver        |
 | `packages/film`                      | Kortfilmen NÄSTA STEG (tidslinje, regi, scener, partitur, HUD, spelare)       | filmen                                   |
 | `packages/lumen`                     | Shadermotor för filmkänsla (korn, halation, arkivbilder), se ADR 0013         | gammal-film-utseendet                    |
-| `packages/film-gryning`              | Kortfilmen GRYNING (1 min, 9:16): klipplista i `timeline.ts`, scener          | GRYNING                                  |
+| `packages/film-gryning`              | Kortfilmen GRYNING (1 min, 9:16): klipplista i `timeline.ts`, arkivklipp      | GRYNING                                  |
+| `packages/film-horisont`             | Uppföljaren HORISONT (28 s, 9:16), samma upplägg som GRYNING                  | HORISONT                                 |
 | `packages/module-<slug>`             | En förklarmodul: manus (`timeline.ts`) + scen (`scene.ts`), se ADR 0004       | en moduls film eller interaktion         |
 | `apps/web/src/lib/interactive.ts`    | Register: vilka moduler som har film + reglage                                | ny modul ska synas på sajten             |
 | `packages/game-<slug>`               | Ett lärspel (`game: GameDefinition`), se ADR 0007                             | ett spel                                 |
@@ -46,6 +47,7 @@ pnpm frames -- 12 50 118 --w 1280 --h 720   # stillbilder av filmen till out/pre
 pnpm module-frames -- agenten 15 40 --mobile # stillbilder av en modul på sajten (kör pnpm build först)
 pnpm render         # hela filmen till out/nasta-steg.mp4 (kräver GPU för rimlig tid)
 pnpm reel -- --film gryning   # en Lumen-film till out/gryning.mp4 (utan ljud, ~27 min utan GPU)
+pnpm arkiv -- --film horisont # packar upp en Lumen-films arkivklipp till bildrutor
 ```
 
 ## Regler som inte får brytas

@@ -23,3 +23,9 @@ låsta till 24 bilder/s. Arkivklipp packas upp till bildrutor och laddas innan b
 - Scener skrivs som 2D-shaders (SDF, brus) i stället för 3D-modeller. Bra för siluetter och ljus,
   dåligt för realistiska människor. Det passar stilen.
 - `packages/engine` och NÄSTA STEG påverkas inte. Lumen kan senare användas av fler filmer.
+
+## Tillägg 2026-12-13
+
+Scener som fler Lumen-filmer använder (`arkiv`, `skarm`) ligger i `packages/lumen/src/scenes/`, inte i en
+films paket, eftersom en film aldrig importerar från en annan. Uppackningen av arkivklipp är gemensam:
+`tools/render/arkiv.mjs --film <namn>`.

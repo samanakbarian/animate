@@ -1,7 +1,7 @@
 // En skärm i ett mörkt rum, sedd snett från sidan och nära. Text rullar uppåt;
 // skärpan ligger på mitten och resten flyter ut. Skärmens kalla ljus mot filmens värme.
 // Texten ritas i ett 2D-lager (uTex1) av `layer.draw`. uP: x = vinkel, y = skärpeavstånd.
-import type { SceneDef, Shot } from '@nastasteg/lumen/reel';
+import type { SceneDef, Shot } from '../reel';
 
 /** Illustrativ Lean-kod. Definitionen av RiemannHypothesis är den i Mathlib; resten är stämning. */
 export const LEAN_LINES = [

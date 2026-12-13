@@ -9,6 +9,8 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 - **GRYNING** (ny kortfilm, 1 min, 9:16, för TikTok, utan text och ljud): `packages/film-gryning` på motorn
   `packages/lumen` (ADR 0013). Arkivfilm rakt igenom (13 fria klipp) + AI-skärmar, accelererande slut mot
   uppskjutning och jorden. `pnpm reel` gör MP4.
+- **HORISONT** (uppföljaren, 28 s, 9:16): `packages/film-horisont`, från raketen ut i rymden, datorhallar och
+  in i ett svart hål. NASA-arkiv. Delar scener med GRYNING via `lumen/scenes/`.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),
   `packages/engine`, `packages/film`, `packages/module-*` (18), `packages/game-*` (12), `tools/render`.
 - **Väg in:** startsidan leder till lärvägen `/lar/forsta-ai` (”Förstå hur AI fungerar på 20 minuter”, sex steg:
@@ -47,7 +49,7 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 
 ## Nästa (i prioritetsordning)
 
-0. **GRYNING:** grundarens synpunkter på hela filmen. Därefter ev. egen syntmusik för en version på sajten.
+0. **GRYNING och HORISONT:** grundarens synpunkter på filmerna. Därefter ev. egen syntmusik för en version på sajten.
 1. **Videoreserven:** på en dator med GPU, kör
    `pnpm render -- --w 1280 --h 720 --crf 26 --out apps/web/public/film/nasta-steg.mp4` och committa filen
    (~20 MB). Spelaren använder den automatiskt utan WebGL2 och på svaga enheter. Filen finns **inte** än.

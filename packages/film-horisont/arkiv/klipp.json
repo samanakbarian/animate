@@ -1,0 +1,115 @@
+[
+  {
+    "id": "tandning",
+    "src": "steg.mp4",
+    "ss": 2,
+    "t": 8,
+    "cx": 0.5,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS FROM HDTV TRANSFERS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Andra steget tänds, jorden under (Apollo, 1960-tal)."
+  },
+  {
+    "id": "ring",
+    "src": "steg.mp4",
+    "ss": 12,
+    "t": 18,
+    "cx": 0.5,
+    "speed": 1.5,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS FROM HDTV TRANSFERS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Mellansteget faller bort, sett från raketen."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4,
+    "t": 14,
+    "cx": 0.5,
+    "speed": 2,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS FROM HDTV TRANSFERS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Jorden krymper bakom rymdskeppet."
+  },
+  {
+    "id": "manen",
+    "src": "jorden.mp4",
+    "ss": 22,
+    "t": 16,
+    "cx": 0.6,
+    "speed": 2,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS FROM HDTV TRANSFERS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Månen glider förbi."
+  },
+  {
+    "id": "solflamma",
+    "src": "solflamma.mp4",
+    "ss": 3,
+    "t": 11,
+    "cx": 0.5,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS FROM HDTV TRANSFERS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Solen bryter fram bakom en planetkant."
+  },
+  {
+    "id": "jordnedgang",
+    "src": "jordnedgang.mp4",
+    "ss": 0,
+    "t": 4.04,
+    "cx": 0.7,
+    "kalla": "Earthset as Orion Prepares for Outbound Powered Flyby (Artemis I, 2022), NASA, https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209 – NASA-material, fritt. 16 minuter, här 250 gånger fortare.",
+    "utdrag": "Jorden försvinner bakom månen."
+  },
+  {
+    "id": "hall",
+    "src": "superdator.mp4",
+    "ss": 3,
+    "t": 13,
+    "cx": 0.5,
+    "kalla": "Ames Research Center Unveils New Modular Supercomputing Facility (2019), NASA Ames, https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb – NASA-material, fritt.",
+    "utdrag": "Rader av datorskåp."
+  },
+  {
+    "id": "kablar",
+    "src": "superdator.mp4",
+    "ss": 33,
+    "t": 15,
+    "cx": 0.5,
+    "kalla": "Ames Research Center Unveils New Modular Supercomputing Facility (2019), NASA Ames, https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb – NASA-material, fritt.",
+    "utdrag": "Kablar och fläktar i en superdator."
+  },
+  {
+    "id": "kretskort",
+    "src": "kretskort.mp4",
+    "ss": 2,
+    "t": 15,
+    "cx": 0.5,
+    "kalla": "Ames Research Center Unveils New Modular Supercomputing Facility (2019), NASA Ames, https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb – NASA-material, fritt.",
+    "utdrag": "Kretskort och minnen."
+  },
+  {
+    "id": "sol",
+    "src": "sol.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.4,
+    "kalla": "SDO Detects Late Phase Solar Flares (2011), NASA/SDO, https://archive.org/details/nasa_tv-SDO_Detects_Late_Phase_Solar_Flares – NASA-material, fritt.",
+    "utdrag": "Solens yta."
+  },
+  {
+    "id": "svart-hal",
+    "src": "svart-hal.mp4",
+    "ss": 0,
+    "t": 15,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Black Hole with Accretion Disk Visualization (2024), NASA Goddard/Jeremy Schnittman, https://svs.gsfc.nasa.gov/14619 – NASA-material, fritt.",
+    "utdrag": "Ett svart hål närmar sig (simulering gjord på NASA:s superdator)."
+  },
+  {
+    "id": "storta",
+    "src": "storta.mp4",
+    "ss": 0,
+    "t": 40,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Black Holes Vertical Video: Plunge (2024), NASA Goddard/Jeremy Schnittman och Brian Powell, https://svs.gsfc.nasa.gov/14793 – NASA-material, fritt.",
+    "utdrag": "Färden in i ett svart hål, genom händelsehorisonten."
+  }
+]

@@ -20,7 +20,8 @@
     "render": "pnpm --filter @nastasteg/render render",
     "frames": "pnpm --filter @nastasteg/render preview",
     "module-frames": "pnpm --filter @nastasteg/render module-frames",
-    "reel": "pnpm --filter @nastasteg/render reel"
+    "reel": "pnpm --filter @nastasteg/render reel",
+    "arkiv": "pnpm --filter @nastasteg/render arkiv"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",

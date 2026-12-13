@@ -8,7 +8,8 @@
     "render": "node render.mjs",
     "preview": "node preview.mjs",
     "module-frames": "node module-frames.mjs",
-    "reel": "node reel.mjs"
+    "reel": "node reel.mjs",
+    "arkiv": "node arkiv.mjs"
   },
   "dependencies": {
     "ffmpeg-static": "^5.2.0",

@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "arkiv": "node scripts/arkiv.mjs",
+    "arkiv": "node ../../tools/render/arkiv.mjs --film gryning",
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {

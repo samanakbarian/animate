@@ -1,7 +1,7 @@
 // Arkivfilm: en bildruta ur ett klipp (uTex0), beskuren för att fylla bilden,
 // med en långsam inzoomning. Svartvitt blir varmt monokromt i filmpasset.
 // uP: x = inzoomning, y = ljusstyrka (0 = standard), z = värme i tonen, w = färg (0 = svartvitt, 1 = källans färg).
-import type { SceneDef } from '@nastasteg/lumen/reel';
+import type { SceneDef } from '../reel';
 
 export const arkiv: SceneDef = {
   frag: /* glsl */ `
