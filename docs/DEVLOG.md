@@ -5,6 +5,30 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-14 – SKYMNING: GRYNINGs spegelbild, en minut till Mad World
+
+**Vad**
+
+- Ny film `packages/film-skymning` (60 s, 9:16). Samma steg som GRYNING från baksidan: vaktpost mot
+  solnedgången (Midway 1942), brand, marscherande led och skyttegrav (1918), bombplan, bomber och ett plan
+  som faller (Memphis Belle 1944), atombomberna vid Bikini (1946), Nagasaki efteråt i färg, Bagdad 1991 i
+  mörkerkikare, siktbild från en styrd bomb, en drönares sikte, och sist jorden från Apollo, till svart.
+- 17 klipp, alla i allmän egendom eller CC0 (amerikanska staten via Internet Archive), källor i `klipp.json`.
+
+**Återstår**
+
+- Grundarens omdöme. Klippen är inte lagda på takten i Mad World.
+
+**Fällor**
+
+- Gränser: inga döda eller skadade i bild, ingen förintelsefilm, inga nazistsymboler. _Here Is Germany_
+  (1945) innehåller lägerbilder – bara ett kort klipp marscherande soldater används.
+- Många arkivfilmer finns bara i hög upplösning som MPEG (1–3 GB); de är ofta radflätade, så urklippen
+  går genom `yadif`. _War As It Really Is_ (1916) var för dålig och användes inte.
+- Atombombsklippen bränns lätt ut till vitt: starta efter blixten och kör låg ljusstyrka (0,55).
+
+---
+
 ## 2026-12-13 – HORISONT: uppföljaren, 28 s in i ett svart hål
 
 **Vad**
