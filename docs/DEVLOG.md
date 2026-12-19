@@ -5,6 +5,28 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-19 – SKYMNING: nutidens krig efter Able-molnet
+
+**Vad**
+
+- Grundaren ville byta allt efter Able-molnet (ruiner, gasklocka, Bagdad, sikte, Atlas-robot) mot
+  moderna krigsmaskiner. Nu: Tomahawk från USS Porter (2017), X-47B (2013), LOCUST-drönare ur
+  rörbatteri (2015), MQ-9 Reaper (2019), en andra Tomahawk i salvan – sedan jorden som vanligt.
+- Jorden (Apollo) är filmernas signatur och ska alltid ligga sist. Låten är nu Lux Aeterna.
+
+**Återstår**
+
+- Grundarens omdöme om den nya slutdelen.
+
+**Fällor**
+
+- Wikimedia (API och upload.wikimedia.org) svarar 429 från den här miljön; grundaren laddade ner
+  källorna själv. Robotblixten i Porter-filmen ligger 1,5 s in i `tomahawk.mp4` (bild 36).
+- LOCUST-svärmen på himlen är för små prickar i 9:16 – bara uppskjutningen används. Animationerna
+  i samma film är hemmagjorda och ska inte med.
+
+---
+
 ## 2026-12-19 – SKYMNING v2: skarpare källor, samma stuk
 
 **Vad**

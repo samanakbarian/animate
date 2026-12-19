@@ -1,6 +1,7 @@
 // SKYMNING – klipplistan. GRYNINGs spegelbild: en minut, stående 9:16, 24 bilder/s.
 // Samma uppfinningar från baksidan: elden blir brand, människor i led, flyget blir bombplan,
-// atomen blir bomben, datorns öga blir ett sikte. Sist jorden, liten och ensam, och mörker.
+// atomen blir bomben, raketen blir en robot och datorns öga en drönare. Sist jorden, liten och
+// ensam, och mörker.
 // Görs för Lux Aeterna (1 min) (läggs på i TikTok). Ingen text i bild. Inga döda eller skadade i bild:
 // förstörelsen syns genom maskiner, eld och tomma platser.
 
@@ -34,18 +35,18 @@ const bomber = clip('bomber', 144);
 const nedslag = clip('nedslag', 144);
 const fall = clip('fall', 384);
 const able = clip('able', 384);
-const ruiner = clip('ruiner', 336);
-const stal = clip('stal', 240);
-const natt = clip('natt', 264);
-const sikte = clip('sikte', 336);
-const missil = clip('missil', 432);
+const tomahawk = clip('tomahawk', 192);
+const x47b = clip('x47b', 120);
+const reaper = clip('reaper', 192);
+const svarm = clip('svarm', 96);
+const salva = clip('salva', 192);
 const jorden = clip('jorden', 168);
 
 /** Arkivtagning: p = [inzoomning, ljusstyrka (0 = standard), värme, färg (0 = svartvitt)]. */
 const SV = [0.04, 0.8, 0.2, 0] as const;
 
-// Nästan allt kommer från Nationalarkivets (NARA) HD-digitaliseringar (720p): skarpare än
-// första versionens DVD-kopior. Bara natt och sikte (1991) och jorden är kvar i SD.
+// Fram till Able-molnet: Nationalarkivets (NARA) HD-digitaliseringar (720p). Efter molnet: nutidens
+// krig ur amerikanska försvarets egna filmer (robotar, drönare). Bara jorden är i SD.
 const rows: Row[] = [
   {
     d: 5.5,
@@ -145,40 +146,49 @@ const rows: Row[] = [
     bild: 'Atombomben Able över Bikiniatollen (1946), sett från luften',
   },
   {
-    d: 4.2,
-    x: 1.0,
+    d: 3.4,
+    x: 0.4,
     scene: 'arkiv',
-    params: [0.04, 0.75, 0.25, 0],
-    clip: { ...ruiner, from: 196 },
-    vad: 'efteråt',
-    bild: 'En utplånad stad, ruiner till horisonten (1945)',
+    params: [0.04, 0.85, 0.1, 0.7],
+    clip: { ...tomahawk, from: 30 },
+    vad: 'raketen → roboten',
+    bild: 'En Tomahawk-robot avfyras från ett örlogsfartyg i natten (2017)',
   },
   {
-    d: 3.0,
+    d: 2.6,
+    x: 0,
     scene: 'arkiv',
-    params: [0.04, 0.75, 0.25, 0],
-    clip: { ...stal, from: 40 },
-    vad: 'efteråt',
-    bild: 'Skelettet av en gasklocka i Nagasaki',
+    params: [0.04, 0.85, 0.15, 0.5],
+    clip: x47b,
+    vad: 'maskinen utan pilot',
+    bild: 'Den obemannade X-47B rullar mot kameran på ett hangarfartyg (2013)',
   },
   {
     d: 2.4,
-    x: 0.4,
-    scene: 'arkiv',
-    params: [0.04, 0.85, 0.1, 0.8],
-    clip: { ...natt, from: 96 },
-    vad: 'datorn → maskinens öga',
-    bild: 'Natten över Bagdad 1991 i mörkerkikare',
-  },
-  { d: 2.6, x: 0, scene: 'arkiv', params: [0.04, 0.85, 0.1, 0.3], clip: sikte, vad: 'siktet', bild: 'Siktbild från en styrd bomb (1991)' },
-  {
-    d: 3.6,
     x: 0,
     scene: 'arkiv',
-    params: [0.04, 0.85, 0.15, 0.8],
-    clip: { ...missil, from: 36 },
-    vad: 'raketen → roboten',
-    bild: 'En robot tänds och lyfter: GRYNINGs raket, men lastad med en stridsspets',
+    params: [0.04, 0.7, 0.15, 0.4],
+    clip: svarm,
+    vad: 'svärmen',
+    bild: 'Drönare skjuts ut ur ett rörbatteri, en i taget (2015)',
+  },
+  {
+    d: 3.4,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.85, 0.15, 0.6],
+    clip: { ...reaper, from: 24 },
+    vad: 'flyget → drönaren',
+    bild: 'En MQ-9 Reaper-drönare över ökenberg (2019)',
+  },
+  {
+    d: 3.4,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.85, 0.1, 0.7],
+    clip: { ...salva, from: 14 },
+    vad: 'salvan',
+    bild: 'Nästa robot i salvan: blixt, rökpelare och ett ljus som stiger mot himlen',
   },
   {
     d: 0,

@@ -13,7 +13,8 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
   in i ett svart hål. NASA-arkiv. Delar scener med GRYNING via `lumen/scenes/`.
 - **SKYMNING** (1 min, 9:16, till Lux Aeterna): `packages/film-skymning`, GRYNINGs spegelbild – krig och
   förstörelse i arkivfilm i allmän egendom, utan döda eller skadade i bild. Version 2 (2026-12-19) med
-  NARA:s HD-digitaliseringar.
+  NARA:s HD-digitaliseringar; efter Able-molnet nutidens krig (Tomahawk, X-47B, drönarsvärm, Reaper),
+  sist jorden som alltid.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),
   `packages/engine`, `packages/film`, `packages/module-*` (18), `packages/game-*` (12), `tools/render`.
 - **Väg in:** startsidan leder till lärvägen `/lar/forsta-ai` (”Förstå hur AI fungerar på 20 minuter”, sex steg:

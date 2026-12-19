@@ -110,52 +110,54 @@
     "utdrag": "240–256 s: Able-bombens moln reser sig över Bikini, sett från luften."
   },
   {
-    "id": "ruiner",
-    "src": "ruiner.mp4",
+    "id": "tomahawk",
+    "src": "tomahawk.mp4",
     "ss": 0,
-    "t": 14,
+    "t": 8,
+    "cx": 0.4,
+    "hd": true,
+    "kalla": "USS Porter Strikes on Syria (2017), US Navy/Mass Communication Specialist 3rd Class Ford Williams, DVIDS 518031, via Wikimedia Commons – allmän egendom (amerikanska staten).",
+    "utdrag": "88,5–96,5 s: en Tomahawk-robot avfyras från jagarens däck i natten, ljusblixt och rökpelare (fisheye)."
+  },
+  {
+    "id": "x47b",
+    "src": "x47b.mp4",
+    "ss": 0,
+    "t": 5,
     "cx": 0.5,
     "hd": true,
-    "kalla": "Hiroshima and Nagasaki Effects (1945–46), US Army/Strategic Bombing Survey. NARA 434-SFF, https://archive.org/details/yt_jzDJb_JVhxk – allmän egendom.",
-    "utdrag": "958–972 s: en utplånad stad, ruiner till horisonten."
+    "kalla": "X-47B Completes First Carrier-based Launch (2013), US Navy/Mass Communication Specialist 3rd Class Sade Lucas, 130514-N-OJ017-001, via Wikimedia Commons – allmän egendom (amerikanska staten).",
+    "utdrag": "9,5–14,5 s: den obemannade X-47B rullar mot kameran på hangarfartyget George H.W. Bush, rakt framifrån."
   },
   {
-    "id": "stal",
-    "src": "stal.mp4",
+    "id": "svarm",
+    "src": "svarm.mp4",
     "ss": 0,
-    "t": 10,
-    "cx": 0.55,
+    "t": 4,
+    "cx": 0.12,
     "hd": true,
-    "kalla": "Hiroshima and Nagasaki Effects (1945–46), US Army/Strategic Bombing Survey. NARA 434-SFF, https://archive.org/details/yt_jzDJb_JVhxk – allmän egendom.",
-    "utdrag": "330–340 s: skelettet av en gasklocka och vridet stål i Nagasaki."
+    "kalla": "LOCUST: Low-Cost UAV Swarm Technology (2015), Office of Naval Research, US Navy, via Wikimedia Commons – allmän egendom (amerikanska staten; Distribution Statement A).",
+    "utdrag": "11,25–15,25 s: drönare skjuts ut ur ett rörbatteri, en i taget, mot himlen."
   },
   {
-    "id": "natt",
-    "src": "natt.mp4",
+    "id": "reaper",
+    "src": "reaper.mp4",
     "ss": 0,
-    "t": 11,
-    "cx": 0.5,
-    "kalla": "Winds of the Storm (1993), US Air Force/DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.611881 – CC0.",
-    "utdrag": "Natten över Bagdad 1991 i mörkerkikare."
-  },
-  {
-    "id": "sikte",
-    "src": "sikte.mp4",
-    "ss": 0,
-    "t": 14,
-    "cx": 0.5,
-    "kalla": "Winds of the Storm (1993), US Air Force/DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.611881 – CC0.",
-    "utdrag": "Siktbild från en styrd bomb (1991)."
-  },
-  {
-    "id": "missil",
-    "src": "missil.mp4",
-    "ss": 0,
-    "t": 18,
-    "cx": 0.48,
+    "t": 8,
+    "cx": 0.58,
     "hd": true,
-    "kalla": "The Air Force Missile Mission (1960-tal), US Air Force. NARA, https://archive.org/details/yt_HrjoW9NmiNM – allmän egendom.",
-    "utdrag": "570–588 s: en Atlas-robot tänds och lyfter. Inga människor i bild."
+    "kalla": "MQ-9 Reaper aerial video (2019), US Air Force/Senior Airman Haley Stevens, DVIDS 708466, via Wikimedia Commons – allmän egendom (amerikanska staten).",
+    "utdrag": "4–12 s: en obemannad MQ-9 Reaper flyger över ökenberg, nära."
+  },
+  {
+    "id": "salva",
+    "src": "salva.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.4,
+    "hd": true,
+    "kalla": "USS Porter Strikes on Syria (2017), US Navy/Mass Communication Specialist 3rd Class Ford Williams, DVIDS 518031, via Wikimedia Commons – allmän egendom (amerikanska staten).",
+    "utdrag": "146–154 s: nästa robot i salvan, blixt, rökpelare och ljuset som stiger mot himlen."
   },
   {
     "id": "jorden",
