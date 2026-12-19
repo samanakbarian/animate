@@ -11,7 +11,7 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
   uppskjutning och jorden. `pnpm reel` gör MP4.
 - **HORISONT** (uppföljaren, 28 s, 9:16): `packages/film-horisont`, från raketen ut i rymden, datorhallar och
   in i ett svart hål. NASA-arkiv. Delar scener med GRYNING via `lumen/scenes/`.
-- **SKYMNING** (1 min, 9:16, till Mad World): `packages/film-skymning`, GRYNINGs spegelbild – krig och
+- **SKYMNING** (1 min, 9:16, till Lux Aeterna): `packages/film-skymning`, GRYNINGs spegelbild – krig och
   förstörelse i arkivfilm i allmän egendom, utan döda eller skadade i bild. Version 2 (2026-12-19) med
   NARA:s HD-digitaliseringar.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),

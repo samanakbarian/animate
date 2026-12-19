@@ -4,7 +4,7 @@ GRYNINGs spegelbild. En minut, stående 9:16. Samma uppfinningar från baksidan:
 människor går i led, flyget blir bombplan, atomen blir bomben och datorns öga blir ett sikte. Sist
 jorden, liten och ensam, och mörker. Trilogin: GRYNING, HORISONT, SKYMNING.
 
-Ingen musik i filmen: den görs för _Mad World_, som läggs på i TikTok där låten är licensierad. Låten
+Ingen musik i filmen: den görs för _Lux Aeterna_ (en minut), som läggs på i TikTok där låten är licensierad. Låten
 får inte bakas in i filen eller användas på ilearnai.se. Ingen text i bild.
 
 **Gränser:** inga döda eller skadade människor i bild och inga identifierbara offer; förstörelsen syns

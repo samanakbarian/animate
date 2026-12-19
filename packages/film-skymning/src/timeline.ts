@@ -1,7 +1,7 @@
 // SKYMNING – klipplistan. GRYNINGs spegelbild: en minut, stående 9:16, 24 bilder/s.
 // Samma uppfinningar från baksidan: elden blir brand, människor i led, flyget blir bombplan,
 // atomen blir bomben, datorns öga blir ett sikte. Sist jorden, liten och ensam, och mörker.
-// Görs för Mad World (läggs på i TikTok). Ingen text i bild. Inga döda eller skadade i bild:
+// Görs för Lux Aeterna (1 min) (läggs på i TikTok). Ingen text i bild. Inga döda eller skadade i bild:
 // förstörelsen syns genom maskiner, eld och tomma platser.
 
 import type { Shot } from '@nastasteg/lumen/reel';
