@@ -168,7 +168,7 @@ const rows: Row[] = [
     x: 0,
     scene: 'arkiv',
     params: [0.04, 0.7, 0.15, 0.4],
-    clip: svarm,
+    clip: { ...svarm, from: 16 },
     vad: 'svärmen',
     bild: 'Drönare skjuts ut ur ett rörbatteri, en i taget (2015)',
   },
