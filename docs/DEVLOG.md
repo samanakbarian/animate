@@ -5,6 +5,28 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-19 – VIRVEL: accelerationen
+
+**Vad**
+
+- Ny film `packages/film-virvel` (1 min, 9:16) om acceleration, RSI och AGI, uppbyggd som SKYMNING
+  (Lumen, `arkiv`-scenen, klipplista i `timeline.ts`, källor i `arkiv/klipp.json`).
+- Bärande bild: Saturn V-kamerans film av steget som faller bort genom ringen (rekursion i en bild),
+  upprepad med Artemis II (2026). Sedan superdatorn Aitken, Webbs spegel, solen, ISS – allt kortare.
+- `lookAt` tunnar ut korn, flimmer och värme mot nutid (18–46 s) och tar tillbaka dem för jorden.
+
+**Återstår**
+
+- Grundarens omdöme och vilken låt filmen ska till.
+
+**Fällor**
+
+- images.nasa.gov fungerar härifrån (`images-assets.nasa.gov/video/<id>/<id>~large.mp4`).
+- Saturn-filmen börjar med Wernher von Braun – används inte. ISS-filmen har en logga uppe till
+  vänster: `cx` ≥ 0,5. Python-`re` med `d: ` träffar även `speed: ` – byt tider för hand.
+
+---
+
 ## 2026-12-19 – SKYMNING: nutidens krig efter Able-molnet
 
 **Vad**

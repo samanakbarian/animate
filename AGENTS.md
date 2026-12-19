@@ -28,6 +28,7 @@ Läs inte hela kodbasen. Gå direkt till filen som kartan nedan pekar på.
 | `packages/film-gryning`              | Kortfilmen GRYNING (1 min, 9:16): klipplista i `timeline.ts`, arkivklipp      | GRYNING                                  |
 | `packages/film-horisont`             | Uppföljaren HORISONT (28 s, 9:16), samma upplägg som GRYNING                  | HORISONT                                 |
 | `packages/film-skymning`             | SKYMNING (1 min, 9:16), GRYNINGs spegelbild: krig och förstörelse i arkivfilm | SKYMNING                                 |
+| `packages/film-virvel`               | VIRVEL (1 min, 9:16): accelerationen, RSI och AGI i NASA-arkivfilm            | VIRVEL                                   |
 | `packages/module-<slug>`             | En förklarmodul: manus (`timeline.ts`) + scen (`scene.ts`), se ADR 0004       | en moduls film eller interaktion         |
 | `apps/web/src/lib/interactive.ts`    | Register: vilka moduler som har film + reglage                                | ny modul ska synas på sajten             |
 | `packages/game-<slug>`               | Ett lärspel (`game: GameDefinition`), se ADR 0007                             | ett spel                                 |

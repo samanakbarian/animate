@@ -15,6 +15,8 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
   förstörelse i arkivfilm i allmän egendom, utan döda eller skadade i bild. Version 2 (2026-12-19) med
   NARA:s HD-digitaliseringar; efter Able-molnet nutidens krig (Tomahawk, X-47B, drönarsvärm, Reaper),
   sist jorden som alltid.
+- **VIRVEL** (1 min, 9:16): `packages/film-virvel`, accelerationen – raketsteg som släpps, superdatorer,
+  Webbs spegel, allt kortare klipp; sist jorden. Bara NASA-film (allmän egendom). Byggd 2026-12-19.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),
   `packages/engine`, `packages/film`, `packages/module-*` (18), `packages/game-*` (12), `tools/render`.
 - **Väg in:** startsidan leder till lärvägen `/lar/forsta-ai` (”Förstå hur AI fungerar på 20 minuter”, sex steg:

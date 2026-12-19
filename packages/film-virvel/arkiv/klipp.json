@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ramp",
+    "src": "ramp.mp4",
+    "ss": 0,
+    "t": 4.4,
+    "cx": 0.45,
+    "hd": true,
+    "kalla": "Saturn V Launch (\"Ultimate Saturn V Launch\"), NASA Marshall, NASA:s bild- och videobibliotek (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "16,8–21,2 s: Saturn V på startplattan, ånga strömmar ur raketen."
+  },
+  {
+    "id": "tandning",
+    "src": "tandning.mp4",
+    "ss": 0,
+    "t": 4.5,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Saturn V Launch (\"Ultimate Saturn V Launch\"), NASA Marshall, NASA:s bild- och videobibliotek (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "32,5–37 s: tändningen, eldklot under raketen."
+  },
+  {
+    "id": "motorer",
+    "src": "motorer.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Saturn V Launch (\"Ultimate Saturn V Launch\"), NASA Marshall, NASA:s bild- och videobibliotek (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "70,5–74,5 s: de fem motorerna brinner, sedda underifrån."
+  },
+  {
+    "id": "lyft",
+    "src": "lyft.mp4",
+    "ss": 0,
+    "t": 5.5,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Saturn V Launch (\"Ultimate Saturn V Launch\"), NASA Marshall, NASA:s bild- och videobibliotek (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "144–149,5 s: raketen stiger mot himlen."
+  },
+  {
+    "id": "tunnel",
+    "src": "tunnel.mp4",
+    "ss": 0,
+    "t": 18,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mercury Gemini Apollo Resource Reel 1 (HD 049, tyst), NASA (images.nasa.gov) – allmän egendom (NASA). Kamerakapselns film från en obemannad Saturn V-flygning.",
+    "utdrag": "2941–2959 s: steget släpper, blixt, och det förbrukade steget faller bort genom ringen tills det är en prick."
+  },
+  {
+    "id": "artemis",
+    "src": "artemis.mp4",
+    "ss": 0,
+    "t": 12,
+    "cx": 0.6,
+    "hd": true,
+    "kalla": "Artemis II Upper Stage Separation (2026), NASA, cmasaw1_20260402015754_3 (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "2–14 s: Orions kamera ser det övre steget släppa och glida bort."
+  },
+  {
+    "id": "kort",
+    "src": "kort.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Ames Research Center Unveils New Modular Supercomputing Facility (2019), B-roll, NASA Ames, ARC-20190821-AAV3214 (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "186–192 s: moderkort med rader av minnen i superdatorn Aitken."
+  },
+  {
+    "id": "kablar",
+    "src": "kablar.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Ames Research Center Unveils New Modular Supercomputing Facility (2019), B-roll, NASA Ames, ARC-20190821-AAV3214 (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "111–117 s: svarta kablar i ett datorskåp."
+  },
+  {
+    "id": "ljus",
+    "src": "ljus.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Ames Research Center Unveils New Modular Supercomputing Facility (2019), B-roll, NASA Ames, ARC-20190821-AAV3214 (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "100–106 s: blått ljus över kabelstegar mellan skåpen."
+  },
+  {
+    "id": "oga",
+    "src": "oga.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.55,
+    "hd": true,
+    "kalla": "Webb Telescope Mirror Beauty Shot Resource Reel (2021), NASA Goddard (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "20–26 s: Webbteleskopets spegel i mörkret, sexkanter i guld."
+  },
+  {
+    "id": "guld",
+    "src": "guld.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.45,
+    "hd": true,
+    "kalla": "Webb Telescope Mirror Beauty Shot Resource Reel (2021), NASA Goddard (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "90–96 s: spegeln i full belysning i hallen."
+  },
+  {
+    "id": "sol",
+    "src": "sol.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.62,
+    "hd": true,
+    "kalla": "NASA's SDO Captures Stunning View of April 17 Solar Flare (2016), NASA Goddard/SDO, GSFC_20160426_SDO_m12224 (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "26–36 s: ett utbrott vid solens rand."
+  },
+  {
+    "id": "norrsken",
+    "src": "norrsken.mp4",
+    "ss": 0,
+    "t": 12,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Earth Views from the International Space Station (2019), NASA, NHQ_2019_0626 (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "50–62 s: norrsken över jordens rand, sett från rymdstationen."
+  },
+  {
+    "id": "bana",
+    "src": "bana.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.6,
+    "hd": true,
+    "kalla": "Orion Solar Array Wing #1 View of SLS Core Stage Separation (2026), NASA, art002m1200912239A (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "160–168 s: jorden glider förbi under Orion."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4,
+    "t": 14,
+    "cx": 0.5,
+    "speed": 2,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Jorden krymper bakom rymdskeppet. Samma slut som i alla filmerna."
+  }
+]
