@@ -25,37 +25,41 @@ RENDER_GL=swiftshader pnpm reel -- --film skymning --out out/skymning.mp4   # ~2
 
 ## Klipplista
 
-| Tid (s)   | Steg                   | Bild                                                             |
-| --------- | ---------------------- | ---------------------------------------------------------------- |
-| 0.0–5.5   | skymningen             | En vaktpost i siluett mot solnedgången över havet (Midway, 1942) |
-| 4.7–9.3   | elden → branden        | Oljecisterner brinner, eld och svart rök                         |
-| 8.7–13.1  | hjulet → leden         | Soldater marscherar i led över ett fält (1918)                   |
-| 13.1–16.3 | maskinen               | Kulspruta i en skyttegrav                                        |
-| 15.8–18.8 | massorna               | Arméer i rader                                                   |
-| 18.2–22.0 | flyget → bombplanen    | Bombplan i formation över molnen (1943)                          |
-| 22.0–25.0 | bomberna               | Bomberna släpps                                                  |
-| 24.6–28.0 | staden                 | Nedslag och rök över en stad, sett ovanifrån                     |
-| 27.6–31.0 | fallet                 | Ett bombplan faller                                              |
-| 31.0–35.4 | atomen → bomben        | Atombomben Able över Bikiniatollen (1946), sett från luften      |
-| 34.8–38.8 | bomben                 | Atombomben Baker: vattenpelaren reser sig                        |
-| 37.8–42.0 | efteråt                | Nagasaki efteråt: ett platt landskap, döda träd (1946)           |
-| 41.4–44.4 | efteråt                | Vridna stålbalkar                                                |
-| 44.0–46.4 | datorn → maskinens öga | Natten över Bagdad 1991 i mörkerkikare                           |
-| 46.4–49.0 | siktet                 | Siktbild från en styrd bomb (1991)                               |
-| 49.0–51.4 | AI → drönaren          | En drönares bild av hus, med sikte                               |
-| 50.2–60.0 | jorden                 | Jorden, liten och ensam bakom rymdskeppet; allt blir mörkt       |
+Version 2 (2026-12-19): nästan allt från Nationalarkivets (NARA) HD-digitaliseringar i 720p och
+uppackat i 1080×1920 (`hd` i `klipp.json`), i stället för första versionens DVD-kopior i 640×480.
+Bara natt, sikte (1991) och jorden är kvar i SD.
+
+| Tid (s)   | Steg                   | Bild                                                            |
+| --------- | ---------------------- | --------------------------------------------------------------- |
+| 0.0–5.5   | skymningen             | En vaktpost med hjälm i siluett mot solnedgången (Midway, 1942) |
+| 4.7–9.3   | elden → branden        | En oljecistern exploderar, eldklot och svart rök                |
+| 8.7–12.9  | hjulet → leden         | Soldater i led med gevär (1918)                                 |
+| 12.9–15.9 | maskinen               | Soldater siktar ur en skyttegrav                                |
+| 15.5–18.7 | krafterna              | En järnvägskanon skjuter                                        |
+| 18.1–21.7 | flyget → bombplanen    | En B-17 i siluett mot solnedgången (1943)                       |
+| 21.7–25.1 | formationen            | Två B-17 i formation, nära                                      |
+| 25.1–27.9 | bomberna               | En bomb faller mot en stad, sedd ur bombplanet                  |
+| 27.9–30.7 | nedslaget              | En bomb slår ner, svart rök                                     |
+| 30.4–33.8 | fallet                 | En ballong träffas, brinner och faller (1918)                   |
+| 33.8–38.8 | atomen → bomben        | Atombomben Able över Bikiniatollen (1946), sett från luften     |
+| 37.8–42.0 | efteråt                | En utplånad stad, ruiner till horisonten (1945)                 |
+| 41.4–44.4 | efteråt                | Skelettet av en gasklocka i Nagasaki                            |
+| 44.0–46.4 | datorn → maskinens öga | Natten över Bagdad 1991 i mörkerkikare                          |
+| 46.4–49.0 | siktet                 | Siktbild från en styrd bomb (1991)                              |
+| 49.0–52.6 | raketen → roboten      | En robot lyfter: GRYNINGs raket, men lastad med en stridsspets  |
+| 51.4–60.0 | jorden                 | Jorden, liten och ensam bakom rymdskeppet; allt blir mörkt      |
 
 ## Källor
 
-Detaljer per klipp i `arkiv/klipp.json`.
+Detaljer per klipp (tider i källan) i `arkiv/klipp.json`. NARA-filmerna är speglingar på Internet
+Archive av Nationalarkivets YouTube-kanal (`yt_<id>`); allt är verk av amerikanska staten.
 
-- The Battle of Midway (1942), John Ford, US Navy. Prelinger/Internet Archive, https://archive.org/details/BattleOfMidway – allmän egendom (amerikanska staten).
-- America Goes Over, Part I (1918), US Army Signal Corps. Prelinger Archives, https://archive.org/details/AmericaG1918 – allmän egendom.
-- Here Is Germany (1945), US Army/Frank Capra-enheten. Internet Archive, https://archive.org/details/HERE_IS_GERMANY – allmän egendom (amerikanska staten).
-- The Memphis Belle: A Story of a Flying Fortress (1944), US Army Air Forces/William Wyler. Internet Archive, https://archive.org/details/TheMemphisBelleAStoryofaFlyingFortress – allmän egendom.
-- Operation Crossroads, Part I (1946), US Joint Task Force One. Prelinger Archives, https://archive.org/details/Operatio1946 – allmän egendom.
-- Operation Crossroads, Part II (1946), US Joint Task Force One. Prelinger Archives, https://archive.org/details/Operatio1946_2 – allmän egendom.
-- Atomic Bomb Physical Damage, Nagasaki (1946), US Army Air Forces/National Archives, https://archive.org/details/USAF-11013 – allmän egendom.
+- The Battle of Midway (1942), John Ford, US Navy. https://archive.org/details/yt_vvzM6LiA-sA – allmän egendom.
+- Flashes of Action (1919), US Army Signal Corps, NARA 111-H. https://archive.org/details/yt_5IGVFs9TYDQ – allmän egendom.
+- Memphis Belle, råmaterial i färg (1943), US Army Air Forces, NARA 342-USAF-19510, rulle 4 och 9.
+  https://archive.org/details/yt_Ggs5H4WWAkA, https://archive.org/details/yt_h6o70v_eub8 – allmän egendom.
+- Operation Crossroads, Able-dagen (1946), 35 mm, NARA 111-ADC-7171. https://archive.org/details/yt_k_9HzUL6kLs – allmän egendom.
+- Hiroshima and Nagasaki Effects (1945–46), NARA. https://archive.org/details/yt_jzDJb_JVhxk – allmän egendom.
+- The Air Force Missile Mission (1960-tal), US Air Force, NARA. https://archive.org/details/yt_HrjoW9NmiNM – allmän egendom.
 - Winds of the Storm (1993), US Air Force/DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.611881 – CC0.
-- Outside the Wire (2009), US Air Force/DoD (DIMOC), https://archive.org/details/gov.dod.dimoc.614767 – CC0.
 - APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).

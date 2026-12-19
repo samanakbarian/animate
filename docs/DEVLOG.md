@@ -5,6 +5,32 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-19 – SKYMNING v2: skarpare källor, samma stuk
+
+**Vad**
+
+- Grundaren ville ha klarare filmer. Nästan alla klipp bytta mot Nationalarkivets (NARA) egna
+  HD-digitaliseringar (720p, speglade på Internet Archive som `yt_<id>`), uppackade i 1080×1920 (`hd`).
+- Samma upplägg och samma look. Nytt: Midway i Technicolor (vakt, oljebrand, nedslag), _Flashes of Action_
+  1919 (led, skyttegrav, järnvägskanon, brinnande ballong i stället för fallande bombplan), Memphis Belles
+  färgade råmaterial (B-17 i solnedgång, formation, bomb över staden), Crossroads i 35 mm, Hiroshima/Nagasaki
+  i HD, och en robotuppskjutning före jorden (speglar Saturn V i GRYNING). Baker, drönaren och _Here Is
+  Germany_ utgick. Kvar i SD: natt, sikte och jorden.
+
+**Återstår**
+
+- Grundarens omdöme. Möjligt: Baker och ett jordklipp i HD.
+
+**Fällor**
+
+- `pnpm frames`/`reel` läser filmens `dist/`: bygg om (`pnpm --filter @nastasteg/film-skymning build`)
+  efter `arkiv`, annars visas gamla bildrutor.
+- NARA:s klipp är 4:3 i 16:9-ram (svarta kanter): håll `cx` mellan ca 0,2 och 0,8.
+- Undvikna: rullar med sårade (Memphis Belle 2, 22, 27, 32), _The Battle of San Pietro_, en hästkadaver i
+  Nagasaki-filmen, och James Stewart som programledare i _The Air Force Missile Mission_.
+
+---
+
 ## 2026-12-14 – SKYMNING: GRYNINGs spegelbild, en minut till Mad World
 
 **Vad**

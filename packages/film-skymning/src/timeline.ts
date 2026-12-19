@@ -23,102 +23,144 @@ interface Row extends Omit<Shot, 'start' | 'end' | 'caption'> {
 }
 
 const clip = (dir: string, count: number) => ({ dir: `frames/${dir}`, count });
-const vakt = clip('vakt', 216);
-const eld = clip('eld', 312);
-const marsch = clip('marsch', 529);
-const skyttegrav = clip('skyttegrav', 192);
-const massor = clip('massor', 144);
-const formation = clip('formation', 360);
-const bomber = clip('bomber', 192);
-const nedslag = clip('nedslag', 240);
-const fall = clip('fall', 288);
+const vakt = clip('vakt', 264);
+const eld = clip('eld', 264);
+const marsch = clip('marsch', 240);
+const skyttegrav = clip('skyttegrav', 240);
+const kanon = clip('kanon', 216);
+const b17 = clip('b17', 336);
+const formation = clip('formation', 216);
+const bomber = clip('bomber', 144);
+const nedslag = clip('nedslag', 144);
+const fall = clip('fall', 384);
 const able = clip('able', 384);
-const baker = clip('baker', 480);
-const nagasaki = clip('nagasaki', 336);
+const ruiner = clip('ruiner', 336);
 const stal = clip('stal', 240);
 const natt = clip('natt', 264);
 const sikte = clip('sikte', 336);
-const dronare = clip('dronare', 192);
+const missil = clip('missil', 432);
 const jorden = clip('jorden', 168);
 
 /** Arkivtagning: p = [inzoomning, ljusstyrka (0 = standard), värme, färg (0 = svartvitt)]. */
-const SV = [0.05, 0, 0.2, 0] as const;
+const SV = [0.04, 0.8, 0.2, 0] as const;
 
+// Nästan allt kommer från Nationalarkivets (NARA) HD-digitaliseringar (720p): skarpare än
+// första versionens DVD-kopior. Bara natt och sikte (1991) och jorden är kvar i SD.
 const rows: Row[] = [
   {
     d: 5.5,
     scene: 'arkiv',
-    params: [0.06, 0.8, 0.3, 0.8],
-    clip: { ...vakt, from: 96, speed: 0.6 },
+    params: [0.04, 0.85, 0.3, 0.8],
+    clip: { ...vakt, from: 49, speed: 0.6 },
     fadeIn: 2,
     vad: 'skymningen',
-    bild: 'En vaktpost i siluett mot solnedgången över havet (Midway, 1942)',
+    bild: 'En vaktpost med hjälm i siluett mot solnedgången över havet (Midway, 1942)',
   },
   {
     d: 4.6,
     x: 0.8,
     scene: 'arkiv',
-    params: [0.05, 0.85, 0.2, 0.9],
-    clip: { ...eld, from: 100 },
+    params: [0.04, 0.85, 0.2, 0.9],
+    clip: { ...eld, from: 60 },
     vad: 'elden → branden',
-    bild: 'Oljecisterner brinner, eld och svart rök',
+    bild: 'En oljecistern exploderar, eldklot och svart rök',
   },
   {
-    d: 4.4,
+    d: 4.2,
     scene: 'arkiv',
     params: SV,
-    clip: { ...marsch, from: 120, speed: 0.8 },
+    clip: { ...marsch, from: 54, speed: 0.8 },
     vad: 'hjulet → leden',
-    bild: 'Soldater marscherar i led över ett fält (1918)',
+    bild: 'Soldater i led med gevär (1918)',
   },
-  { d: 3.2, x: 0, scene: 'arkiv', params: SV, clip: skyttegrav, vad: 'maskinen', bild: 'Kulspruta i en skyttegrav' },
-  { d: 3.0, x: 0.5, scene: 'arkiv', params: [0.05, 0.6, 0.2, 0], clip: { ...massor, from: 80 }, vad: 'massorna', bild: 'Arméer i rader' },
   {
-    d: 3.8,
-    scene: 'arkiv',
-    params: [0.05, 0.7, 0.15, 0.6],
-    clip: { ...formation, from: 72 },
-    vad: 'flyget → bombplanen',
-    bild: 'Bombplan i formation över molnen (1943)',
-  },
-  { d: 3.0, x: 0, scene: 'arkiv', params: [0.04, 0.85, 0.15, 0.6], clip: bomber, vad: 'bomberna', bild: 'Bomberna släpps' },
-  {
-    d: 3.4,
-    x: 0.4,
-    scene: 'arkiv',
-    params: [0.06, 0.85, 0.15, 0.5],
-    clip: nedslag,
-    vad: 'staden',
-    bild: 'Nedslag och rök över en stad, sett ovanifrån',
-  },
-  { d: 3.4, x: 0.4, scene: 'arkiv', params: [0.03, 0.85, 0.15, 0.6], clip: fall, vad: 'fallet', bild: 'Ett bombplan faller' },
-  {
-    d: 4.4,
+    d: 3.0,
     x: 0,
     scene: 'arkiv',
-    params: [0.05, 0.55, 0.1, 0],
-    clip: { ...able, from: 120 },
-    vad: 'atomen → bomben',
-    bild: 'Atombomben Able över Bikiniatollen (1946), sett från luften',
+    params: SV,
+    clip: { ...skyttegrav, from: 40 },
+    vad: 'maskinen',
+    bild: 'Soldater siktar ur en skyttegrav',
   },
   {
-    d: 4.0,
+    d: 3.2,
+    x: 0.4,
     scene: 'arkiv',
-    params: [0.06, 0.75, 0.1, 0],
-    clip: { ...baker, from: 200 },
-    vad: 'bomben',
-    bild: 'Atombomben Baker: vattenpelaren reser sig',
+    params: SV,
+    clip: { ...kanon, from: 70 },
+    vad: 'krafterna',
+    bild: 'En järnvägskanon skjuter',
+  },
+  {
+    d: 3.6,
+    scene: 'arkiv',
+    params: [0.04, 1.0, 0.2, 0.8],
+    clip: b17,
+    vad: 'flyget → bombplanen',
+    bild: 'En B-17 i siluett mot solnedgången (1943)',
+  },
+  {
+    d: 3.4,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.85, 0.15, 0.7],
+    clip: formation,
+    vad: 'formationen',
+    bild: 'Två B-17 i formation, nära',
+  },
+  {
+    d: 2.8,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.8, 0.15, 0.6],
+    clip: { ...bomber, from: 48 },
+    vad: 'bomberna',
+    bild: 'En bomb faller mot en stad, sedd ur bombplanet',
+  },
+  {
+    d: 2.8,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.85, 0.15, 0.8],
+    clip: { ...nedslag, from: 24 },
+    vad: 'nedslaget',
+    bild: 'En bomb slår ner, svart rök',
+  },
+  {
+    d: 3.4,
+    x: 0.3,
+    scene: 'arkiv',
+    params: SV,
+    clip: { ...fall, from: 160, speed: 1.5 },
+    vad: 'fallet',
+    bild: 'En ballong träffas, brinner och faller (1918)',
+  },
+  {
+    d: 5.0,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.75, 0.1, 0],
+    clip: { ...able, from: 30 },
+    vad: 'atomen → bomben',
+    bild: 'Atombomben Able över Bikiniatollen (1946), sett från luften',
   },
   {
     d: 4.2,
     x: 1.0,
     scene: 'arkiv',
-    params: [0.05, 0.8, 0.3, 0.7],
-    clip: nagasaki,
+    params: [0.04, 0.75, 0.25, 0],
+    clip: { ...ruiner, from: 196 },
     vad: 'efteråt',
-    bild: 'Nagasaki efteråt: ett platt landskap, döda träd (1946)',
+    bild: 'En utplånad stad, ruiner till horisonten (1945)',
   },
-  { d: 3.0, scene: 'arkiv', params: [0.06, 0.8, 0.3, 0.6], clip: stal, vad: 'efteråt', bild: 'Vridna stålbalkar' },
+  {
+    d: 3.0,
+    scene: 'arkiv',
+    params: [0.04, 0.75, 0.25, 0],
+    clip: { ...stal, from: 40 },
+    vad: 'efteråt',
+    bild: 'Skelettet av en gasklocka i Nagasaki',
+  },
   {
     d: 2.4,
     x: 0.4,
@@ -130,13 +172,13 @@ const rows: Row[] = [
   },
   { d: 2.6, x: 0, scene: 'arkiv', params: [0.04, 0.85, 0.1, 0.3], clip: sikte, vad: 'siktet', bild: 'Siktbild från en styrd bomb (1991)' },
   {
-    d: 2.4,
+    d: 3.6,
     x: 0,
     scene: 'arkiv',
-    params: [0.04, 0.85, 0.1, 0.3],
-    clip: { ...dronare, from: 48 },
-    vad: 'AI → drönaren',
-    bild: 'En drönares bild av hus, med sikte',
+    params: [0.04, 0.85, 0.15, 0.8],
+    clip: { ...missil, from: 36 },
+    vad: 'raketen → roboten',
+    bild: 'En robot tänds och lyfter: GRYNINGs raket, men lastad med en stridsspets',
   },
   {
     d: 0,
