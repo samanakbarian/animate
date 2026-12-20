@@ -1,0 +1,169 @@
+[
+  {
+    "id": "eldvagg",
+    "src": "eldvagg.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "kalla": "Fire at Malibu (1958), U.S. Forest Service, National Archives (gov.archives.arc.13369) via archive.org – allmän egendom (CC0).",
+    "utdrag": "423–429 s: träd i siluett mot en vägg av eld."
+  },
+  {
+    "id": "eldtorn",
+    "src": "eldtorn.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "kalla": "Fire at Malibu (1958), U.S. Forest Service, National Archives (gov.archives.arc.13369) via archive.org – allmän egendom (CC0).",
+    "utdrag": "444–452 s: lågor som tornar upp sig."
+  },
+  {
+    "id": "hus",
+    "src": "hus.mp4",
+    "ss": 0,
+    "t": 12,
+    "cx": 0.5,
+    "kalla": "Fire at Malibu (1958), U.S. Forest Service, National Archives (gov.archives.arc.13369) via archive.org – allmän egendom (CC0).",
+    "utdrag": "462–474 s: ett hus brinner i sin helhet."
+  },
+  {
+    "id": "eldstorm",
+    "src": "eldstorm.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "kalla": "Fire at Malibu (1958), U.S. Forest Service, National Archives (gov.archives.arc.13369) via archive.org – allmän egendom (CC0).",
+    "utdrag": "211–217 s: eldstorm som dånar genom skogen."
+  },
+  {
+    "id": "eldlinje",
+    "src": "eldlinje.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "kalla": "Fire at Malibu (1958), U.S. Forest Service, National Archives (gov.archives.arc.13369) via archive.org – allmän egendom (CC0).",
+    "utdrag": "231–239 s: eldlinje under rökpelare."
+  },
+  {
+    "id": "bro",
+    "src": "bro.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "kalla": "Tacoma Narrows Bridge Collapse (1940), Prelinger Archives, https://archive.org/details/Tacoma-Narrows_Bridge_Collapse – allmän egendom.",
+    "utdrag": "122–128 s: brobanan vrider sig, filmad från en bil."
+  },
+  {
+    "id": "vrid",
+    "src": "vrid.mp4",
+    "ss": 0,
+    "t": 7,
+    "cx": 0.5,
+    "kalla": "Tacoma Narrows Bridge Collapse (1940), Prelinger Archives, https://archive.org/details/Tacoma-Narrows_Bridge_Collapse – allmän egendom.",
+    "utdrag": "155–162 s: brobanan vrider sig, från sidan."
+  },
+  {
+    "id": "ras",
+    "src": "ras.mp4",
+    "ss": 0,
+    "t": 12,
+    "cx": 0.5,
+    "kalla": "Tacoma Narrows Bridge Collapse (1940), Prelinger Archives, https://archive.org/details/Tacoma-Narrows_Bridge_Collapse – allmän egendom.",
+    "utdrag": "204–216 s: bron rasar ner i vattnet."
+  },
+  {
+    "id": "vulkan",
+    "src": "vulkan.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.5,
+    "kalla": "Eruption of Mount St. Helens, 1980, U.S. Forest Service, National Archives (gov.archives.arc.13364) via archive.org – allmän egendom (CC0).",
+    "utdrag": "1010–1020 s: askmolnet väller upp ur berget."
+  },
+  {
+    "id": "aska",
+    "src": "aska.mp4",
+    "ss": 0,
+    "t": 7,
+    "cx": 0.5,
+    "kalla": "Eruption of Mount St. Helens, 1980, U.S. Forest Service, National Archives (gov.archives.arc.13364) via archive.org – allmän egendom (CC0).",
+    "utdrag": "590–597 s: askpelaren på nära håll."
+  },
+  {
+    "id": "fontan",
+    "src": "fontan.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.5,
+    "kalla": "Eruption of Kilauea (1960), National Audiovisual Center (amerikanska staten), https://archive.org/details/eruptionofkilauea – allmän egendom.",
+    "utdrag": "610–620 s: hög lavafontän."
+  },
+  {
+    "id": "golv",
+    "src": "golv.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "kalla": "Vista Stock Shots: New York Stock Exchange, Prelinger Archives, https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange – allmän egendom.",
+    "utdrag": "1541–1549 s: börsgolvet ovanifrån."
+  },
+  {
+    "id": "papper",
+    "src": "papper.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.5,
+    "kalla": "Vista Stock Shots: New York Stock Exchange, Prelinger Archives, https://archive.org/details/0803_Vista_Stock_Shots_New_York_Stock_Exchange – allmän egendom.",
+    "utdrag": "1651–1661 s: trängsel och papper på börsgolvet."
+  },
+  {
+    "id": "ramp",
+    "src": "ramp.mp4",
+    "ss": 0,
+    "t": 9,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Artemis I Launch Imagery (KSC-20221116-MH-WEL01-0001), NASA (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "13–22 s: Artemis I på startplattan i natten."
+  },
+  {
+    "id": "start",
+    "src": "start.mp4",
+    "ss": 0,
+    "t": 18,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Artemis I Launch Imagery (KSC-20221116-MH-WEL01-0001), NASA (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "22–40 s: tändningen, natten blir dag."
+  },
+  {
+    "id": "flamma",
+    "src": "flamma.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.62,
+    "hd": true,
+    "kalla": "Artemis I Isolated Launch Views (KSC-20221116-MH-AJN01-0001), NASA (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "664,5–674,5 s: följekamerans bild av den väldiga flamman (efter skylten)."
+  },
+  {
+    "id": "pelare",
+    "src": "pelare.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Artemis I Isolated Launch Views (KSC-20221116-MH-AJN01-0001), NASA (images.nasa.gov) – allmän egendom (NASA).",
+    "utdrag": "322–332 s: raketen stiger på sin eldpelare."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4,
+    "t": 14,
+    "cx": 0.5,
+    "speed": 2,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Jorden krymper bakom rymdskeppet. Samma slut som i alla filmerna."
+  }
+]

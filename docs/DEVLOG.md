@@ -5,6 +5,27 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-20 – UPPBROTT: en brand i ett dårhus
+
+**Vad**
+
+- Ny film `packages/film-uppbrott` (55 s, 9:16) på McKennas citat. Grundaren lägger 55 s Carmina
+  Burana från där O Fortuna växlar upp, så hela filmen är fortissimo: tre varv av allt kortare hårda
+  klipp (Malibu 1958, Tacomabron, NYSE, St. Helens, Kilauea) med Artemis I stilla på plattan mellan
+  varven; bron rasar 29–32 s, tändningen 32–38 s, lyftet, jorden från 47 s.
+- Färgklippen behöver färgparametern över 1 (1,6) och lookens mättnad ~1, annars blir elden beige.
+
+**Återstår**
+
+- Tiderna är gissade efter låtens form. Hindenburg uteslöts (inget svar från grundaren).
+
+**Fällor**
+
+- Artemis-rullen (AJN01) har en textskylt ”PATRICK TRACKER” vid 662–663 s; flamklippet börjar 664,5 s.
+- St. Helens-filmen har intervjuer och en tidningsförsättssida – bara 590–597 s och 1010–1020 s används.
+
+---
+
 ## 2026-12-20 – VIRVEL v2: klippt efter O Fortuna
 
 **Vad**
