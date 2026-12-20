@@ -1,8 +1,8 @@
 // VIRVEL – klipplistan. Accelerationen: en minut, stående 9:16, 24 bilder/s.
 // Varje steg lyfter nästa och släpps sedan: raketen, steget som faller bort genom ringen, samma sak
-// igen 2026, sedan maskinerna som bygger maskinerna – och allt går fortare. Tagningarna krymper,
-// övertoningarna blir hårda klipp, filmkornet tunnas ut mot nutid. Sist jorden, och mörker.
-// Ingen text i bild. Ingen musik i filen (läggs på i TikTok).
+// igen 2026, maskinerna som bygger maskinerna – och allt går fortare tills allt brakar loss.
+// Filmkornet tunnas ut mot nutid. Sist jorden, och mörker.
+// Ingen text i bild. Ingen musik i filen (Carmina Burana läggs på i TikTok).
 
 import type { Shot } from '@nastasteg/lumen/reel';
 import type { Look } from '@nastasteg/lumen/film';
@@ -23,7 +23,6 @@ interface Row extends Omit<Shot, 'start' | 'end' | 'caption'> {
 }
 
 const clip = (dir: string, count: number) => ({ dir: `frames/${dir}`, count });
-const ramp = clip('ramp', 106);
 const tandning = clip('tandning', 108);
 const motorer = clip('motorer', 96);
 const lyft = clip('lyft', 132);
@@ -42,46 +41,41 @@ const jorden = clip('jorden', 168);
 /** Arkivtagning: p = [inzoomning, ljusstyrka (0 = standard), värme, färg (0 = svartvitt)]. */
 const F = [0.04, 0.85, 0.15, 0.8] as const;
 
-// Allt från NASA (allmän egendom). Första halvan långsam med övertoningar, sedan allt kortare
-// tagningar och hårda klipp: klipprytmen är själva accelerationen.
+// Byggd på O Fortunas form (Carmina Burana, en minut, läggs på i TikTok): de stora
+// öppningsackorden (tändning, motorer, lyft), den viskande pulserande mitten (steget som släpps,
+// Webbs öga; datorerna bara som korta pulsslag), utbrottet med hårda klipp på en sekund, och
+// jorden på sista ackordet. Allt från NASA (allmän egendom).
 const rows: Row[] = [
   {
-    d: 8.0,
-    scene: 'arkiv',
-    params: [0.04, 0.65, 0.2, 0.8],
-    clip: { ...ramp, speed: 0.55 },
-    fadeIn: 2.4,
-    vad: 'stillheten före',
-    bild: 'Saturn V på startplattan, ånga strömmar ur raketen',
-  },
-  {
-    d: 5.4,
-    x: 1.0,
+    d: 3.8,
     scene: 'arkiv',
     params: [0.04, 0.75, 0.2, 0.9],
-    clip: { ...tandning, speed: 0.8 },
-    vad: 'tändningen',
+    clip: { ...tandning, from: 10, speed: 0.7 },
+    fadeIn: 0.2,
+    vad: 'första ackordet',
     bild: 'Eldklotet under raketen när motorerna tänds',
   },
   {
-    d: 4.8,
+    d: 4.2,
+    x: 0,
     scene: 'arkiv',
     params: F,
     clip: { ...motorer, speed: 0.8 },
-    vad: 'kraften',
+    vad: 'andra ackordet',
     bild: 'De fem motorerna brinner, sedda underifrån',
   },
   {
-    d: 5.0,
+    d: 4.0,
+    x: 0,
     scene: 'arkiv',
     params: F,
-    clip: lyft,
+    clip: { ...lyft, speed: 0.9 },
     vad: 'lyftet',
     bild: 'Raketen stiger mot himlen',
   },
   {
-    d: 7.4,
-    x: 0.6,
+    d: 7.0,
+    x: 1.0,
     scene: 'arkiv',
     params: [0.03, 0.9, 0.1, 0.85],
     clip: { ...tunnel, from: 6 },
@@ -89,7 +83,16 @@ const rows: Row[] = [
     bild: 'Steget lossnar och faller bort genom ringen tills det är en prick',
   },
   {
-    d: 4.4,
+    d: 0.9,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.08, 0.85, 0.1, 0.7],
+    clip: { ...kablar, speed: 2 },
+    vad: 'puls',
+    bild: 'Svarta kablar i ett datorskåp',
+  },
+  {
+    d: 4.2,
     x: 0,
     scene: 'arkiv',
     params: [0.04, 0.85, 0.1, 0.7],
@@ -98,35 +101,17 @@ const rows: Row[] = [
     bild: 'Artemis II: det övre steget släpper och glider bort (2026)',
   },
   {
-    d: 3.4,
+    d: 0.8,
     x: 0,
     scene: 'arkiv',
-    params: F,
-    clip: kort,
-    vad: 'maskinen som bygger maskinen',
-    bild: 'Moderkort med rader av minnen i en superdator',
-  },
-  {
-    d: 3.0,
-    x: 0,
-    scene: 'arkiv',
-    params: [0.04, 0.85, 0.1, 0.7],
-    clip: kablar,
-    vad: 'nervbanorna',
-    bild: 'Svarta kablar i ett datorskåp',
-  },
-  {
-    d: 2.6,
-    x: 0,
-    scene: 'arkiv',
-    params: [0.04, 0.85, 0.1, 0.8],
-    clip: ljus,
-    vad: 'strömmen',
+    params: [0.08, 0.85, 0.1, 0.8],
+    clip: { ...ljus, speed: 3 },
+    vad: 'puls',
     bild: 'Blått ljus över kabelstegarna',
   },
   {
-    d: 2.8,
-    x: 0.4,
+    d: 4.0,
+    x: 0,
     scene: 'arkiv',
     params: [0.04, 0.9, 0.2, 0.9],
     clip: oga,
@@ -134,43 +119,142 @@ const rows: Row[] = [
     bild: 'Webbteleskopets spegel i mörkret, sexkanter i guld',
   },
   {
-    d: 2.4,
+    d: 0.8,
     x: 0,
     scene: 'arkiv',
-    params: [0.04, 0.9, 0.2, 0.9],
-    clip: guld,
-    vad: 'ögat',
-    bild: 'Spegeln i full belysning',
+    params: [0.08, 0.85, 0.1, 0.8],
+    clip: { ...kort, speed: 3 },
+    vad: 'puls',
+    bild: 'Moderkort med rader av minnen i en superdator',
   },
   {
-    d: 1.8,
+    d: 3.4,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.85, 0.1, 0.8],
+    clip: { ...bana, speed: 1.5 },
+    vad: 'farten byggs',
+    bild: 'Jorden glider förbi under rymdskeppet',
+  },
+  {
+    d: 3.0,
+    x: 0.6,
+    scene: 'arkiv',
+    params: [0.04, 0.85, 0.1, 0.9],
+    clip: { ...norrsken, from: 48, speed: 1.5 },
+    vad: 'spänningen',
+    bild: 'Norrsken över jordens rand',
+  },
+  {
+    d: 1.4,
     x: 0,
     scene: 'arkiv',
     params: [0.04, 0.9, 0.2, 0.9],
     clip: { ...sol, from: 24, speed: 1.5 },
-    vad: 'energin',
+    vad: 'utbrottet',
     bild: 'Ett utbrott vid solens rand',
   },
   {
-    d: 1.6,
+    d: 1.2,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.75, 0.2, 0.9],
+    clip: { ...tandning, from: 40 },
+    vad: 'utbrottet',
+    bild: 'Eldklotet igen',
+  },
+  {
+    d: 1.4,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.9, 0.2, 0.9],
+    clip: guld,
+    vad: 'utbrottet',
+    bild: 'Webbs spegel i full belysning',
+  },
+  {
+    d: 1.0,
+    x: 0,
+    scene: 'arkiv',
+    params: F,
+    clip: { ...motorer, from: 50 },
+    vad: 'utbrottet',
+    bild: 'Motorerna',
+  },
+  {
+    d: 0.7,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.08, 0.85, 0.1, 0.7],
+    clip: { ...kablar, from: 80, speed: 3 },
+    vad: 'utbrottet',
+    bild: 'Kablarna',
+  },
+  {
+    d: 1.2,
+    x: 0,
+    scene: 'arkiv',
+    params: F,
+    clip: { ...lyft, from: 70 },
+    vad: 'utbrottet',
+    bild: 'Raketen stiger',
+  },
+  {
+    d: 0.7,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.08, 0.85, 0.1, 0.8],
+    clip: { ...ljus, from: 60, speed: 3 },
+    vad: 'utbrottet',
+    bild: 'Ljuset över kabelstegarna',
+  },
+  {
+    d: 1.2,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.85, 0.1, 0.7],
+    clip: { ...artemis, from: 150, speed: 2 },
+    vad: 'utbrottet',
+    bild: 'Steget glider bort',
+  },
+  {
+    d: 0.7,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.08, 0.85, 0.1, 0.8],
+    clip: { ...kort, from: 70, speed: 3 },
+    vad: 'utbrottet',
+    bild: 'Moderkortet',
+  },
+  {
+    d: 1.0,
     x: 0,
     scene: 'arkiv',
     params: [0.04, 0.85, 0.1, 0.8],
-    clip: { ...bana, speed: 3 },
-    vad: 'farten',
-    bild: 'Jorden glider förbi under rymdskeppet',
+    clip: { ...bana, from: 60, speed: 4 },
+    vad: 'utbrottet',
+    bild: 'Jorden rusar förbi',
   },
   {
-    d: 1.5,
+    d: 1.0,
     x: 0,
     scene: 'arkiv',
     params: [0.04, 0.85, 0.1, 0.9],
-    clip: { ...norrsken, from: 48, speed: 3 },
-    vad: 'farten',
-    bild: 'Norrsken över jordens rand',
+    clip: { ...norrsken, from: 150, speed: 4 },
+    vad: 'utbrottet',
+    bild: 'Norrskenet',
   },
   {
-    d: 1.6,
+    d: 1.0,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.04, 0.9, 0.2, 0.9],
+    clip: { ...guld, from: 80 },
+    vad: 'utbrottet',
+    bild: 'Spegeln',
+  },
+  {
+    d: 1.8,
     x: 0,
     scene: 'arkiv',
     params: [0.03, 0.9, 0.1, 0.85],
@@ -179,13 +263,22 @@ const rows: Row[] = [
     bild: 'Ringen igen: steget som krymper till en prick',
   },
   {
+    d: 1.4,
+    x: 0,
+    scene: 'arkiv',
+    params: [0.03, 0.9, 0.1, 0.85],
+    clip: { ...tunnel, from: 330, speed: 1.5 },
+    vad: 'virveln',
+    bild: 'Pricken försvinner i mörkret',
+  },
+  {
     d: 0,
-    x: 1.2,
+    x: 0.4,
     scene: 'arkiv',
     params: [0.05, 0.9, 0.1, 0.8],
     clip: { ...jorden, speed: 0.72 },
     fadeOut: 0.01,
-    vad: 'jorden',
+    vad: 'sista ackordet',
     bild: 'Jorden, liten och ensam bakom rymdskeppet; allt blir mörkt',
   },
 ];
@@ -224,7 +317,7 @@ const sstep = (a: number, b: number, t: number) => {
 
 /** Gammal film i början; kornet och flimret tunnas ut mot nutid och kommer tillbaka med jorden. */
 export function lookAt(t: number): Partial<Look> {
-  const nu = sstep(18, 46, t) * (1 - sstep(50, 53, t));
+  const nu = sstep(12, 36, t) * (1 - sstep(49, 52, t));
   const ut = sstep(DURATION - 2.2, DURATION - 0.2, t);
   return {
     warmth: 0.3 - 0.2 * nu,

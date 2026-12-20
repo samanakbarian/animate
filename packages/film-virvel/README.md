@@ -1,13 +1,12 @@
 # VIRVEL
 
-Accelerationen, rekursiv självförbättring och AGI. En minut, stående 9:16. Varje steg lyfter nästa
-och släpps sedan: Saturn V tänds och stiger, steget faller bort genom ringen tills det är en prick,
-samma sak igen med Artemis II femtio år senare. Sedan maskinerna som bygger maskinerna – moderkort,
-kablar, ljus – och Webbteleskopets gyllene öga. Tagningarna krymper från åtta sekunder till en och en
-halv, övertoningarna blir hårda klipp och filmkornet tunnas ut mot nutid: klipprytmen är själva
-accelerationen. Sist virveln en gång till, och jorden, som i alla filmerna.
+Accelerationen, rekursiv självförbättring och AGI. En minut, stående 9:16, byggd på formen hos
+O Fortuna (Carmina Burana, en minut): de stora öppningsackorden är tändningen, motorerna och lyftet.
+Den viskande, pulserande mitten är steget som faller bort genom ringen, samma sak igen med Artemis II
+femtio år senare och Webbteleskopets öga i mörkret – datorerna blinkar bara förbi som korta pulsslag.
+Sedan utbrottet: hårda klipp på en sekund av allt på en gång, virveln, och jorden på sista ackordet.
 
-Ingen musik i filmen (läggs på i TikTok). Ingen text i bild. Bara film i allmän egendom (NASA).
+Ingen musik i filmen: _Carmina Burana_ läggs på i TikTok, där den är licensierad. Ingen text i bild. Bara film i allmän egendom (NASA).
 
 Byggd på `@nastasteg/lumen` (ADR 0013) med scenen `lumen/scenes/arkiv`.
 
@@ -23,24 +22,21 @@ RENDER_GL=swiftshader pnpm reel -- --film virvel --out out/virvel.mp4   # ~38 mi
 
 ## Klipplista
 
-| Tid (s)   | Steg                         | Bild                                                              |
-| --------- | ---------------------------- | ----------------------------------------------------------------- |
-| 0.0–8.0   | stillheten före              | Saturn V på startplattan, ånga strömmar ur raketen                |
-| 7.0–12.4  | tändningen                   | Eldklotet under raketen när motorerna tänds                       |
-| 11.6–16.4 | kraften                      | De fem motorerna brinner, sedda underifrån                        |
-| 15.6–20.6 | lyftet                       | Raketen stiger mot himlen                                         |
-| 20.0–27.4 | steget släpps                | Steget lossnar och faller bort genom ringen tills det är en prick |
-| 27.4–31.8 | samma sak igen               | Artemis II: det övre steget släpper och glider bort (2026)        |
-| 31.8–35.2 | maskinen som bygger maskinen | Moderkort med rader av minnen i en superdator                     |
-| 35.2–38.2 | nervbanorna                  | Svarta kablar i ett datorskåp                                     |
-| 38.2–40.8 | strömmen                     | Blått ljus över kabelstegarna                                     |
-| 40.4–43.2 | ögat öppnas                  | Webbteleskopets spegel i mörkret                                  |
-| 43.2–45.6 | ögat                         | Spegeln i full belysning                                          |
-| 45.6–47.4 | energin                      | Ett utbrott vid solens rand                                       |
-| 47.4–49.0 | farten                       | Jorden glider förbi under rymdskeppet                             |
-| 49.0–50.5 | farten                       | Norrsken över jordens rand                                        |
-| 50.5–52.1 | virveln                      | Ringen igen: steget som krymper till en prick                     |
-| 50.9–60.0 | jorden                       | Jorden, liten och ensam bakom rymdskeppet; allt blir mörkt        |
+| Tid (s)   | Del                   | Bild                                                                               |
+| --------- | --------------------- | ---------------------------------------------------------------------------------- |
+| 0.0–3.8   | första ackordet       | Eldklotet under raketen när motorerna tänds                                        |
+| 3.8–8.0   | andra ackordet        | De fem motorerna brinner, sedda underifrån                                         |
+| 8.0–12.0  | lyftet                | Raketen stiger mot himlen                                                          |
+| 11.0–18.0 | mitten: steget släpps | Steget lossnar och faller bort genom ringen tills det är en prick                  |
+| 18.0–18.9 | puls                  | Kablar i ett datorskåp                                                             |
+| 18.9–23.1 | samma sak igen        | Artemis II: det övre steget släpper och glider bort (2026)                         |
+| 23.1–23.9 | puls                  | Blått ljus över kabelstegarna                                                      |
+| 23.9–27.9 | ögat öppnas           | Webbteleskopets spegel i mörkret                                                   |
+| 27.9–28.7 | puls                  | Moderkort i en superdator                                                          |
+| 28.7–34.5 | farten byggs          | Jorden glider förbi; norrsken över jordens rand                                    |
+| 34.5–47.0 | utbrottet             | Tolv hårda klipp på 0,7–1,4 s: solen, elden, spegeln, motorerna, datorerna, jorden |
+| 47.0–50.2 | virveln               | Ringen igen: steget krymper till en prick och försvinner                           |
+| 49.8–60.0 | sista ackordet        | Jorden, liten och ensam bakom rymdskeppet; allt blir mörkt                         |
 
 ## Källor
 

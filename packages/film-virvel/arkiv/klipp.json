@@ -1,15 +1,5 @@
 [
   {
-    "id": "ramp",
-    "src": "ramp.mp4",
-    "ss": 0,
-    "t": 4.4,
-    "cx": 0.45,
-    "hd": true,
-    "kalla": "Saturn V Launch (\"Ultimate Saturn V Launch\"), NASA Marshall, NASA:s bild- och videobibliotek (images.nasa.gov) – allmän egendom (NASA).",
-    "utdrag": "16,8–21,2 s: Saturn V på startplattan, ånga strömmar ur raketen."
-  },
-  {
     "id": "tandning",
     "src": "tandning.mp4",
     "ss": 0,

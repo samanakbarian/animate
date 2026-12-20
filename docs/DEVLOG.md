@@ -5,6 +5,22 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-20 – VIRVEL v2: klippt efter O Fortuna
+
+**Vad**
+
+- Grundaren: början grym, men dramatiken dog vid datorerna (för långa, stillastående klipp). Låten
+  blir Carmina Burana (en minut). Tidslinjen omgjord efter O Fortunas form: öppningsackord (tändning,
+  motorer, lyft) → viskande mitt (steget, Artemis, Webbs öga; datorerna bara 0,8 s pulsslag) →
+  utbrott med tolv hårda klipp à ~1 s → virveln → jorden på sista ackordet. Rampklippet borttaget.
+
+**Återstår**
+
+- Tiderna är gissade efter verkets form, inte efter grundarens klipp av låten. Skiljer de sig: flytta
+  gränserna i `timeline.ts` (del A slutar 12 s, utbrottet börjar 34,5 s, jorden 49,8 s).
+
+---
+
 ## 2026-12-19 – VIRVEL: accelerationen
 
 **Vad**
