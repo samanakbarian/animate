@@ -29,6 +29,8 @@ export interface Look {
   fringe: number;
   /** Övertoning mot vitt (0..1), för slutet. */
   white: number;
+  /** Text ovanpå graderingen och kornet (1) i stället för inbränd i filmen (0): ren vit text. */
+  textAfter: number;
 }
 
 export const DEFAULT_LOOK: Look = {
@@ -45,6 +47,7 @@ export const DEFAULT_LOOK: Look = {
   dust: 0.5,
   fringe: 0.5,
   white: 0,
+  textAfter: 0,
 };
 
 const BRIGHT = /* glsl */ `${HEADER}
@@ -73,7 +76,7 @@ const FINAL = /* glsl */ `${HEADER}${COMMON}
 uniform sampler2D uScene, uNear, uFar, uText;
 uniform vec2 uRes;
 uniform float uFrame, uT;
-uniform float uExposure, uGrain, uHalation, uBloom, uWeave, uFlicker, uLift, uWarmth, uSat, uVignette, uDust, uFringe, uWhite;
+uniform float uExposure, uGrain, uHalation, uBloom, uWeave, uFlicker, uLift, uWarmth, uSat, uVignette, uDust, uFringe, uWhite, uTextAfter;
 
 vec3 tonemap(vec3 x) {
   // Filmisk kurva (Hable) – mjuk axel så högdagrar blöder ut i stället för att klippas.
@@ -102,7 +105,7 @@ void main() {
   // Textskyltar bränns in före tonkurvan så att de glöder och får korn.
   vec4 tx = texture(uText, uv);
   // Färgen i lagret används: vit text lyser, mörk skugga under texten dämpar bakgrunden.
-  col = mix(col, tx.rgb * vec3(1.05, 1.0, 0.92) * 1.2, tx.a * 0.92);
+  col = mix(col, tx.rgb * vec3(1.05, 1.0, 0.92) * 1.2, tx.a * 0.92 * (1.0 - uTextAfter));
 
   vec3 near = texture(uNear, uv).rgb;
   vec3 far = texture(uFar, uv).rgb;
@@ -157,6 +160,12 @@ void main() {
     float on = step(0.72, hash11(floor(uT * 0.5) * 3.7)) * uDust;
     float sline = smoothstep(0.0012, 0.0, abs(vUv.x - sx - (vnoise(vec2(uT * 2.0, 1.0)) - 0.5) * 0.01));
     col = mix(col, col * 1.25 + 0.04, sline * on * 0.5 * (0.6 + 0.4 * vnoise(vec2(vUv.y * 30.0, fr))));
+  }
+
+  // Ren text ovanpå allt (stilla, utan darr och korn) när uTextAfter > 0.
+  if (uTextAfter > 0.0) {
+    vec4 tl = texture(uText, vUv);
+    col = mix(col, tl.rgb, tl.a * uTextAfter);
   }
 
   // Liten dither mot banding i mörka gradienter.
@@ -225,6 +234,7 @@ export class FilmPass {
         uDust: look.dust,
         uFringe: look.fringe,
         uWhite: look.white,
+        uTextAfter: look.textAfter,
       },
       { uScene: scene.tex, uNear: q1.tex, uFar: e1.tex, uText: text },
     );

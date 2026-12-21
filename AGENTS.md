@@ -15,27 +15,28 @@ Läs inte hela kodbasen. Gå direkt till filen som kartan nedan pekar på.
 
 ## Karta
 
-| Sökväg                               | Vad                                                                           | Ändra här när …                          |
-| ------------------------------------ | ----------------------------------------------------------------------------- | ---------------------------------------- |
-| `apps/web`                           | Hemsidan (Astro, statisk)                                                     | sidor, layout, texter, moduler, ordlista |
-| `apps/web/src/content/modules/*.md`  | En fil per förklarmodul (frontmatter = schema)                                | lägga till/ändra en modul                |
-| `apps/web/src/content/glossary.json` | Ordlistan                                                                     | lägga till begrepp                       |
-| `apps/web/src/content/paths.json`    | Lärvägar (`/lar/<id>`), steg av moduldelar, spel och quizfrågor               | ändra eller lägga till en lärväg         |
-| `apps/web/src/content/badges.json`   | Märken på `/framsteg`, regler i `lib/progress.ts`                             | ändra eller lägga till ett märke         |
-| `packages/engine`                    | Delad motor: tid, figurrigg, material, mark, regn, efterbehandling, ljudmotor | något som fler än en film behöver        |
-| `packages/film`                      | Kortfilmen NÄSTA STEG (tidslinje, regi, scener, partitur, HUD, spelare)       | filmen                                   |
-| `packages/lumen`                     | Shadermotor för filmkänsla (korn, halation, arkivbilder), se ADR 0013         | gammal-film-utseendet                    |
-| `packages/film-gryning`              | Kortfilmen GRYNING (1 min, 9:16): klipplista i `timeline.ts`, arkivklipp      | GRYNING                                  |
-| `packages/film-horisont`             | Uppföljaren HORISONT (28 s, 9:16), samma upplägg som GRYNING                  | HORISONT                                 |
-| `packages/film-skymning`             | SKYMNING (1 min, 9:16), GRYNINGs spegelbild: krig och förstörelse i arkivfilm | SKYMNING                                 |
-| `packages/film-virvel`               | VIRVEL (1 min, 9:16): accelerationen, RSI och AGI i NASA-arkivfilm            | VIRVEL                                   |
-| `packages/film-uppbrott`             | UPPBROTT (55 s, 9:16): McKennas ”eld i ett dårhus” och Artemis I som tänds    | UPPBROTT                                 |
-| `packages/module-<slug>`             | En förklarmodul: manus (`timeline.ts`) + scen (`scene.ts`), se ADR 0004       | en moduls film eller interaktion         |
-| `apps/web/src/lib/interactive.ts`    | Register: vilka moduler som har film + reglage                                | ny modul ska synas på sajten             |
-| `packages/game-<slug>`               | Ett lärspel (`game: GameDefinition`), se ADR 0007                             | ett spel                                 |
-| `apps/web/src/content/games.json`    | Spelen på sajten + registret `apps/web/src/lib/games.ts`                      | nytt spel ska synas på sajten            |
-| `tools/render`                       | Export till MP4 och stillbilder (Playwright + ffmpeg)                         | exportkedjan                             |
-| `docs/`                              | Status, devlogg, arkitektur, ADR:er, roadmap                                  | efter varje arbetspass                   |
+| Sökväg                               | Vad                                                                            | Ändra här när …                          |
+| ------------------------------------ | ------------------------------------------------------------------------------ | ---------------------------------------- |
+| `apps/web`                           | Hemsidan (Astro, statisk)                                                      | sidor, layout, texter, moduler, ordlista |
+| `apps/web/src/content/modules/*.md`  | En fil per förklarmodul (frontmatter = schema)                                 | lägga till/ändra en modul                |
+| `apps/web/src/content/glossary.json` | Ordlistan                                                                      | lägga till begrepp                       |
+| `apps/web/src/content/paths.json`    | Lärvägar (`/lar/<id>`), steg av moduldelar, spel och quizfrågor                | ändra eller lägga till en lärväg         |
+| `apps/web/src/content/badges.json`   | Märken på `/framsteg`, regler i `lib/progress.ts`                              | ändra eller lägga till ett märke         |
+| `packages/engine`                    | Delad motor: tid, figurrigg, material, mark, regn, efterbehandling, ljudmotor  | något som fler än en film behöver        |
+| `packages/film`                      | Kortfilmen NÄSTA STEG (tidslinje, regi, scener, partitur, HUD, spelare)        | filmen                                   |
+| `packages/lumen`                     | Shadermotor för filmkänsla (korn, halation, arkivbilder), se ADR 0013          | gammal-film-utseendet                    |
+| `packages/film-gryning`              | Kortfilmen GRYNING (1 min, 9:16): klipplista i `timeline.ts`, arkivklipp       | GRYNING                                  |
+| `packages/film-horisont`             | Uppföljaren HORISONT (28 s, 9:16), samma upplägg som GRYNING                   | HORISONT                                 |
+| `packages/film-skymning`             | SKYMNING (1 min, 9:16), GRYNINGs spegelbild: krig och förstörelse i arkivfilm  | SKYMNING                                 |
+| `packages/film-virvel`               | VIRVEL (1 min, 9:16): accelerationen, RSI och AGI i NASA-arkivfilm             | VIRVEL                                   |
+| `packages/film-uppbrott`             | UPPBROTT (55 s, 9:16): McKennas ”eld i ett dårhus” och Artemis I som tänds     | UPPBROTT                                 |
+| `packages/film-sista`                | THE LAST GENERATION (47 s, 9:16): stockfilm + engelsk TikTok-text, AI i slutet | THE LAST GENERATION                      |
+| `packages/module-<slug>`             | En förklarmodul: manus (`timeline.ts`) + scen (`scene.ts`), se ADR 0004        | en moduls film eller interaktion         |
+| `apps/web/src/lib/interactive.ts`    | Register: vilka moduler som har film + reglage                                 | ny modul ska synas på sajten             |
+| `packages/game-<slug>`               | Ett lärspel (`game: GameDefinition`), se ADR 0007                              | ett spel                                 |
+| `apps/web/src/content/games.json`    | Spelen på sajten + registret `apps/web/src/lib/games.ts`                       | nytt spel ska synas på sajten            |
+| `tools/render`                       | Export till MP4 och stillbilder (Playwright + ffmpeg)                          | exportkedjan                             |
+| `docs/`                              | Status, devlogg, arkitektur, ADR:er, roadmap                                   | efter varje arbetspass                   |
 
 ## Kommandon (pnpm, Node 22)
 

@@ -57,6 +57,8 @@ export interface FilmDef {
   /** Filmens grundlook över tiden (t.ex. vitt i slutet). */
   look?: (t: number) => Partial<Look>;
   caption: CaptionStyle;
+  /** Valfritt eget textlager i stället för skyltarna (ritas i bildens pixlar, före tonkurvan). */
+  text?: (ctx: CanvasRenderingContext2D, w: number, h: number, t: number) => void;
 }
 
 interface LiveScene {
@@ -185,7 +187,8 @@ export class Reel {
     // Textskyltar.
     const ctx = this.textCanvas.getContext('2d')!;
     ctx.clearRect(0, 0, this.w, this.h);
-    drawCaptions(ctx, this.w, this.h, t, def.shots, def.caption);
+    if (def.text) def.text(ctx, this.w, this.h, t);
+    else drawCaptions(ctx, this.w, this.h, t, def.shots, def.caption);
     g.upload(this.textTex, this.textCanvas);
 
     const look = mixLook(

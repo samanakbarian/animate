@@ -5,6 +5,27 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-21 – THE LAST GENERATION: nytt stuk
+
+**Vad**
+
+- Grundaren ville bort från arkivfilm och nå den breda massan. Ny film `packages/film-sista` (47 s,
+  9:16, engelska): ”You are the last generation who …” över vardagsklipp; ”… who grew up without
+  AI.”, en markör som skriver ”Hello. I’ll take it from here.”, jorden: ”… to be the smartest thing
+  on Earth.”
+- Material: Mixkit (bara Free-licensen) och Coverr (ej premium, ej AI-genererat). Förbeskuret till
+  9:16 med ffmpeg, så `cx` är 0,5 i `klipp.json`.
+- Lumen: `FilmDef.text` (eget textlager i stället för skyltarna) och looken `textAfter` (text ovanpå
+  graderingen, ren vit). Båda är valfria; de andra filmerna är oförändrade.
+
+**Fällor**
+
+- Mixkit spärrar (Cloudflare 429) efter ett tjugotal sidanrop i följd; CDN:en (`assets.mixkit.co`)
+  fungerar ändå. Gå långsamt. Pexels och Pixabay svarar 403 härifrån.
+- Lumens standardlook (bloom, lift, värme) gör modern film blek och texten beige; se `lookAt`.
+
+---
+
 ## 2026-12-20 – UPPBROTT: en brand i ett dårhus
 
 **Vad**
