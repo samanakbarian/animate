@@ -20,7 +20,7 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 - **UPPBROTT** (55 s, 9:16, till O Fortunas fortissimo): `packages/film-uppbrott`, McKennas ”a fire in a madhouse” –
   skogsbrand, Tacomabron, börsen, vulkaner i allt kortare hårda klipp; Artemis I tänds; sist jorden. Byggd 2026-12-20.
 - **THE LAST GENERATION** (47 s, 9:16, engelsk text): `packages/film-sista`, nytt stuk – modern fri stockfilm (Mixkit Free,
-  Coverr) och TikTok-text: ”You are the last generation who …”; AI:n skriver själv i slutet; sist jorden. Byggd 2026-12-21.
+  Coverr) och TikTok-text: ”You are the last generation who …”; AI:n skriver själv i slutet; sist jorden. Byggd 2026-12-21; publicerad på TikTok med Enya.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),
   `packages/engine`, `packages/film`, `packages/module-*` (18), `packages/game-*` (12), `tools/render`.
 - **Väg in:** startsidan leder till lärvägen `/lar/forsta-ai` (”Förstå hur AI fungerar på 20 minuter”, sex steg:
