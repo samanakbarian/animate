@@ -5,6 +5,25 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-22 – KARUSELLEN: musikfilm till grundarens egen låt
+
+**Vad**
+
+- Nytt paket `packages/film-karusell` (74 s, svartvitt): mörkare version av grundarens film från 2025.
+  Klippt på slagen i låten, med affischtext på sångens ord. Se paketets README.
+- `arkiv.mjs`: nytt fält `hel` i klipp.json (hela bilden, beskärs i scenen).
+
+**Varför**
+
+- Första filmen med ljud: låten är grundarens egen, så den får ligga i filen. Den checkas inte in.
+- Äldre kopian av Carnival of Souls (480p) valdes före den ”restaurerade” i HD, som är vaxig av brusreducering.
+
+**Fällor**
+
+- Tidskoder från kontaktkartor (`fps=1/N`) ligger upp till N/2 s fel. Välj bildrutor ur de uppackade klippen.
+
+---
+
 ## 2026-12-22 – 3:07 AM v2: skitigare, mer känsla
 
 **Vad**

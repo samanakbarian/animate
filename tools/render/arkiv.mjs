@@ -4,7 +4,7 @@
 //   pnpm arkiv -- --film gryning
 // Fält i klipp.json: id, src, ss (start i källan), t (sekunder ur källan), cx (beskärning, 0 = vänster,
 // 1 = höger), valfritt speed (tidsförvrängning: 100 = hundra gånger fortare) och hd (1080×1920 i
-// stället för 540×960, för skarpa källor).
+// stället för 540×960, för skarpa källor). hel behåller hela bilden (höjd 960); då beskär scenen själv.
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -27,7 +27,8 @@ for (const c of clips) {
   const size = c.hd ? '1080:1920' : '540:960';
   const speed = c.speed ? `setpts=PTS/${c.speed},` : '';
   // Beskär till 9:16 runt cx, skala mjukt, ev. tidsförvrängning, 24 bilder/s.
-  const vf = `crop=ih*9/16:ih:(iw-ih*9/16)*${c.cx}:0,scale=${size}:flags=lanczos,${speed}fps=24`;
+  const crop = c.hel ? 'scale=-2:960:flags=lanczos' : `crop=ih*9/16:ih:(iw-ih*9/16)*${c.cx}:0,scale=${size}:flags=lanczos`;
+  const vf = `${crop},${speed}fps=24`;
   execFileSync(ffmpeg, [
     '-v',
     'error',

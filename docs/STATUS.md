@@ -21,6 +21,8 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
   skogsbrand, Tacomabron, börsen, vulkaner i allt kortare hårda klipp; Artemis I tänds; sist jorden. Byggd 2026-12-20.
 - **THE LAST GENERATION** (47 s, 9:16, engelsk text): `packages/film-sista`, nytt stuk – modern fri stockfilm (Mixkit Free,
   Coverr) och TikTok-text: ”You are the last generation who …”; AI:n skriver själv i slutet; sist jorden. Byggd 2026-12-21; publicerad på TikTok med Enya.
+- **KARUSELLEN** (74 s, 9:16, svartvit, med ljud): `packages/film-karusell`, musikfilm till grundarens egen låt om kapitalets karusell.
+  Klippt på slagen, public domain-film. Byggd 2026-12-22.
 - **3:07 AM** (54 s, 9:16, engelsk text): `packages/film-307`, en natt 2023–2028 där hon lämnar över mer och mer till AI:n,
   som talar genom en röd väckarklocka. Handhållen, mörk, grovkornig (v2). Sist jorden klockan 7:00. Byggd 2026-12-22.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),

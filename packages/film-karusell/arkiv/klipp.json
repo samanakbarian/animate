@@ -1,0 +1,362 @@
+[
+  {
+    "id": "dorr",
+    "src": "dorr.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "2918 s in i källan, 8 s långt. Hon i dörren till det övergivna nöjesfältet."
+  },
+  {
+    "id": "staket",
+    "src": "staket.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "2893 s in i källan, 4 s långt. Hon vid stängslet."
+  },
+  {
+    "id": "bal",
+    "src": "bal.mp4",
+    "ss": 0,
+    "t": 7,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4670 s in i källan, 7 s långt. De dödas dans på håll."
+  },
+  {
+    "id": "sal",
+    "src": "sal.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "2957 s in i källan, 8 s långt. Den tomma danssalen."
+  },
+  {
+    "id": "valv",
+    "src": "valv.mp4",
+    "ss": 0,
+    "t": 5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "2977 s in i källan, 5 s långt. Hon under valven."
+  },
+  {
+    "id": "man1",
+    "src": "man1.mp4",
+    "ss": 0,
+    "t": 4.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4756,4 s in i källan, 4,6 s långt. Den leende döde."
+  },
+  {
+    "id": "man2",
+    "src": "man2.mp4",
+    "ss": 0,
+    "t": 3,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4776 s in i källan, 3 s långt. Den leende döde snurrar."
+  },
+  {
+    "id": "hon",
+    "src": "hon.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4750,4 s in i källan, 6 s långt. Hon dansar, död."
+  },
+  {
+    "id": "vit",
+    "src": "vit.mp4",
+    "ss": 0,
+    "t": 9.5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4700 s in i källan, 9,5 s långt. Hon dansar, vitsminkad."
+  },
+  {
+    "id": "ogon",
+    "src": "ogon.mp4",
+    "ss": 0,
+    "t": 4.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4780,6 s in i källan, 4,4 s långt. Hennes blick."
+  },
+  {
+    "id": "grupp",
+    "src": "grupp.mp4",
+    "ss": 0,
+    "t": 13,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4651,5 s in i källan, 13 s långt. De döda stiger ur vattnet."
+  },
+  {
+    "id": "bojd",
+    "src": "bojd.mp4",
+    "ss": 0,
+    "t": 3,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4785,2 s in i källan, 3 s långt. Mannen böjer henne bakåt."
+  },
+  {
+    "id": "skrack",
+    "src": "skrack.mp4",
+    "ss": 0,
+    "t": 1.8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4788,2 s in i källan, 1,8 s långt. Hon skriker."
+  },
+  {
+    "id": "jakt1",
+    "src": "jakt1.mp4",
+    "ss": 0,
+    "t": 4.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4809 s in i källan, 4,6 s långt. Jakten i trappan."
+  },
+  {
+    "id": "ansikte",
+    "src": "ansikte.mp4",
+    "ss": 0,
+    "t": 1.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4822,6 s in i källan, 1,4 s långt. Ansiktet i riset."
+  },
+  {
+    "id": "par",
+    "src": "par.mp4",
+    "ss": 0,
+    "t": 1.8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4844,8 s in i källan, 1,8 s långt. Två döda."
+  },
+  {
+    "id": "jakt2",
+    "src": "jakt2.mp4",
+    "ss": 0,
+    "t": 9.5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4854,2 s in i källan, 9,5 s långt. Jakten ut på stranden."
+  },
+  {
+    "id": "dans2",
+    "src": "dans2.mp4",
+    "ss": 0,
+    "t": 4.8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4765,4 s in i källan, 4,8 s långt. Hon snurrar."
+  },
+  {
+    "id": "pir",
+    "src": "pir.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4611 s in i källan, 6 s långt. Pelarna mot solen."
+  },
+  {
+    "id": "hastar",
+    "src": "hastar.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "684,6 s in i källan, 8 s långt. Karusellhästar."
+  },
+  {
+    "id": "clown",
+    "src": "clown.mp4",
+    "ss": 0,
+    "t": 2.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "943,3 s in i källan, 2,6 s långt. Skrattande docka."
+  },
+  {
+    "id": "clown2",
+    "src": "clown2.mp4",
+    "ss": 0,
+    "t": 3.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "321,9 s in i källan, 3,4 s långt. Clownautomat."
+  },
+  {
+    "id": "docka",
+    "src": "docka.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "799,4 s in i källan, 4 s långt. Docka med stirrande ögon."
+  },
+  {
+    "id": "docka2",
+    "src": "docka2.mp4",
+    "ss": 0,
+    "t": 2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "1086 s in i källan, 2 s långt. Leende docka."
+  },
+  {
+    "id": "folk",
+    "src": "folk.mp4",
+    "ss": 0,
+    "t": 4.2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "334,4 s in i källan, 4,2 s långt. Folkmassan."
+  },
+  {
+    "id": "folk2",
+    "src": "folk2.mp4",
+    "ss": 0,
+    "t": 5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "715,5 s in i källan, 5 s långt. Folkmassan."
+  },
+  {
+    "id": "pojke",
+    "src": "pojke.mp4",
+    "ss": 0,
+    "t": 2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "956,6 s in i källan, 2 s långt. Pojken som tittar på."
+  },
+  {
+    "id": "ljus",
+    "src": "ljus.mp4",
+    "ss": 0,
+    "t": 3.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "1099 s in i källan, 3,6 s långt. Glödlampor."
+  },
+  {
+    "id": "snurr",
+    "src": "snurr.mp4",
+    "ss": 0,
+    "t": 7.5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "1129 s in i källan, 7,5 s långt. Ljusen snurrar."
+  },
+  {
+    "id": "ring",
+    "src": "ring.mp4",
+    "ss": 0,
+    "t": 3.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "1148,4 s in i källan, 3,4 s långt. Ljusringar."
+  },
+  {
+    "id": "gunga",
+    "src": "gunga.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "753,6 s in i källan, 8 s långt. Fallskärmstornet."
+  },
+  {
+    "id": "sedlar",
+    "src": "sedlar.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/banknotes-falling-on-a-dark-background-18305/",
+    "utdrag": "0 s in i källan, 8 s långt."
+  },
+  {
+    "id": "brand",
+    "src": "brand.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/tower-of-100-dollars-being-burned-with-a-flame-18303/",
+    "utdrag": "2 s in i källan, 8 s långt."
+  },
+  {
+    "id": "hast",
+    "src": "hast.mp4",
+    "ss": 0,
+    "t": 9,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/a-young-woman-riding-a-horse-at-a-carrousel-706/",
+    "utdrag": "0 s in i källan, 9 s långt."
+  },
+  {
+    "id": "tak",
+    "src": "tak.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/carousel-tent-2558/",
+    "utdrag": "0 s in i källan, 8 s långt."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4.55,
+    "t": 5.55,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "NASA, public domain (samma klipp som i packages/film-307)",
+    "utdrag": "Bara jorden; källan går över till månen efter cirka 10 s."
+  }
+]
