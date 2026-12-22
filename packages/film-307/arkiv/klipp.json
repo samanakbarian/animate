@@ -1,0 +1,82 @@
+[
+  {
+    "id": "laptop",
+    "src": "laptop.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/girl-with-insomnia-in-her-computer-in-her-bed-51384/",
+    "utdrag": "0.5–6.5 s i källan, beskuret till 9:16. Kvinnan i sängen framför datorn."
+  },
+  {
+    "id": "mobil",
+    "src": "mobil.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/close-up-shot-of-a-girl-on-her-cell-phone-51391/",
+    "utdrag": "1–7 s i källan, beskuret till 9:16. Ansiktet i mobilens sken, ett litet leende."
+  },
+  {
+    "id": "fonster",
+    "src": "fonster.mp4",
+    "ss": 0,
+    "t": 3.9,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/profile-face-of-a-sleepy-girl-looking-out-the-window-51401/",
+    "utdrag": "8.8–12.7 s i källan, beskuret till 9:16. Profilen mot fönstret, stadens ljus."
+  },
+  {
+    "id": "svara",
+    "src": "svara.mp4",
+    "ss": 0,
+    "t": 4.4,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/girl-using-her-cell-phone-in-her-bed-waiting-to-51395/",
+    "utdrag": "0–4.4 s i källan, beskuret till 9:16. Mobilen i sängen."
+  },
+  {
+    "id": "ensam",
+    "src": "ensam.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/a-visible-looking-worried-woman-walking-through-her-tiny-apartment-51429/",
+    "utdrag": "2.5–8.5 s i källan, beskuret till 9:16. Ensam i lägenheten, ryggen mot rummet."
+  },
+  {
+    "id": "vaken",
+    "src": "vaken.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/portrait-of-a-woman-trying-to-sleep-in-her-bed-51400/",
+    "utdrag": "3.5–9.5 s i källan, beskuret till 9:16. Vaken i sängen, blicken i taket."
+  },
+  {
+    "id": "sover",
+    "src": "sover.mp4",
+    "ss": 0,
+    "t": 7,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/young-woman-lying-in-her-bed-just-before-sleeping-51383/",
+    "utdrag": "17,2–24,2 s i källan, beskuret till 9:16. Hon sover."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4,
+    "t": 14,
+    "cx": 0.5,
+    "speed": 2,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "Jorden krymper bakom rymdskeppet. Samma slut som i alla filmerna."
+  }
+]

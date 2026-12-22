@@ -31,6 +31,7 @@ Läs inte hela kodbasen. Gå direkt till filen som kartan nedan pekar på.
 | `packages/film-virvel`               | VIRVEL (1 min, 9:16): accelerationen, RSI och AGI i NASA-arkivfilm             | VIRVEL                                   |
 | `packages/film-uppbrott`             | UPPBROTT (55 s, 9:16): McKennas ”eld i ett dårhus” och Artemis I som tänds     | UPPBROTT                                 |
 | `packages/film-sista`                | THE LAST GENERATION (47 s, 9:16): stockfilm + engelsk TikTok-text, AI i slutet | THE LAST GENERATION                      |
+| `packages/film-307`                  | 3:07 AM (50 s, 9:16): en nattlig chatt, 2023–2028, där AI:n tar över           | 3:07 AM                                  |
 | `packages/module-<slug>`             | En förklarmodul: manus (`timeline.ts`) + scen (`scene.ts`), se ADR 0004        | en moduls film eller interaktion         |
 | `apps/web/src/lib/interactive.ts`    | Register: vilka moduler som har film + reglage                                 | ny modul ska synas på sajten             |
 | `packages/game-<slug>`               | Ett lärspel (`game: GameDefinition`), se ADR 0007                              | ett spel                                 |

@@ -21,6 +21,8 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
   skogsbrand, Tacomabron, börsen, vulkaner i allt kortare hårda klipp; Artemis I tänds; sist jorden. Byggd 2026-12-20.
 - **THE LAST GENERATION** (47 s, 9:16, engelsk text): `packages/film-sista`, nytt stuk – modern fri stockfilm (Mixkit Free,
   Coverr) och TikTok-text: ”You are the last generation who …”; AI:n skriver själv i slutet; sist jorden. Byggd 2026-12-21; publicerad på TikTok med Enya.
+- **3:07 AM** (50 s, 9:16, engelsk text): `packages/film-307`, en nattlig chatt där människan lämnar över mer till AI:n
+  för varje år, 2023–2028; svart skärm när AI:n talar; sist jorden klockan 7:00. Mixkit Free. Byggd 2026-12-22.
 - **iLearnAI** på https://ilearnai.se (Netlify, gren master, HTTPS, www → ilearnai.se). Monorepo: `apps/web` (Astro),
   `packages/engine`, `packages/film`, `packages/module-*` (18), `packages/game-*` (12), `tools/render`.
 - **Väg in:** startsidan leder till lärvägen `/lar/forsta-ai` (”Förstå hur AI fungerar på 20 minuter”, sex steg:

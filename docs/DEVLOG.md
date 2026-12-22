@@ -5,6 +5,23 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-22 – 3:07 AM: mörkare, mer AI
+
+**Vad**
+
+- Grundaren ville ha ett nytt stuk, mörkare och med mer AI. Ny film `packages/film-307` (50 s, 9:16):
+  en enda chatt klockan 3:07 på natten, 2023–2028. AI:ns svar går från hjälp till beslut; från 2027
+  svarar den på svart skärm. Hon somnar på ”I’ll be you tomorrow.” Klockan blir 7:00 över jorden.
+- Samma kvinna i alla klipp (Mixkits sömnlöshetsserie, id 51383–51429), så filmen har en huvudperson.
+- Texten är data (`rows[].chat`); testerna kontrollerar att varje rad skrivs klart och hinner läsas.
+
+**Fällor**
+
+- Mixkits serverhallsklipp är nästan alla _Restricted_. Kolla `data-license` på klippets sida före nedladdning.
+- `reel --from/--to` går att köra i två halvor samtidigt och foga ihop med `ffmpeg -f concat -c copy`.
+
+---
+
 ## 2026-12-21 – THE LAST GENERATION: nytt stuk
 
 **Vad**

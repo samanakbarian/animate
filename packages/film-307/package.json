@@ -1,0 +1,21 @@
+{
+  "name": "@nastasteg/film-307",
+  "version": "0.1.0",
+  "private": true,
+  "description": "3:07 AM – en chatt mitt i natten där människan lämnar över lite mer till AI:n för varje år. Stående 9:16, engelsk text, fri stockfilm (Mixkit Free), byggd på @nastasteg/lumen.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "arkiv": "node ../../tools/render/arkiv.mjs --film 307",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.0",
+    "@fontsource/jetbrains-mono": "^5.2.0",
+    "@nastasteg/lumen": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
