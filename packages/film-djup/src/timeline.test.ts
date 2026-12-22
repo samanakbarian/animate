@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import klipp from '../arkiv/klipp.json';
-import { BOTTOM, COUNT, DURATION, LINES, MAX, SHOTS, SURFACE, TURN, depthAt } from './timeline';
+import { BOTTOM, COUNT, DURATION, HELLO, LINES, MAX, SHOTS, SURFACE, TURN, depthAt } from './timeline';
 import { GLYPHS } from './glyphs';
 import { SCENES } from './scenes';
 
@@ -29,11 +29,11 @@ describe('10 935 M tidslinje', () => {
     LINES.forEach((l, i) => {
       if (i) expect(l.at).toBeGreaterThanOrEqual(LINES[i - 1].to);
       for (const r of l.rows) {
-        expect(r.length).toBeLessThanOrEqual(17);
-        for (const c of r) expect(GLYPHS[c], c).toBeDefined();
+        expect(r.length).toBeLessThanOrEqual(24);
       }
-      // Tid att läsa: högst tolv tecken i sekunden.
-      expect(l.rows.join(' ').length / (l.to - l.at)).toBeLessThan(12);
+      // Tid att läsa: högst sexton tecken i sekunden, som för undertexter.
+      expect(l.rows.join(' ').length / (l.to - l.at)).toBeLessThan(16);
     });
+    for (const c of HELLO.rows.join('')) expect(GLYPHS[c], c).toBeDefined();
   });
 });

@@ -215,6 +215,9 @@ importers:
 
   packages/film-djup:
     dependencies:
+      '@fontsource/im-fell-dw-pica':
+        specifier: ^5.3.1
+        version: 5.3.1
       '@nastasteg/lumen':
         specifier: workspace:*
         version: link:../lumen
@@ -1036,6 +1039,9 @@ packages:
 
   '@fontsource/ibm-plex-mono@5.3.2':
     resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
+
+  '@fontsource/im-fell-dw-pica@5.3.1':
+    resolution: {integrity: sha512-3eB3yIfC2RKI28qisz8CvDqFt5D6BRXXQPfkzinYvwZDpZ7Ahn55Y+jNwiGz6Ry6PciqVYua5pyZKgLlTSEUQQ==}
 
   '@fontsource/inter@5.3.0':
     resolution: {integrity: sha512-RofMylZmjlJEfELXeNHFWBRcSs75rGU/6bV2S2jfnvv/3rPXPGe0LgUJTklcHZ9lM4OZmAVFhcJPnACfb91A3g==}
@@ -3644,6 +3650,8 @@ snapshots:
   '@fontsource/doto@5.3.1': {}
 
   '@fontsource/ibm-plex-mono@5.3.2': {}
+
+  '@fontsource/im-fell-dw-pica@5.3.1': {}
 
   '@fontsource/inter@5.3.0': {}
 

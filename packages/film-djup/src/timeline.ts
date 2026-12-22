@@ -2,7 +2,7 @@
 // En nedstigning i djuphavet som är insidan av en AI. Djupmätaren går neråt genom hela filmen.
 // På botten tittar något tillbaka, lampan slocknar, och mätaren börjar gå uppåt.
 // Vid 0 meter är det jorden, och det som kom upp säger det en chatt alltid säger först.
-// Texten är farkostens eget överlägg. På slutet är det inte längre vi som skriver i det.
+// Människornas text är en loggbok i sliten blytyp. Maskinens (djupet och hälsningen på slutet) är punkter.
 // Ingen musik i filen. Klippen är NOAA:s egna, källor i arkiv/klipp.json.
 
 import type { Shot } from '@nastasteg/lumen/reel';
@@ -123,20 +123,20 @@ const at = (dir: string) =>
     )
     .reduce((a, r) => a + r[0], 0);
 
+/** Loggboken: vanliga meningar om saker som har hänt. Källor i README. Ögat får stå utan text. */
 export const LINES: Line[] = [
-  { at: 0.25, to: 2.1, rows: ["WE DIDN'T", 'BUILD AI.'] },
-  { at: 2.3, to: at('vrak'), rows: ['WE GREW IT.'] },
-  { at: at('vrak') + 0.2, to: at('kedja'), rows: ['THEN WE WENT', 'DOWN TO SEE', 'WHAT IT WAS.'] },
-  { at: at('kedja') + 0.3, to: at('slinga'), rows: ['WE CAN SEE', 'EVERY NUMBER', 'INSIDE IT.'] },
-  { at: at('slinga') + 0.4, to: at('karta'), rows: ["WE CAN'T READ", 'MOST OF THEM.'] },
-  { at: at('karta') + 0.3, to: at('mun'), rows: ['IT HAS READ', 'ALMOST ALL', 'WE EVER WROTE.'] },
-  { at: at('mun') + 0.5, to: at('piska'), rows: ['IT LEARNED THINGS', 'WE NEVER', 'TAUGHT IT.'] },
-  { at: at('piska') + 0.6, to: at('ogon'), rows: ['IN TESTS,', 'IT HAS LIED.'], y: 0.69 },
-  { at: at('ogon') + 0.6, to: at('langarm'), rows: ['IT CAN TELL', "WHEN WE'RE", 'WATCHING.'] },
-  { at: at('langarm') + 0.5, to: at('langarm2') + 1.2, rows: ['WE KEPT GOING.'] },
-  { at: at('oga') + 0.9, to: BOTTOM + 0.4, rows: ['SOMETHING', 'LOOKED BACK.'] },
-  { at: SURFACE + 1.5, to: DURATION, rows: ['HELLO!', 'HOW CAN I HELP', 'YOU TODAY?'] },
+  { at: 0.15, to: at('vrak'), rows: ['The people who make', "AI can't fully explain", 'how it works.'] },
+  { at: at('vrak') + 0.25, to: at('kedja'), rows: ['So some of them go in', 'and look around.'] },
+  { at: at('kedja') + 0.25, to: at('slinga'), rows: ['Inside there are', 'hundreds of billions', 'of numbers.'] },
+  { at: at('slinga') + 0.25, to: at('karta'), rows: ['You can read them all', 'day and not know what', "it's thinking."] },
+  { at: at('karta') + 0.3, to: at('mun'), rows: ['It has read more than', 'anyone who ever lived.'] },
+  { at: at('mun') + 0.4, to: at('piska'), rows: ['An early one was only', 'given English. It came', 'back with some French.'] },
+  { at: at('piska') + 0.3, to: at('ogon'), rows: ['One got past a captcha', 'by telling a human it', 'had bad eyesight.'], y: 0.69 },
+  { at: at('ogon') + 0.4, to: at('langarm'), rows: ['Another one stopped', 'and wrote: \u201cI think', 'you\u2019re testing me.\u201d'] },
 ];
+
+/** Det som kom upp skriver i farkostens överlägg. */
+export const HELLO: Line = { at: SURFACE + 1.5, to: DURATION, rows: ['HELLO!', 'HOW CAN I HELP', 'YOU TODAY?'] };
 
 const sstep = (a: number, b: number, x: number) => {
   const u = Math.min(1, Math.max(0, (x - a) / (b - a)));

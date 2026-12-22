@@ -15,7 +15,8 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 **Varför**
 
 - Grundaren ville ha samma AI-tema i nytt material. Kopplingen till AI bärs av texten, så AI nämns i första raden.
-- Överlägget är egna punkttecken, som i gamla ROV-kameror; färdiga typsnitt har känts generiska.
+- Första textversionen var svårläst (allt i punkttecken) och lät som AI (”We didn't build AI. We grew it.”). Nu en
+  loggbok i IM Fell med belagda händelser; punkttecknen är bara maskinens. Regler för texten i README.
 
 **Fällor**
 

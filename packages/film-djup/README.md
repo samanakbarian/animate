@@ -5,7 +5,8 @@ insidan av en AI. Djupmätaren går neråt genom hela filmen, något tittar till
 
 - **`src/timeline.ts`**: klipplista (`ned`, `upp`), djupkurvan `depthAt`, texten `LINES` och filmens skick.
 - **`src/scenes.ts`**: undervattenskameran. Blått räknas knappt, så vattnet blir svart; rött behålls som rött.
-- **`src/text.ts`, `src/glyphs.ts`**: farkostens överlägg i egna 5 × 7-punktstecken, inget typsnitt.
+- **`src/text.ts`**: två röster. Människornas loggbok i IM Fell (OFL), maskinens djup och hälsning i egna
+  5 × 7-punktstecken (`src/glyphs.ts`).
 - **`arkiv/`**: NOAA Ocean Exploration (public domain, anges som källa) och Apollos jord. Klippens logotyp
   ligger i övre vänstra hörnet och hamnar utanför utsnittet: håll utsnittets vänsterkant till höger om 0,24.
 
@@ -15,5 +16,11 @@ pnpm --filter @nastasteg/film-djup build
 RENDER_GL=swiftshader pnpm reel -- --film djup --out out/djup.mp4
 ```
 
-Vad texten bygger på: modeller tränas fram snarare än skrivs, vikterna går att läsa men sällan att tolka, och i
-publicerade säkerhetstester har modeller vilselett och ibland sagt att de tror att de testas.
+## Texten
+
+Vanliga meningar om saker som har hänt. Undvik motsatspar (”inte X, utan Y”) och korta ödesrader: de låter som AI.
+
+- Skaparna kan inte helt förklara den: Dario Amodei, _The Urgency of Interpretability_ (2025).
+- Franskan: GPT-2 tränades på sidor där allt utom engelska filtrerats bort, men översatte ändå något från franska.
+- Synfelet och captchan: GPT-4 System Card (2023). Testet var delvis styrt av människor.
+- ”I think you’re testing me”: Claude Sonnet 4.5 System Card (2025).

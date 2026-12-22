@@ -2,10 +2,11 @@
 //   ?render=1&w=1080&h=1920  – för verktygen: exponerar window.__film.renderAt(t)
 //   annars                   – spelar upp i realtid (utan ljud; musiken läggs på i efterhand)
 // ?t=30 hoppar till en tid, ?w/&h styr upplösningen.
+import '@fontsource/im-fell-dw-pica/400.css';
 import { Reel } from '@nastasteg/lumen/reel';
 import { DURATION, SHOTS, lookAt } from './timeline';
 import { SCENES } from './scenes';
-import { drawText } from './text';
+import { LOG_FONT, drawText } from './text';
 
 declare global {
   interface Window {
@@ -20,6 +21,7 @@ const w = Number(q.get('w') || (render ? 1080 : 540));
 const h = Number(q.get('h') || Math.round((w * 16) / 9));
 
 async function start() {
+  await document.fonts.load(`24px ${LOG_FONT}`, 'Aa\u201c\u2019');
   const canvas = document.getElementById('film') as HTMLCanvasElement;
   const reel = new Reel(canvas, w, h, {
     duration: DURATION,
