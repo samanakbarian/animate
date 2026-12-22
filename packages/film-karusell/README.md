@@ -14,7 +14,8 @@ En mörkare version av en film grundaren gjorde 2025: karusell i natten, övergi
 ## Två versioner
 
 - **Hel** (standard): hela låten. Vägen dit, titeln, hon går in; efter kraschen fotspår som tar slut, sedan jorden.
-- **Kort** (`VITE_KORT=1` vid bygget): börjar strax före första slaget, för TikTok. Går direkt till jorden.
+- **Kort** (`VITE_KORT=1` vid bygget): börjar strax före första slaget, för TikTok. Titeln slås in på det slaget.
+  Går direkt till jorden på slutet.
 
 Allt mellan 11,7 och 80,6 s i låten är gemensamt och ligger på samma bildrutor.
 

@@ -204,7 +204,8 @@ export type Card =
 const dyra = (...t: number[]): [number, string][] => ['NU ÄR', 'GODA', 'RÅD', 'DYRA'].map((w, i) => [t[i], w] as [number, string]);
 
 const kortlista: Card[] = [
-  { kind: 'titel', at: 3.55, to: 5.2 },
+  // Helversionen: framför pariserhjulet. Kortversionen: på första slaget.
+  KORT ? { kind: 'titel', at: 13.41, to: 15.1 } : { kind: 'titel', at: 3.55, to: 5.2 },
   { kind: 'ord', at: 15.76, to: 17.84, words: dyra(15.76, 16.64, 17.06, 17.4) },
   { kind: 'stora', at: 17.84, to: 18.72, big: 18.3 },
   { kind: 'sma', at: 18.72, to: 19.28 },

@@ -2,7 +2,7 @@
 // En ren funktion av t. Kort och tider ligger i timeline.ts.
 
 import { cutWord } from './letters';
-import { CARDS, START, type Card } from './timeline';
+import { CARDS, KORT, START, type Card } from './timeline';
 
 const hash = (n: number) => {
   const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
@@ -115,7 +115,8 @@ export function drawText(ctx: CanvasRenderingContext2D, w: number, h: number, t:
   if (c.kind !== 'hoppas') {
     const g = ctx.createLinearGradient(0, h * 0.25, 0, h * 0.55);
     g.addColorStop(0, 'rgba(0,0,0,0.12)');
-    g.addColorStop(1, 'rgba(0,0,0,0.62)');
+    // Titeln i kortversionen ligger på en nästan vit bild och behöver mer mörker.
+    g.addColorStop(1, `rgba(0,0,0,${KORT && c.kind === 'titel' ? 0.88 : 0.62})`);
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, w, h);
   }
