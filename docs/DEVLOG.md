@@ -5,6 +5,25 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-22 – 10 935 M: djuphavet som insidan av en AI
+
+**Vad**
+
+- Nytt paket `packages/film-djup` (66 s): nedstigning med djupmätare, vändning på botten, jorden vid 0 m.
+  Allt material är nytt: NOAA Ocean Explorations djuphavsfilm. Se paketets README.
+
+**Varför**
+
+- Grundaren ville ha samma AI-tema i nytt material. Kopplingen till AI bärs av texten, så AI nämns i första raden.
+- Överlägget är egna punkttecken, som i gamla ROV-kameror; färdiga typsnitt har känts generiska.
+
+**Fällor**
+
+- NOAA:s videor listas via `oceanexplorer.noaa.gov/wp-json/wp/v2/media?media_type=video`. Läs ”Credit” på
+  klippets sida: några är andras (MBARI, NIOZ, UAF) och används inte. `sentry-launch` saknar uppgift.
+
+---
+
 ## 2026-12-22 – KARUSELLEN: musikfilm till grundarens egen låt
 
 **Vad**

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "ner",
+    "src": "ner.mp4",
+    "ss": 0,
+    "t": 4.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1907-dailyupdates-nov16-media-dive09-seafloor-eyes/",
+    "utdrag": "13.1 s in i källan (dive09-seafloor-eyes-1280x720-1.mp4), 4.4 s långt. Farkosten sedd uppifrån, på väg ner."
+  },
+  {
+    "id": "vrak",
+    "src": "vrak.mp4",
+    "ss": 0,
+    "t": 4.9,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/expedition-feature/ex2503-yorktown-mission/",
+    "utdrag": "63.9 s in i källan (yorktown-highlights.mp4), 4.9 s långt. Farkosten vid ett vrak, med kabeln upp."
+  },
+  {
+    "id": "kedja",
+    "src": "kedja.mp4",
+    "ss": 0,
+    "t": 7.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1708-hiding-dark/",
+    "utdrag": "29.8 s in i källan (dark-1280x720-1.mp4), 7.6 s långt. Kolonidjur som ett pärlband av punkter."
+  },
+  {
+    "id": "slinga",
+    "src": "slinga.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1708-siphonophore/",
+    "utdrag": "10 s in i källan (ex1708-siphonophore.mp4), 10 s långt. Kolonidjur i en ögla."
+  },
+  {
+    "id": "karta",
+    "src": "karta.mp4",
+    "ss": 0,
+    "t": 3,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/expedition-feature/ex2503-yorktown-mission/",
+    "utdrag": "127 s in i källan (yorktown-highlights.mp4), 3 s långt. Världskartan på vrakets vägg."
+  },
+  {
+    "id": "karta2",
+    "src": "karta2.mp4",
+    "ss": 0,
+    "t": 3.2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/expedition-feature/ex2503-yorktown-mission/",
+    "utdrag": "138.8 s in i källan (yorktown-highlights.mp4), 3.2 s långt. Världskartan nära, med rost."
+  },
+  {
+    "id": "mun",
+    "src": "mun.mp4",
+    "ss": 0,
+    "t": 8.5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-big-red-jelly/",
+    "utdrag": "7.5 s in i källan (dive01-big-red-jelly-1280x720-1.mp4), 8.5 s långt. Stor röd manet underifrån."
+  },
+  {
+    "id": "piska",
+    "src": "piska.mp4",
+    "ss": 0,
+    "t": 16,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1905-whiplash-squid/",
+    "utdrag": "32 s in i källan (ex1905-whiplash-squid.mp4), 16 s långt. Röd bläckfisk som vänder ögat mot kameran."
+  },
+  {
+    "id": "ogon",
+    "src": "ogon.mp4",
+    "ss": 0,
+    "t": 16,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2304-glass-squid/",
+    "utdrag": "23 s in i källan (dive01-glass-squid-1280x720-1.mp4), 16 s långt. Glasbläckfiskens ögon."
+  },
+  {
+    "id": "langarm",
+    "src": "langarm.mp4",
+    "ss": 0,
+    "t": 4.8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/",
+    "utdrag": "12.2 s in i källan (dive10-bigfin-squid-1280x720-1.mp4), 4.8 s långt. Bigfin squid långt bort i mörkret."
+  },
+  {
+    "id": "langarm2",
+    "src": "langarm2.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/",
+    "utdrag": "34 s in i källan (dive10-bigfin-squid-1280x720-1.mp4), 8 s långt. Bigfin squid nära."
+  },
+  {
+    "id": "oga",
+    "src": "oga.mp4",
+    "ss": 0,
+    "t": 5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1907-anglerfish/",
+    "utdrag": "18 s in i källan (dive12-anglerfish-1280x720-1.mp4), 5 s långt. Marulkens öga."
+  },
+  {
+    "id": "fram",
+    "src": "fram.mp4",
+    "ss": 0,
+    "t": 3,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1907-anglerfish/",
+    "utdrag": "14 s in i källan (dive12-anglerfish-1280x720-1.mp4), 3 s långt. Marulken rakt framifrån."
+  },
+  {
+    "id": "farkost",
+    "src": "farkost.mp4",
+    "ss": 0,
+    "t": 10,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/expedition-feature/ex2503-yorktown-mission/",
+    "utdrag": "104 s in i källan (yorktown-highlights.mp4), 10 s långt. Farkosten liten i mörkret, sedd från håll."
+  },
+  {
+    "id": "armar",
+    "src": "armar.mp4",
+    "ss": 0,
+    "t": 4.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex2107-bigfinsquid/",
+    "utdrag": "74 s in i källan (dive10-bigfin-squid-1280x720-1.mp4), 4.6 s långt. Bigfin squidens armar i strålkastaren."
+  },
+  {
+    "id": "stor",
+    "src": "stor.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive07-bigjelly/",
+    "utdrag": "26 s in i källan (ex2301-dive07-bigjelly-1280x720-1.mp4), 8 s långt. Mörk manet nära."
+  },
+  {
+    "id": "hjalm",
+    "src": "hjalm.mp4",
+    "ss": 0,
+    "t": 8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2104-dives-dive20-media-dive20-helmetjelly/",
+    "utdrag": "17 s in i källan (dive20-helmetjelly-1280x720-1.mp4), 8 s långt. Hjälmmanet."
+  },
+  {
+    "id": "klocka",
+    "src": "klocka.mp4",
+    "ss": 0,
+    "t": 4.5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "NOAA Ocean Exploration, public domain, anges som källa: https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1708-hiding-dark/",
+    "utdrag": "79.5 s in i källan (dark-1280x720-1.mp4), 4.5 s långt. Röd manet."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4.55,
+    "t": 5.55,
+    "cx": 0.5,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "4,55–10,1 s: bara jorden. Före ligger en skymt av rymdskeppet, och efter cirka 10,3 s klipper källan till månen."
+  }
+]

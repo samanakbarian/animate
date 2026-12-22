@@ -1,0 +1,19 @@
+{
+  "name": "@nastasteg/film-djup",
+  "version": "0.1.0",
+  "private": true,
+  "description": "10 935 M – kortfilm: en nedstigning i djuphavet som är en AI:s inre. Stående 9:16, byggd på @nastasteg/lumen.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "arkiv": "node ../../tools/render/arkiv.mjs --film djup",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@nastasteg/lumen": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
