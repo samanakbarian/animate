@@ -13,6 +13,8 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
   Klippt på slagen i låten, med affischtext på sångens ord. Se paketets README.
 - `arkiv.mjs`: nytt fält `hel` i klipp.json (hela bilden, beskärs i scenen).
 
+- Två versioner ur samma klipplista: hela låten (93 s, standard) och kort (74 s, `VITE_KORT=1`). Grundaren saknade början.
+
 **Varför**
 
 - Första filmen med ljud: låten är grundarens egen, så den får ligga i filen. Den checkas inte in.

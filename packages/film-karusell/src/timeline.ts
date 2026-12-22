@@ -1,7 +1,7 @@
 // KARUSELLEN – klipplista. Stående 9:16, 24 bilder/s, svartvitt.
 // Musikfilm till grundarens egen låt ”Tio för de stora (kapitalets karusell)”, en mörkare version av
 // en film från 2025. Alla tider nedan är sekunder IN I LÅTEN, så att klippen kan läsas mot musiken;
-// filmen börjar START sekunder in i den. 144 slag/min, nästan varje klipp ligger på ett slag.
+// filmen börjar START sekunder in i den (0 i helversionen). 144 slag/min, nästan varje klipp ligger på ett slag.
 //
 // De stora: den leende döde mannen i kostym och hans danssällskap. De små: folkmassan i kön.
 // Hon står utanför, går in, ser sig själv dansa och jagas i kapp. Sist snurrar jorden: samma karusell.
@@ -10,10 +10,18 @@
 import type { Shot } from '@nastasteg/lumen/reel';
 import type { Look } from '@nastasteg/lumen/film';
 
-export const START = 11.7;
-export const END = 85.7;
+/** VITE_KORT=1 ger kortversionen (börjar strax före första slaget), annars hela låten. */
+export const KORT = import.meta.env.VITE_KORT === '1';
+/** Heltal bildrutor mellan versionernas starter, så att bildrutorna i mitten sammanfaller. */
+export const START = KORT ? 11.7 : 11.7 - 280 / 24;
+export const END = KORT ? 85.7 : START + 2234 / 24;
 
 export const COUNT: Record<string, number> = {
+  vag: 106,
+  hjul: 62,
+  grind: 144,
+  hus: 120,
+  spar: 336,
   dorr: 192,
   staket: 96,
   bal: 168,
@@ -56,9 +64,13 @@ export const COUNT: Record<string, number> = {
 type Row = [number, string, number, number?, number?, number?, number?, number?];
 
 // prettier-ignore
-const rows: Row[] = [
-  // Hon går in. Första slaget öppnar karusellen.
-  [11.7, 'dorr', 110, 1.03, 1.2, 0, 0.35],
+const alla: Row[] = [
+  // Vägen dit (bara helversionen; kortversionen börjar i dörren).
+  [0, 'vag', 1, 1.03, 1.5, 0, 0],
+  [3.55, 'hjul', 7, 1.03, 0.75, 0, -0.1, 0.75],
+  [5.2, 'grind', 14, 1.03, 1.6, 0, 0.1],
+  [8.16, 'hus', 40, 1.03, 1.2, 0, 0.5],
+  [10.04, 'dorr', 70, 1.03, 1.2, 0, 0.35],
   [13.41, 'clown', 24, 1.03, 1.0, 0.1, -0.75],
   [13.83, 'hastar', 16, 1.06, 0.9, 0.03, 0.0],
   [15.10, 'staket', 1, 1.03, 0.8, 0, 0.1],
@@ -149,13 +161,27 @@ const rows: Row[] = [
   [76.76, 'docka2', 8, 1.08, 0.9, 0.2, -0.35],
   [77.18, 'man1', 62, 1.11, 2.6, 0.04, 0.05],
   [78.86, 'snurr', 62, 1.06, 1.1, 0.7, 0],
-  [80.60, 'jorden', 1, 1.15, 1.0, 0, 0.0, 0.85],
+];
+
+/** Efter kraschen vid 80,6 s. Helversionen: tom sal, fotspår som tar slut, och sist jorden. */
+const slut: Row[] = KORT
+  ? [[80.6, 'jorden', 1, 1.15, 1.0, 0, 0, 0.85]]
+  : [
+      [80.6, 'sal', 104, 1.03, 1.1, 0, 0],
+      [82.3, 'spar', 105, 1.03, 1.3, 0, -0.2, 2],
+      [86.9, 'jorden', 1, 1.15, 1.0, 0, 0, 0.85],
+    ];
+
+const rows: Row[] = [
+  ...(KORT ? [[START, 'dorr', 110, 1.03, 1.2, 0, 0.35] as Row] : []),
+  ...alla.filter(([at]) => !KORT || at > START),
+  ...slut,
 ];
 
 export const DURATION = END - START;
 
 export const SHOTS: Shot[] = rows.map(([at, clip, from, zoom = 1.1, gain = 1, turn = 0, pan = 0, speed = 1], i) => ({
-  start: Math.max(0, at - START),
+  start: i ? at - START : 0,
   end: (rows[i + 1]?.[0] ?? END) - START,
   scene: clip ? 'arkiv' : 'svart',
   params: [zoom, gain, turn, pan] as const,
@@ -167,6 +193,7 @@ export const SHOTS: Shot[] = rows.map(([at, clip, from, zoom = 1.1, gain = 1, tu
  * hoppa: HOPPA, som vid s får ett S och blir HOPPAS. runt: ordet snurrar. ord: ett ord i taget.
  */
 export type Card =
+  | { kind: 'titel'; at: number; to: number }
   | { kind: 'ord'; at: number; to: number; words: [number, string][] }
   | { kind: 'stora'; at: number; to: number; big: number }
   | { kind: 'sma'; at: number; to: number }
@@ -176,7 +203,8 @@ export type Card =
 
 const dyra = (...t: number[]): [number, string][] => ['NU ÄR', 'GODA', 'RÅD', 'DYRA'].map((w, i) => [t[i], w] as [number, string]);
 
-export const CARDS: Card[] = [
+const kortlista: Card[] = [
+  { kind: 'titel', at: 3.55, to: 5.2 },
   { kind: 'ord', at: 15.76, to: 17.84, words: dyra(15.76, 16.64, 17.06, 17.4) },
   { kind: 'stora', at: 17.84, to: 18.72, big: 18.3 },
   { kind: 'sma', at: 18.72, to: 19.28 },
@@ -196,8 +224,9 @@ export const CARDS: Card[] = [
   { kind: 'sma', at: 59.08, to: 59.56 },
   { kind: 'hoppa', at: 63.18, to: 65.43, sub: 63.62, s: 64.56 },
   { kind: 'runt', at: 66.7, to: 67.94 },
-  { kind: 'hoppas', at: 82, to: END },
+  { kind: 'hoppas', at: KORT ? 82 : 88.4, to: END },
 ];
+export const CARDS = kortlista.filter((c) => c.at >= START);
 
 const sstep = (a: number, b: number, t: number) => {
   const k = Math.min(1, Math.max(0, (t - a) / (b - a)));
@@ -209,8 +238,9 @@ export function lookAt(t: number): Partial<Look> {
   const st = t + START;
   const press = sstep(50, 68, st) * (1 - sstep(80, 81, st));
   const ut = sstep(END - 1.6, END - 0.2, st);
+  const upp = KORT ? 0 : 1 - sstep(0, 1.4, st);
   return {
-    exposure: 0.15 - 9 * ut * ut,
+    exposure: 0.15 - 9 * ut * ut - 6 * upp * upp,
     warmth: 0.05,
     saturation: 0.35,
     lift: 0.008 * (1 - ut),

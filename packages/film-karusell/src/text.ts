@@ -66,6 +66,10 @@ function draw(ctx: CanvasRenderingContext2D, w: number, h: number, c: Card, st: 
       stamp(ctx, cur[1], cx, h * 0.6, w * (last ? 0.9 : 0.5), st - cur[0], last ? 1.25 : 1);
       break;
     }
+    case 'titel':
+      stamp(ctx, 'KAPITALETS', cx, h * 0.575, w * 0.42, age);
+      stamp(ctx, 'KARUSELL', cx, h * 0.71, w * 0.88, age - 0.42);
+      break;
     case 'stora':
       stamp(ctx, 'TIO FÖR DE', cx, h * 0.54, w * 0.36, age);
       stamp(ctx, 'STORA', cx, h * 0.725, w * 0.94, st - c.big, 1.15);

@@ -1,5 +1,45 @@
 [
   {
+    "id": "hus",
+    "src": "hus.mp4",
+    "ss": 0,
+    "t": 5,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "2846,5 s in i källan, 5 s långt. I lustiga huset."
+  },
+  {
+    "id": "grind",
+    "src": "grind.mp4",
+    "ss": 0,
+    "t": 6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4570,2 s in i källan, 6 s långt. Hon kommer genom grinden."
+  },
+  {
+    "id": "hjul",
+    "src": "hjul.mp4",
+    "ss": 0,
+    "t": 2.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Coney Island, U.S.A. (Prelinger), public domain: https://archive.org/details/ConeyIslandU",
+    "utdrag": "38,6 s in i källan, 2,6 s långt. Pariserhjulet i gryningen."
+  },
+  {
+    "id": "vag",
+    "src": "vag.mp4",
+    "ss": 0,
+    "t": 4.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4561 s in i källan, 4,4 s långt. Vägen mot nöjesfältet."
+  },
+  {
     "id": "dorr",
     "src": "dorr.mp4",
     "ss": 0,
@@ -348,6 +388,16 @@
     "hel": true,
     "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/carousel-tent-2558/",
     "utdrag": "0 s in i källan, 8 s långt."
+  },
+  {
+    "id": "spar",
+    "src": "spar.mp4",
+    "ss": 0,
+    "t": 14,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "Carnival of Souls (Herk Harvey, 1962), public domain: https://archive.org/details/CarnivalofSouls",
+    "utdrag": "4883,5 s in i källan, 14 s långt. Fotspåren som tar slut."
   },
   {
     "id": "jorden",

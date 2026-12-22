@@ -1,6 +1,6 @@
 # KARUSELLEN
 
-Musikfilm (74 s, 9:16, svartvit) till grundarens egen låt ”Tio för de stora (kapitalets karusell)”.
+Musikfilm (9:16, svartvit; hel 93 s, kort 74 s) till grundarens egen låt ”Tio för de stora (kapitalets karusell)”.
 En mörkare version av en film grundaren gjorde 2025: karusell i natten, övergivet nöjesfält, folk som
 åker runt framför skyskraporna.
 
@@ -8,6 +8,13 @@ En mörkare version av en film grundaren gjorde 2025: karusell i natten, övergi
 - **De små:** folkmassan i kön. ”fem för de små” är pyttelitet.
 - **Hon** står utanför, går in, ser sig själv dansa och jagas i kapp.
 - **HOPPA** blir **HOPPAS** när sången sjunger det. Sist snurrar jorden, med bara ”hoppas”.
+
+## Två versioner
+
+- **Hel** (standard): hela låten. Vägen dit, titeln, hon går in; efter kraschen fotspår som tar slut, sedan jorden.
+- **Kort** (`VITE_KORT=1` vid bygget): börjar strax före första slaget, för TikTok. Går direkt till jorden.
+
+Allt mellan 11,7 och 80,6 s i låten är gemensamt och ligger på samma bildrutor.
 
 ## Klippning på musiken
 
@@ -18,8 +25,10 @@ svart bild. Vridningen och nötningen ökar mot slutet.
 Låten är grundarens och ligger **inte** i repot. Den läggs på efter rendering:
 
 ```bash
-RENDER_GL=swiftshader pnpm reel -- --film karusell --out out/karusell-stum.mp4
-ffmpeg -i out/karusell-stum.mp4 -ss 11.7 -t 74 -i lat.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k out/karusell.mp4
+RENDER_GL=swiftshader pnpm reel -- --film karusell --out out/stum.mp4                # hel
+ffmpeg -i out/stum.mp4 -ss 0.033 -i lat.mp3 -map 0:v -map 1:a -shortest -c:v copy -c:a aac -b:a 256k out/karusellen-hel.mp4
+VITE_KORT=1 RENDER_GL=swiftshader pnpm reel -- --film karusell --out out/stum.mp4    # kort
+ffmpeg -i out/stum.mp4 -ss 11.7 -t 74 -i lat.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k out/karusellen.mp4
 ```
 
 ## Material
