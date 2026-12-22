@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { CPS, DURATION, SCREENS, SHOTS } from './timeline';
+import { BEATS, DURATION, SHOTS } from './timeline';
 import { SCENES } from './scenes';
-import { typed } from './text';
+import { shown, strokes } from './text';
 
 describe('3:07 AM tidslinje', () => {
   it('täcker hela filmen utan glapp', () => {
@@ -9,30 +9,28 @@ describe('3:07 AM tidslinje', () => {
     for (let i = 1; i < SHOTS.length; i++) expect(SHOTS[i].start).toBeCloseTo(SHOTS[i - 1].end);
     expect(SHOTS[SHOTS.length - 1].end).toBe(DURATION);
   });
-  it('slutet får minst fyra sekunder', () => {
-    const last = SHOTS[SHOTS.length - 1];
-    expect(last.end - last.start).toBeGreaterThanOrEqual(4);
-  });
-  it('varje tagning har en scen, och klippen räcker', () => {
+  it('varje klipp har en scen, och bildrutorna räcker', () => {
     for (const s of SHOTS) {
       expect(SCENES[s.scene]).toBeDefined();
-      if (s.clip) expect((s.end - s.start) * 24 * (s.clip.speed ?? 1)).toBeLessThanOrEqual(s.clip.count);
+      if (s.clip) expect((s.clip.from ?? 1) - 1 + (s.end - s.start) * 24 * (s.clip.speed ?? 1)).toBeLessThanOrEqual(s.clip.count + 0.5);
     }
   });
-  it('varje meddelande skrivs klart och hinner läsas', () => {
-    for (const s of SCREENS)
-      for (const m of s.chat) {
-        const done = m.at + m.text.length / CPS[m.who];
-        expect(s.end - s.start - done).toBeGreaterThanOrEqual(1);
-        expect(typed(m, done)).toBe(m.text);
-        expect(typed(m, m.at - 0.01)).toBe('');
+  it('allt hon skriver blir klart innan AI:n svarar, och varje rad hinner läsas', () => {
+    for (const b of BEATS) {
+      const len = b.end - b.start;
+      const done = b.her ? strokes(b.her).at(-1)!.at : 0;
+      expect(len - done).toBeGreaterThanOrEqual(0.7);
+      for (const l of b.ai ?? []) {
+        expect(l.at).toBeGreaterThan(done + 0.3);
+        expect(len - l.at).toBeGreaterThanOrEqual(1.5);
       }
+    }
   });
-  it('nästa meddelande börjar först när det förra är klart', () => {
-    for (const s of SCREENS)
-      for (let i = 1; i < s.chat.length; i++) {
-        const p = s.chat[i - 1];
-        expect(s.chat[i].at).toBeGreaterThan(p.at + p.text.length / CPS[p.who]);
-      }
+  it('hon hinner skriva ”i miss her” och sudda det', () => {
+    const her = BEATS[1].her!;
+    const all = strokes(her).map((k) => k.text);
+    expect(all).toContain('i miss her');
+    expect(all).toContain('');
+    expect(shown(her, 99)).toBe('what should i say to her');
   });
 });

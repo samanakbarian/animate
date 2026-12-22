@@ -11,8 +11,8 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.2.0",
-    "@fontsource/jetbrains-mono": "^5.2.0",
+    "@fontsource/courier-prime": "^5.2.0",
+    "@fontsource/doto": "^5.2.0",
     "@nastasteg/lumen": "workspace:*"
   },
   "devDependencies": {

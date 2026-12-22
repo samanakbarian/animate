@@ -1,90 +1,227 @@
-// Textlagret: klockan som står still, människans bubbla till höger och AI:ns rader till vänster.
-// Allt är en ren funktion av t.
+// Textlagret: väckarklockans röda siffror, AI:ns rader i samma sken, och det hon skriver.
+// Bränns in i filmen före korn och glöd, så att texten sitter i bilden. En ren funktion av t.
 
-import { CPS, DURATION, SCREENS, type Message } from './timeline';
+import { BEATS, type Line } from './timeline';
 
-const SANS = '"Inter", system-ui, sans-serif';
-const MONO = '"JetBrains Mono", monospace';
+const HER = '"Courier Prime", monospace';
+const LED = '"Doto", monospace';
+/** Hennes tangenttryckningar per sekund, i snitt, och takten när hon suddar. */
+const CPS = 13;
+const DEL = 24;
 
-const clamp = (x: number) => Math.min(1, Math.max(0, x));
+const hash = (n: number) => {
+  const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
+  return x - Math.floor(x);
+};
+/** Mjukt brus i [-1, 1]. */
+const noise = (t: number, seed: number) => {
+  const i = Math.floor(t);
+  const f = t - i;
+  const u = f * f * (3 - 2 * f);
+  return (hash(i + seed * 57) * (1 - u) + hash(i + 1 + seed * 57) * u) * 2 - 1;
+};
 
-/** Så mycket av meddelandet som är skrivet vid lokal tid lt. */
-export function typed(m: Message, lt: number): string {
-  const n = Math.floor((lt - m.at) * CPS[m.who]) + 1;
-  return lt < m.at ? '' : [...m.text].slice(0, n).join('');
+/** Alla tangenttryckningar med tid och texten efteråt. Ojämn takt, som en hand. */
+export function strokes(line: Line): { at: number; text: string }[] {
+  if (line.text !== undefined) return [{ at: line.at, text: line.text }];
+  const out: { at: number; text: string }[] = [];
+  let t = line.at;
+  let s = '';
+  let n = 0;
+  for (const k of line.keys ?? []) {
+    t += k.wait;
+    for (const ch of k.type ?? '') {
+      s += ch;
+      out.push({ at: t, text: s });
+      t += (0.45 + 1.1 * hash(++n)) / CPS;
+    }
+    for (let i = 0; i < (k.del ?? 0); i++) {
+      s = s.slice(0, -1);
+      out.push({ at: t, text: s });
+      t += 1 / DEL;
+    }
+  }
+  return out;
 }
 
-function bubble(ctx: CanvasRenderingContext2D, w: number, y: number, s: string, a: number) {
-  const size = w * 0.054;
-  ctx.font = `500 ${Math.round(size)}px ${SANS}`;
-  const padX = size * 0.7;
-  const bw = ctx.measureText(s).width + padX * 2;
-  const bh = size * 2.1;
-  const right = w * 0.9;
-  ctx.fillStyle = `rgba(58,60,68,${0.94 * a})`;
-  ctx.beginPath();
-  ctx.roundRect(right - bw, y - bh / 2, bw, bh, bh * 0.42);
-  ctx.fill();
-  ctx.textAlign = 'left';
-  ctx.fillStyle = `rgba(255,255,255,${a})`;
-  ctx.fillText(s, right - bw + padX, y + size * 0.04);
+/** Texten som syns vid lokal tid lt, eller null innan raden börjat. */
+export function shown(line: Line, lt: number): string | null {
+  let s: string | null = null;
+  for (const k of strokes(line)) if (lt >= k.at) s = k.text;
+  return s;
 }
 
-function aiLine(ctx: CanvasRenderingContext2D, w: number, y: number, s: string, cursor: boolean, a: number, size: number, plate: boolean) {
-  ctx.font = `400 ${Math.round(size)}px ${MONO}`;
-  ctx.textAlign = 'left';
-  const x = w * 0.08;
-  if (plate) {
-    // Mörk platta bakom raden så att den går att läsa över ljusa ytor.
-    ctx.fillStyle = `rgba(0,0,0,${0.62 * a})`;
+/** Vilka segment (a–g) som lyser för varje siffra. */
+const SEG: Record<string, string> = { '0': 'abcdef', '3': 'abgcd', '7': 'abc' };
+
+/** Sjusegmentssiffror med spöksegment, som på en billig väckarklocka. (x, y) är mitten. */
+function led(ctx: CanvasRenderingContext2D, x: number, y: number, width: number, s: string, a: number, colon: boolean) {
+  const dw = width / 3.55;
+  const dh = dw * 1.75;
+  const th = dw * 0.17;
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.transform(1, 0, -0.09, 1, 0, 0);
+  const on = `rgba(255,24,8,${a})`;
+  const off = `rgba(120,16,8,${0.16 * a})`;
+  const bar = (cx: number, cy: number, len: number, vert: boolean, lit: boolean) => {
+    const g = len / 2 - th * 0.16;
+    ctx.fillStyle = lit ? on : off;
+    ctx.shadowColor = `rgba(255,30,10,${lit ? 0.9 * a : 0})`;
+    ctx.shadowBlur = lit ? dw * 0.22 : 0;
     ctx.beginPath();
-    ctx.roundRect(x - size * 0.5, y - size * 0.95, ctx.measureText(s).width + size * 1.6, size * 1.9, size * 0.35);
+    const pts: [number, number][] = [
+      [-g, 0],
+      [-g + th / 2, -th / 2],
+      [g - th / 2, -th / 2],
+      [g, 0],
+      [g - th / 2, th / 2],
+      [-g + th / 2, th / 2],
+    ];
+    pts.forEach(([u, v], i) => {
+      const [px, py] = vert ? [cx + v, cy + u] : [cx + u, cy + v];
+      if (i) ctx.lineTo(px, py);
+      else ctx.moveTo(px, py);
+    });
+    ctx.fill();
+  };
+  const [h, m] = s.split(':');
+  const digits = [h, m[0], m[1]];
+  const xs = [-width / 2 + dw / 2, -width / 2 + dw * 1.95, -width / 2 + dw * 3.05];
+  digits.forEach((d, i) => {
+    const lit = SEG[d];
+    const w = dw * 0.82;
+    const half = dh / 2;
+    const q = xs[i];
+    bar(q, -half, w, false, lit.includes('a'));
+    bar(q + w / 2, -half / 2, half, true, lit.includes('b'));
+    bar(q + w / 2, half / 2, half, true, lit.includes('c'));
+    bar(q, half, w, false, lit.includes('d'));
+    bar(q - w / 2, half / 2, half, true, lit.includes('e'));
+    bar(q - w / 2, -half / 2, half, true, lit.includes('f'));
+    bar(q, 0, w, false, lit.includes('g'));
+  });
+  ctx.fillStyle = colon ? on : off;
+  for (const k of [-1, 1]) {
+    ctx.beginPath();
+    ctx.arc(-width / 2 + dw * 1.23, (k * dh) / 4.6, th * 0.52, 0, Math.PI * 2);
     ctx.fill();
   }
-  ctx.shadowColor = `rgba(0,0,0,${0.9 * a})`;
-  ctx.shadowBlur = size * 0.6;
-  ctx.fillStyle = `rgba(222,240,232,${a})`;
-  // Två lager ger en tätare skugga bakom texten.
-  ctx.fillText(s, x, y);
-  ctx.fillText(s, x, y);
-  if (cursor) ctx.fillRect(x + ctx.measureText(s).width + size * 0.12, y - size * 0.55, size * 0.5, size * 1.1);
+  ctx.restore();
+  ctx.shadowBlur = 0;
+}
+
+/** Radbryter; '\n' i texten är tvingad radbrytning. */
+function wrap(ctx: CanvasRenderingContext2D, s: string, maxW: number): string[] {
+  return s.split('\n').flatMap((part) => {
+    const out: string[] = [];
+    let cur = '';
+    for (const word of part.split(' ')) {
+      const next = cur ? `${cur} ${word}` : word;
+      if (cur && ctx.measureText(next).width > maxW) {
+        out.push(cur);
+        cur = word;
+      } else cur = next;
+    }
+    out.push(cur);
+    return out;
+  });
+}
+
+function glowLines(
+  ctx: CanvasRenderingContext2D,
+  lines: string[],
+  x: number,
+  y: number,
+  lh: number,
+  red: boolean,
+  a: number,
+  size: number,
+) {
+  // Mörk fläck bakom, sedan själva ljuset.
+  ctx.shadowColor = `rgba(0,0,0,${0.95 * a})`;
+  ctx.shadowBlur = size * 0.55;
+  ctx.fillStyle = `rgba(0,0,0,${0.55 * a})`;
+  for (let k = 0; k < 3; k++) lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh));
+  ctx.shadowColor = red ? `rgba(255,30,10,${0.9 * a})` : `rgba(210,225,200,${0.35 * a})`;
+  ctx.shadowBlur = size * (red ? 0.14 : 0.16);
+  ctx.fillStyle = red ? `rgba(255,40,16,${a})` : `rgba(238,240,222,${a})`;
+  if (red) {
+    // Punkterna i typsnittet är små: en tunn kant gör dem till riktiga dioder.
+    ctx.lineWidth = size * 0.035;
+    ctx.strokeStyle = ctx.fillStyle;
+    lines.forEach((l, i) => ctx.strokeText(l, x, y + i * lh));
+  }
+  for (let k = 0; k < (red ? 2 : 1); k++) lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh));
   ctx.shadowBlur = 0;
 }
 
 export function drawText(ctx: CanvasRenderingContext2D, w: number, h: number, t: number) {
-  const s = SCREENS.find((x) => t >= x.start && t < x.end);
-  if (!s) return;
-  const lt = t - s.start;
-  const a = clamp((DURATION - 0.5 - t) / 0.8);
-  if (a <= 0) return;
-  ctx.textBaseline = 'middle';
-
-  // Klockan.
-  ctx.textAlign = 'center';
-  ctx.shadowColor = `rgba(0,0,0,${0.7 * a})`;
-  ctx.shadowBlur = w * 0.03;
-  ctx.fillStyle = `rgba(255,255,255,${a})`;
-  ctx.font = `700 ${Math.round(w * 0.118)}px ${SANS}`;
-  ctx.fillText(s.clock, w / 2, h * 0.165);
-  if (s.year) {
-    ctx.fillStyle = `rgba(255,255,255,${0.72 * a})`;
-    ctx.font = `500 ${Math.round(w * 0.05)}px ${SANS}`;
-    ctx.fillText(s.year, w / 2, h * 0.215);
+  const i = BEATS.findIndex((x) => t >= x.start && t < x.end);
+  if (i < 0) return;
+  const b = BEATS[i];
+  const lt = t - b.start;
+  // Rummet mörknar när AI:n svarar: nedifrån och upp, så att bara det röda ljuset blir kvar.
+  if (b.ai && !b.black) {
+    const k = Math.min(1, Math.max(0, (lt - b.ai[0].at + 0.12) / 0.3));
+    if (k > 0) {
+      const g = ctx.createLinearGradient(0, h * 0.35, 0, h * 0.68);
+      g.addColorStop(0, `rgba(0,0,0,${0.3 * k})`);
+      g.addColorStop(1, `rgba(0,0,0,${0.92 * k})`);
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, w, h);
+    }
   }
-  ctx.shadowBlur = 0;
+  ctx.save();
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left';
+  // Samma ostadiga hand som bilden, men mindre.
+  ctx.translate(w / 2 + noise(t * 1.1, 1) * w * 0.007, h / 2 + noise(t * 1.3, 2) * w * 0.008);
+  ctx.rotate(noise(t * 0.6, 3) * 0.008);
+  ctx.translate(-w / 2, -h / 2);
 
-  // Chatten. På svart skärm står AI:n ensam, mitt i bilden.
-  const size = w * (s.black ? 0.049 : 0.052);
-  const y0 = h * (s.black ? 0.47 : 0.67);
-  const step = h * (s.black ? 0.045 : 0.07);
-  const blink = Math.floor(lt * 2) % 2 === 0;
-  const lastAi = s.chat.reduce((n, m, i) => (m.who === 'ai' && lt >= m.at ? i : n), -1);
-  s.chat.forEach((m, i) => {
-    const text = typed(m, lt);
-    const y = y0 + i * step;
-    if (text && m.who === 'human') bubble(ctx, w, y, text, a);
-    if (text && m.who === 'ai') aiLine(ctx, w, y, text, i === lastAi && (text.length < m.text.length || blink), a, size, !s.black);
-  });
-  // Innan den svarar står bara markören och väntar.
-  if (s.black && lastAi < 0) aiLine(ctx, w, y0, '', blink, a, size, false);
+  // Klockan: lysdioder som sviktar.
+  const dip = hash(Math.floor(t * 12)) > 0.93 ? 0.55 : 1;
+  const a = (0.9 + 0.1 * noise(t * 9, 5)) * dip;
+  const [lx, ly, lw] = b.led;
+  led(ctx, lx * w, ly * h, lw * w, b.clock, a, Math.floor(t * 1.5) % 2 === 0);
+  const ys = w * 0.05;
+  ctx.font = `900 ${Math.round(ys)}px ${LED}`;
+  ctx.textAlign = 'center';
+  if (b.year) glowLines(ctx, [b.year], lx * w, ly * h + lw * w * 0.25 + ys * 1.35, 0, true, 0.8 * a, ys);
+  ctx.textAlign = 'left';
+
+  // Det hon skriver.
+  if (b.her) {
+    const s = shown(b.her, lt);
+    const size = w * 0.075;
+    ctx.font = `700 ${Math.round(size)}px ${HER}`;
+    const red = !!b.possessed;
+    const text = s ?? '';
+    const caret = Math.floor(lt * 2.2) % 2 === 0 || (s !== null && strokes(b.her).some((k) => Math.abs(lt - k.at) < 0.12));
+    const lines = wrap(ctx, text, w * 0.76);
+    const x = w * 0.09;
+    const y = h * (red ? 0.66 : 0.565);
+    glowLines(ctx, lines, x, y, size * 1.12, red, 1, size);
+    if (caret) {
+      const last = lines[lines.length - 1];
+      ctx.fillRect(x + ctx.measureText(last).width + size * 0.08, y + (lines.length - 1) * size * 1.12 - size * 0.5, size * 0.09, size);
+    }
+  }
+
+  // AI:n: står där på en gång.
+  const size = w * 0.086;
+  ctx.font = `900 ${Math.round(size)}px ${LED}`;
+  let y = h * (b.black ? 0.65 : 0.69);
+  for (const l of b.ai ?? []) {
+    const s = shown(l, lt);
+    if (s === null) break;
+    // Två svaga försök innan dioderna tänds helt.
+    const u = lt - l.at;
+    const on = u < 0.04 ? 0.5 : u < 0.1 ? 0.12 : 1;
+    const lines = wrap(ctx, s, w * 0.84);
+    glowLines(ctx, lines, w * 0.09, y, size * 1.15, true, on * a, size);
+    y += (lines.length + 0.35) * size * 1.15;
+  }
+  ctx.restore();
 }

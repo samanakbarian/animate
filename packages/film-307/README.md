@@ -1,28 +1,36 @@
 # 3:07 AM
 
-En chatt mitt i natten. Klockan står alltid på 3:07, men året byts, och för varje år lämnar människan
-över lite mer till AI:n. 50 sekunder, stående 9:16, engelsk text.
+En natt som aldrig tar slut. Klockan står alltid på 3:07, men åren går, och för varje år lämnar hon
+över lite mer till AI:n. Stående 9:16, engelsk text, cirka 54 sekunder.
 
-| År   | Människan                 | AI:n                         |
-| ---- | ------------------------- | ---------------------------- |
-| 2023 | write this email for me   | Of course! Here’s a draft.   |
-| 2024 | what should I say to her? | Tell her you miss her.       |
-| 2025 | should I take the job?    | Yes.                         |
-| 2026 | just answer them for me   | I already did.               |
-| 2027 | what do I want?           | You asked me that yesterday. |
-| 2028 | are you there?            | Always. Go to sleep.         |
-| 2028 | (hon somnar)              | I’ll be you tomorrow.        |
+| År   | Hon                                                    | AI:n                         |
+| ---- | ------------------------------------------------------ | ---------------------------- |
+| 2023 | write this email for me                                | of course! here’s a draft.   |
+| 2024 | ~~i miss her~~ (suddas) what should i say to her       | say you miss her.            |
+| 2025 | should i take the job                                  | yes.                         |
+| 2026 | just answer them for me                                | i already did.               |
+| 2027 | ~~do i~~ what do i even want                           | you asked me that yesterday. |
+| 2028 | hello? are you there                                   | always. go to sleep.         |
+| 2028 | (hon somnar)                                           | i’ll be you tomorrow.        |
+| 7:00 | ”good morning everyone” – på hennes plats, i rött sken |                              |
 
-Sist jorden, klockan 7:00, och hennes bubbla skriver ”good morning everyone”. Vem som skriver sägs inte.
+## Formspråk (v2, 2026-12-22)
 
-Samma kvinna i alla klipp (en serie från Mixkit). Från 2027 svarar AI:n på helt svart skärm.
-Ingen musik i filen; den läggs på i TikTok. Chatten är data i `src/timeline.ts` (`rows[].chat`) och
-ritas av `src/text.ts`.
+Första versionen såg för putsad och AI-gjord ut. Regler för den här filmen:
+
+- **Klockan är AI:n.** En röd väckarklocka; AI:n svarar i samma sken, på en gång, utan att ”skriva”.
+  Rummet mörknar när den svarar.
+- **Hon skriver som en människa:** gemener, ojämn takt, tvekan, suddade ord. AI:n har läst det suddade.
+- **Handhållen kamera, hoppklipp, skärpa som letar, underexponerat, grovt korn.** Allt i scenen `natt`
+  i `src/scenes.ts`. Aldrig samma placering av klockan två scener i rad.
+- **Texten bränns in** i filmen (`textAfter: 0`) så att den får korn och glöd. Inga bubblor eller app-typsnitt.
+
+Allt manus är data i `src/timeline.ts` (`beats`). Ingen musik i filen; den läggs på i TikTok.
 
 ## Material
 
-Bara Mixkit-klipp med _Stock Video Free License_, kontrollerat på varje klipps sida. Mixkits klipp från
-serverhallar är nästan alla _Restricted_ och får inte användas. Källor och tider i `arkiv/klipp.json`.
+Mixkit (bara _Stock Video Free License_, kontrollerat på varje klipps sida) och ett klipp från Coverr.
+Samma kvinna i alla klipp. Källor och tider i `arkiv/klipp.json`.
 
 ## Kommandon
 
@@ -30,6 +38,6 @@ serverhallar är nästan alla _Restricted_ och får inte användas. Källor och 
 pnpm --filter @nastasteg/film-307 arkiv   # packar upp klippen till public/frames (krävs en gång)
 pnpm --filter @nastasteg/film-307 dev     # http://localhost:5180
 pnpm --filter @nastasteg/film-307 build
-pnpm frames -- 4.5 27.5 42 47 --film 307 --w 540 --h 960 --out out/307
+pnpm frames -- 5 11.8 31 44 51 --film 307 --w 540 --h 960 --out out/307
 RENDER_GL=swiftshader pnpm reel -- --film 307 --out out/307.mp4
 ```

@@ -5,6 +5,25 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-22 – 3:07 AM v2: skitigare, mer känsla
+
+**Vad**
+
+- Grundaren: filmerna ser för mycket AI ut; mer grimey, mörkt, feeling, mindre stelt. 3:07 AM omgjord:
+  handhållen kamera, hoppklipp, underexponering och grovt korn (scenen `natt`), inbränd text.
+  App-bubblorna borta. AI:n är nu en röd väckarklocka som svarar i sitt eget sken.
+- Hon skriver ojämnt och suddar; AI:n svarar på det hon suddade (”i miss her”).
+
+**Gäller framåt**
+
+- Det som ser AI-gjort ut: centrerad layout, Inter, rundade bubblor, jämn zoom, ett klipp per rad, ren bild.
+
+**Fällor**
+
+- `cast` är reserverat i GLSL. Ett shaderfel syns inte i `pnpm frames`, som bara hänger; felet står i `#fel`.
+
+---
+
 ## 2026-12-22 – 3:07 AM: mörkare, mer AI
 
 **Vad**

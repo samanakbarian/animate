@@ -70,6 +70,56 @@
     "utdrag": "17,2–24,2 s i källan, beskuret till 9:16. Hon sover."
   },
   {
+    "id": "handen",
+    "src": "handen.mp4",
+    "ss": 0,
+    "t": 3.4,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/sleepy-woman-looking-out-the-window-at-night-51393/",
+    "utdrag": "9.6–13.0 s i källan, beskuret till 9:16. Händerna för ansiktet."
+  },
+  {
+    "id": "nacken",
+    "src": "nacken.mp4",
+    "ss": 0,
+    "t": 4.5,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/sleepy-woman-looking-out-the-window-at-night-51393/",
+    "utdrag": "3.2–7.7 s i källan, beskuret till 9:16. Bakifrån mot fönstret, stadens ljus."
+  },
+  {
+    "id": "orolig",
+    "src": "orolig.mp4",
+    "ss": 0,
+    "t": 5,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/restless-woman-with-insomnia-trying-to-sleep-51399/",
+    "utdrag": "8–13 s i källan, beskuret till 9:16. Hon vrider sig i sängen."
+  },
+  {
+    "id": "stirrar",
+    "src": "stirrar.mp4",
+    "ss": 0,
+    "t": 4.6,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Mixkit, Stock Video Free License (kontrollerad på klippets sida): https://mixkit.co/free-stock-video/face-of-a-woman-lying-down-trying-to-sleep-51390/",
+    "utdrag": "16.4–21.0 s i källan, beskuret till 9:16. Hon stirrar, handen mot kinden."
+  },
+  {
+    "id": "stad",
+    "src": "stad.mp4",
+    "ss": 0,
+    "t": 4,
+    "cx": 0.5,
+    "hd": true,
+    "kalla": "Coverr, Coverr License (fri, ingen attribution krävs): https://cdn.coverr.co/videos/coverr-blurry-lights-at-night-6959/1080p.mp4",
+    "utdrag": "2–6 s i källan, beskuret till 9:16. Stadens ljus, oskarpt."
+  },
+  {
     "id": "jorden",
     "src": "jorden.mp4",
     "ss": 4.55,

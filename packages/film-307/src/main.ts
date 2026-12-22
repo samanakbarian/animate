@@ -2,9 +2,8 @@
 //   ?render=1&w=1080&h=1920  – för verktygen: exponerar window.__film.renderAt(t)
 //   annars                   – spelar upp i realtid (utan ljud; musiken läggs på i efterhand)
 // ?t=30 hoppar till en tid, ?w/&h styr upplösningen.
-import '@fontsource/inter/500.css';
-import '@fontsource/inter/700.css';
-import '@fontsource/jetbrains-mono/400.css';
+import '@fontsource/courier-prime/700.css';
+import '@fontsource/doto/900.css';
 import { Reel } from '@nastasteg/lumen/reel';
 import { DURATION, SHOTS, lookAt } from './timeline';
 import { SCENES } from './scenes';
@@ -24,9 +23,8 @@ const h = Number(q.get('h') || Math.round((w * 16) / 9));
 
 async function start() {
   await Promise.all([
-    document.fonts.load('500 24px "Inter"', 'are you there?'),
-    document.fonts.load('700 24px "Inter"', '3:07 AM 2023'),
-    document.fonts.load('400 24px "JetBrains Mono"', 'Hello. I’ll'),
+    document.fonts.load('700 24px "Courier Prime"', 'are you there'),
+    document.fonts.load('900 24px "Doto"', 'always. 2028 ’'),
   ]);
   const canvas = document.getElementById('film') as HTMLCanvasElement;
   const reel = new Reel(canvas, w, h, {
@@ -34,7 +32,7 @@ async function start() {
     shots: SHOTS,
     scenes: SCENES,
     look: lookAt,
-    caption: { font: '"Inter", sans-serif', y: 0.7, size: 0.07, tracking: 0 },
+    caption: { font: '"Courier Prime", monospace', y: 0.7, size: 0.07, tracking: 0 },
     text: drawText,
   });
   window.__film = { renderAt: (t) => reel.renderAt(t), duration: DURATION };
