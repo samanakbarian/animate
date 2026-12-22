@@ -7,6 +7,8 @@ En mörkare version av en film grundaren gjorde 2025: karusell i natten, övergi
 - **De stora:** den leende döde mannen i kostym och hans danssällskap. Ordet STORA fyller bilden.
 - **De små:** folkmassan i kön. ”fem för de små” är pyttelitet.
 - **Hon** står utanför, går in, ser sig själv dansa och jagas i kapp.
+- **Bokstäverna** är egna, klippta kilar i `src/letters.ts` (1920-talets skräckfilm som förebild), inget typsnitt.
+  Nya tecken läggs till i `GLYPHS`. Titeln är bara KARUSELLEN: publiken får räkna ut resten själv.
 - **HOPPA** blir **HOPPAS** när sången sjunger det. Sist snurrar jorden, med bara ”hoppas”.
 
 ## Två versioner

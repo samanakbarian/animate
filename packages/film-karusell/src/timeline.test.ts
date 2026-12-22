@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import klipp from '../arkiv/klipp.json';
 import { CARDS, COUNT, DURATION, SHOTS } from './timeline';
+import { ALPHABET } from './letters';
 import { SCENES } from './scenes';
 
 describe('KARUSELLEN tidslinje', () => {
@@ -24,5 +25,10 @@ describe('KARUSELLEN tidslinje', () => {
   });
   it('skyltarna ligger i ordning och överlappar inte', () => {
     for (let i = 1; i < CARDS.length; i++) expect(CARDS[i].at).toBeGreaterThanOrEqual(CARDS[i - 1].to);
+  });
+  it('alla ord på skyltarna går att skriva med de klippta bokstäverna', () => {
+    const words = CARDS.flatMap((c) => (c.kind === 'ord' ? c.words.map(([, w]) => w) : []));
+    const all = [...words, 'KARUSELLEN', 'TIO FÖR DE STORA', 'FEM FÖR DE SMÅ', 'HOPPAS PÅ', 'RUNT'].join('');
+    for (const ch of all) expect(ALPHABET.has(ch), ch).toBe(true);
   });
 });

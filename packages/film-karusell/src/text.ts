@@ -1,38 +1,41 @@
-// Textlagret: affischtryck som slås in på sångens ord. Bränns in före korn och glöd.
+// Textlagret: klippta bokstäver (letters.ts) som slås in på sångens ord. Bränns in före korn och glöd.
 // En ren funktion av t. Kort och tider ligger i timeline.ts.
 
+import { cutWord } from './letters';
 import { CARDS, START, type Card } from './timeline';
 
 const hash = (n: number) => {
   const x = Math.sin(n * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
-const FONT = '"Anton", sans-serif';
-const REF = 200;
 
-function width(ctx: CanvasRenderingContext2D, s: string) {
-  ctx.font = `400 ${REF}px ${FONT}`;
-  return ctx.measureText(s).width / REF;
-}
-
-/** Ett ord centrerat i (x, y) så att det blir w brett; age = sekunder sedan det slogs in. */
-function stamp(ctx: CanvasRenderingContext2D, s: string, x: number, y: number, w: number, age: number, tall = 1, turn = 0) {
+/** Ett ord centrerat i (x, y), w brett och h högt; age = sekunder sedan det slogs in. */
+function stamp(
+  ctx: CanvasRenderingContext2D,
+  s: string,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  age: number,
+  seed: number,
+  { turn = 0, grow = 1, fat = 1 } = {},
+) {
   if (age < 0) return;
-  const size = w / width(ctx, s);
   const hit = 1 + 0.22 * Math.exp(-age * 16);
+  const word = cutWord(s, w, h, seed, Math.floor(Math.min(age, 50) * 7), grow, fat);
   ctx.save();
   ctx.translate(x, y);
   ctx.rotate(turn);
-  ctx.scale(hit, hit * tall);
-  ctx.font = `400 ${size}px ${FONT}`;
-  // Mörkt i botten så att ordet bär även på ljusa bilder, och ett snedtryck bredvid.
-  ctx.shadowColor = 'rgba(0,0,0,0.85)';
-  ctx.shadowBlur = size * 0.16;
-  ctx.fillStyle = 'rgba(0,0,0,0.6)';
-  ctx.fillText(s, size * 0.02, size * 0.02);
+  ctx.scale(hit, hit);
+  // Mörkt i botten så att ordet bär även på ljusa bilder.
+  ctx.shadowColor = 'rgba(0,0,0,0.9)';
+  ctx.shadowBlur = h * 0.14;
+  ctx.fillStyle = 'rgba(0,0,0,0.7)';
+  ctx.fill(word);
   ctx.shadowBlur = 0;
-  ctx.fillStyle = 'rgba(232,228,214,0.95)';
-  ctx.fillText(s, 0, 0);
+  ctx.fillStyle = 'rgba(232,228,214,0.96)';
+  ctx.fill(word);
   ctx.restore();
 }
 
@@ -58,41 +61,47 @@ function wear(ctx: CanvasRenderingContext2D, w: number, h: number, t: number) {
 function draw(ctx: CanvasRenderingContext2D, w: number, h: number, c: Card, st: number) {
   const age = st - c.at;
   const cx = w / 2;
+  // Varje skylt får sitt eget snitt.
+  const n = Math.round(c.at * 10);
   switch (c.kind) {
+    case 'titel':
+      stamp(ctx, 'KARUSELLEN', cx, h * 0.69, w * 0.9, h * 0.13, age, n, { fat: 1.2 });
+      break;
     case 'ord': {
       const cur = c.words.filter(([at]) => st >= at).at(-1);
       if (!cur) return;
       const last = cur === c.words.at(-1);
-      stamp(ctx, cur[1], cx, h * 0.6, w * (last ? 0.9 : 0.5), st - cur[0], last ? 1.25 : 1);
+      stamp(ctx, cur[1], cx, h * 0.62, w * (last ? 0.86 : 0.5), h * (last ? 0.24 : 0.12), st - cur[0], n, { fat: last ? 1.3 : 1.1 });
       break;
     }
-    case 'titel':
-      stamp(ctx, 'KAPITALETS', cx, h * 0.575, w * 0.42, age);
-      stamp(ctx, 'KARUSELL', cx, h * 0.71, w * 0.88, age - 0.42);
-      break;
     case 'stora':
-      stamp(ctx, 'TIO FÖR DE', cx, h * 0.54, w * 0.36, age);
-      stamp(ctx, 'STORA', cx, h * 0.725, w * 0.94, st - c.big, 1.15);
+      stamp(ctx, 'TIO FÖR DE', cx, h * 0.53, w * 0.42, h * 0.04, age, n);
+      stamp(ctx, 'STORA', cx, h * 0.705, w * 0.93, h * 0.25, st - c.big, n + 5, { fat: 1.5 });
       break;
     case 'sma':
-      stamp(ctx, 'fem för de små', cx, h * 0.62, w * 0.34, age);
+      stamp(ctx, 'FEM FÖR DE SMÅ', cx, h * 0.62, w * 0.34, h * 0.021, age, n);
       break;
     case 'hoppa': {
       const s = st >= c.s;
-      stamp(ctx, s ? 'HOPPAS' : 'HOPPA', cx, h * 0.6, w * 0.92, s ? st - c.s : age, s ? 1.5 : 1.25);
-      stamp(ctx, 'PÅ KARUSELLEN', cx, h * 0.755, w * 0.5, st - c.sub);
+      // S:et slås dit för stort, så att de andra får maka på sig.
+      stamp(ctx, s ? 'HOPPAS' : 'HOPPA', cx, h * 0.6, w * 0.9, h * 0.2, s ? st - c.s : age, n, {
+        grow: s ? 1.35 : 1,
+        fat: 1.25,
+      });
+      stamp(ctx, 'PÅ KARUSELLEN', cx, h * 0.765, w * 0.54, h * 0.036, st - c.sub, n + 5);
       break;
     }
     case 'runt':
       for (let i = 0; i < 3; i++) {
         const a = age * (2.5 + 3.5 * age) + (i * Math.PI * 2) / 3;
         const r = w * 0.27;
-        stamp(ctx, 'RUNT', cx + Math.sin(a) * r, h / 2 - Math.cos(a) * r, w * 0.4, age, 1, a);
+        const at = [cx + Math.sin(a) * r, h / 2 - Math.cos(a) * r];
+        stamp(ctx, 'RUNT', at[0], at[1], w * 0.42, h * 0.1, age, n + i, { turn: a, fat: 1.2 });
       }
       break;
     case 'hoppas':
       ctx.globalAlpha = Math.min(1, age / 0.8);
-      stamp(ctx, 'hoppas', cx, h * 0.72, w * 0.16, 9);
+      stamp(ctx, 'HOPPAS', cx, h * 0.72, w * 0.2, h * 0.028, age + 1, n);
       ctx.globalAlpha = 1;
       break;
   }
@@ -111,8 +120,6 @@ export function drawText(ctx: CanvasRenderingContext2D, w: number, h: number, t:
     ctx.fillRect(0, 0, w, h);
   }
   ctx.save();
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
   // Trycket hoppar i filmluckan.
   const j = Math.floor(t * 12);
   ctx.translate((hash(j) - 0.5) * w * 0.007, (hash(j + 99) - 0.5) * w * 0.009);

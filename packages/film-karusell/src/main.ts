@@ -2,7 +2,6 @@
 //   ?render=1&w=1080&h=1920  – för verktygen: exponerar window.__film.renderAt(t)
 //   annars                   – spelar upp i realtid (utan ljud; musiken läggs på i efterhand)
 // ?t=30 hoppar till en tid, ?w/&h styr upplösningen.
-import '@fontsource/anton/400.css';
 import { Reel } from '@nastasteg/lumen/reel';
 import { DURATION, SHOTS, lookAt } from './timeline';
 import { SCENES } from './scenes';
@@ -21,14 +20,13 @@ const w = Number(q.get('w') || (render ? 1080 : 540));
 const h = Number(q.get('h') || Math.round((w * 16) / 9));
 
 async function start() {
-  await document.fonts.load('400 24px "Anton"', 'HOPPAS PÅ KARUSELLEN ÅÄÖ');
   const canvas = document.getElementById('film') as HTMLCanvasElement;
   const reel = new Reel(canvas, w, h, {
     duration: DURATION,
     shots: SHOTS,
     scenes: SCENES,
     look: lookAt,
-    caption: { font: '"Anton", sans-serif', y: 0.7, size: 0.07, tracking: 0 },
+    caption: { font: 'sans-serif', y: 0.7, size: 0.07, tracking: 0 },
     text: drawText,
   });
   window.__film = { renderAt: (t) => reel.renderAt(t), duration: DURATION };

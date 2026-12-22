@@ -14,6 +14,8 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 - `arkiv.mjs`: nytt fält `hel` i klipp.json (hela bilden, beskärs i scenen).
 
 - Två versioner ur samma klipplista: hela låten (93 s, standard) och kort (74 s, `VITE_KORT=1`). Grundaren saknade början.
+- Anton ersatt av egna klippta bokstäver (`letters.ts`); grundaren tyckte texten var generisk. Titeln kortad till
+  KARUSELLEN: förklara inte metaforen i bild.
 
 **Varför**
 
