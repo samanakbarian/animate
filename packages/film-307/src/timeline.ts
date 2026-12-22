@@ -105,7 +105,7 @@ const rows: Row[] = [
     d: 0,
     scene: 'arkiv',
     params: [0.05, 0.9, 0.1, 0.8],
-    clip: clip('jorden', 168, 0.85),
+    clip: clip('jorden', 133, 0.85),
     fadeIn: 0.5,
     clock: '7:00 AM',
     year: '2028',

@@ -18,6 +18,8 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 **Fällor**
 
 - Mixkits serverhallsklipp är nästan alla _Restricted_. Kolla `data-license` på klippets sida före nedladdning.
+- Jordklippet (`jorden.mp4`) klipper till **månen** efter cirka 10,3 s i källan, och har en skymt av
+  rymdskeppet i början. Använd `ss: 4.55, t: 5.55` som i film-307. SISTA, UPPBROTT, VIRVEL och SKYMNING visar därför månen sist.
 - `reel --from/--to` går att köra i två halvor samtidigt och foga ihop med `ffmpeg -f concat -c copy`.
 
 ---
