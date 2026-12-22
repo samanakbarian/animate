@@ -70,7 +70,7 @@ function log(ctx: CanvasRenderingContext2D, w: number, h: number, t: number, l: 
   g.addColorStop(1, 'rgba(0,0,0,0)');
   ctx.fillStyle = g;
   ctx.fillRect(0, h * (top - 0.1), w, h * 0.34);
-  const size = w * 0.089;
+  const size = w * 0.1;
   ctx.font = `${size}px ${LOG_FONT}`;
   ctx.textBaseline = 'alphabetic';
   ctx.shadowColor = 'rgba(0,0,0,0.9)';

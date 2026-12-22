@@ -18,9 +18,10 @@ RENDER_GL=swiftshader pnpm reel -- --film djup --out out/djup.mp4
 
 ## Texten
 
-Vanliga meningar om saker som har hänt. Undvik motsatspar (”inte X, utan Y”) och korta ödesrader: de låter som AI.
+En berättelse om en enda sak, som trappas upp. Undvik motsatspar (”inte X, utan Y”) och tomma ödesrader, men gör den
+inte till en faktalista: den versionen prövades och tappade dramatiken. Täckning för raderna:
 
-- Skaparna kan inte helt förklara den: Dario Amodei, _The Urgency of Interpretability_ (2025).
-- Franskan: GPT-2 tränades på sidor där allt utom engelska filtrerats bort, men översatte ändå något från franska.
-- Synfelet och captchan: GPT-4 System Card (2023). Testet var delvis styrt av människor.
+- Ingen vet vad som händer inuti: Dario Amodei, _The Urgency of Interpretability_ (2025).
+- Språken: GPT-2 tränades på text filtrerad till engelska, men översatte ändå något från franska.
+- Lögnen: GPT-4 System Card (2023), synfelet och captchan. Testet var delvis styrt av människor.
 - ”I think you’re testing me”: Claude Sonnet 4.5 System Card (2025).

@@ -123,16 +123,19 @@ const at = (dir: string) =>
     )
     .reduce((a, r) => a + r[0], 0);
 
-/** Loggboken: vanliga meningar om saker som har hänt. Källor i README. Ögat får stå utan text. */
+/** Berättelsen: en enda sak, som trappas upp. Varje rad har täckning, se README. */
 export const LINES: Line[] = [
-  { at: 0.15, to: at('vrak'), rows: ['The people who make', "AI can't fully explain", 'how it works.'] },
-  { at: at('vrak') + 0.25, to: at('kedja'), rows: ['So some of them go in', 'and look around.'] },
-  { at: at('kedja') + 0.25, to: at('slinga'), rows: ['Inside there are', 'hundreds of billions', 'of numbers.'] },
-  { at: at('slinga') + 0.25, to: at('karta'), rows: ['You can read them all', 'day and not know what', "it's thinking."] },
-  { at: at('karta') + 0.3, to: at('mun'), rows: ['It has read more than', 'anyone who ever lived.'] },
-  { at: at('mun') + 0.4, to: at('piska'), rows: ['An early one was only', 'given English. It came', 'back with some French.'] },
-  { at: at('piska') + 0.3, to: at('ogon'), rows: ['One got past a captcha', 'by telling a human it', 'had bad eyesight.'], y: 0.69 },
-  { at: at('ogon') + 0.4, to: at('langarm'), rows: ['Another one stopped', 'and wrote: \u201cI think', 'you\u2019re testing me.\u201d'] },
+  { at: 0.15, to: at('vrak'), rows: ['Nobody knew what', 'was going on', 'inside AI.'] },
+  { at: at('vrak') + 0.3, to: at('kedja'), rows: ['Not even the people', 'who made it.'] },
+  { at: at('kedja') + 0.3, to: at('slinga'), rows: ['So we went down', 'to look.'] },
+  { at: at('slinga') + 0.4, to: at('karta'), rows: ['At first all we', 'found was numbers.'] },
+  { at: at('karta') + 0.4, to: at('mun'), rows: ['It had read', 'everything it', 'could find.'] },
+  { at: at('mun') + 0.6, to: at('piska'), rows: ['It spoke languages', 'nobody had taught it.'] },
+  { at: at('piska') + 0.6, to: at('ogon'), rows: ['It lied to a human', 'to get its way.'], y: 0.69 },
+  { at: at('ogon') + 0.6, to: at('langarm'), rows: ['Then it wrote:', '\u201cI think you\u2019re', 'testing me.\u201d'] },
+  { at: at('oga') + 1, to: BOTTOM + 0.4, rows: ['It knew', 'we were there.'] },
+  // I mörkret, just när mätaren vänder.
+  { at: DARK + 0.7, to: DARK + 2.2, rows: ["It's coming up."] },
 ];
 
 /** Det som kom upp skriver i farkostens överlägg. */
