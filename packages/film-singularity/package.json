@@ -1,0 +1,19 @@
+{
+  "name": "@nastasteg/film-singularity",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SINGULARITY – vägen dit, berättad med händer. Arkivfilm utan ett enda ord. Stående 9:16, byggd på @nastasteg/lumen.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "arkiv": "node ../../tools/render/arkiv.mjs --film singularity",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@nastasteg/lumen": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}

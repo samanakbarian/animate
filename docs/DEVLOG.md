@@ -5,6 +5,24 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-24 – SINGULARITY: vägen dit utan ord
+
+**Vad**
+
+- Nytt paket `packages/film-singularity` (70 s): händer, maskiner och tomma gator i arkivfilm. Ingen text alls.
+
+**Varför**
+
+- Grundaren ville tillbaka till grunden: singulariteten, mörkt och sorgligt. Och: ”Inga texter längre, filmen ska
+  tala sitt eget språk.” Det gäller även kommande filmer tills annat sägs.
+
+**Fällor**
+
+- NASA:s inslag har textskyltar i bild de första sekunderna. Pianot i Hands (1944) har ett märke, beskär bort det.
+- Klipp ur äldre film börjar ofta mitt i förra tagningen. `from` i tidslinjen hoppar över de bildrutorna.
+
+---
+
 ## 2026-12-24 – TRAINING DATA ersätter PEOPLE: 4
 
 **Vad**

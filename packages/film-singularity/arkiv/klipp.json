@@ -1,0 +1,231 @@
+[
+  {
+    "id": "hand1",
+    "src": "hand1.mp4",
+    "ss": 0,
+    "t": 4.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/gov.fdr.352.1.2 (public domain enligt sidan)",
+    "utdrag": "12.15–15.15 s i källan, 1.4 gånger långsammare. Knutna händer faller genom mörkret, Hands 1934."
+  },
+  {
+    "id": "hand2",
+    "src": "hand2.mp4",
+    "ss": 0,
+    "t": 4.25,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/gov.fdr.352.1.2 (public domain enligt sidan)",
+    "utdrag": "19.45–22.45 s i källan, 1.35 gånger långsammare. Två öppna händer faller, Hands 1934."
+  },
+  {
+    "id": "knappta",
+    "src": "knappta.mp4",
+    "ss": 0,
+    "t": 3.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/gov.fdr.352.1.2 (public domain enligt sidan)",
+    "utdrag": "43.25–44.95 s i källan, 2.0 gånger långsammare. Knäppta händer, Hands 1934."
+  },
+  {
+    "id": "piano",
+    "src": "piano.mp4",
+    "ss": 0,
+    "t": 4.2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Hands1944 (public domain enligt sidan)",
+    "utdrag": "0.6–4.6 s i källan, 1 gånger långsammare. Händer vid ett piano, Hands 1944."
+  },
+  {
+    "id": "gjuteri",
+    "src": "gjuteri.mp4",
+    "ss": 0,
+    "t": 4.1,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/MasterHa1936_2 (public domain enligt sidan)",
+    "utdrag": "37.7–41.6 s i källan, 1 gånger långsammare. Män framför smält metall, Master Hands 1936."
+  },
+  {
+    "id": "smed",
+    "src": "smed.mp4",
+    "ss": 0,
+    "t": 2.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/MasterHa1936_3 (public domain enligt sidan)",
+    "utdrag": "18.9–20.5 s i källan, 1.5 gånger långsammare. Smedens ansikte i eldskenet, Master Hands 1936."
+  },
+  {
+    "id": "ger",
+    "src": "ger.mp4",
+    "ss": 0,
+    "t": 2.54,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/gov.fdr.352.1.2 (public domain enligt sidan)",
+    "utdrag": "206.7–208.5 s i källan, 1.3 gånger långsammare. Händer som räcker över, Hands 1934."
+  },
+  {
+    "id": "folk",
+    "src": "folk.mp4",
+    "ss": 0,
+    "t": 2.72,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CityTheP1939_2 (public domain enligt sidan)",
+    "utdrag": "169.3–171.4 s i källan, 1.2 gånger långsammare. Folkmassa, The City 1939."
+  },
+  {
+    "id": "spak",
+    "src": "spak.mp4",
+    "ss": 0,
+    "t": 2.9,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/MasterHa1936 (public domain enligt sidan)",
+    "utdrag": "236.4–238.75 s i källan, 1.15 gånger långsammare. En hand tar en spak, Master Hands 1936."
+  },
+  {
+    "id": "hjul",
+    "src": "hjul.mp4",
+    "ss": 0,
+    "t": 4.7,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/machine-master_or_slave (public domain enligt sidan)",
+    "utdrag": "256.2–260.7 s i källan, 1 gånger långsammare. Drivhjul, Machine: Master or Slave? 1941."
+  },
+  {
+    "id": "trissa",
+    "src": "trissa.mp4",
+    "ss": 0,
+    "t": 3.2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/machine-master_or_slave (public domain enligt sidan)",
+    "utdrag": "289–292 s i källan, 1 gånger långsammare. Maskin utan människa, Machine: Master or Slave? 1941."
+  },
+  {
+    "id": "snurr",
+    "src": "snurr.mp4",
+    "ss": 0,
+    "t": 2.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/machine-master_or_slave (public domain enligt sidan)",
+    "utdrag": "357.4–359.6 s i källan, 1 gånger långsammare. Roterande axel, Machine: Master or Slave? 1941."
+  },
+  {
+    "id": "lampor",
+    "src": "lampor.mp4",
+    "ss": 0,
+    "t": 5.2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Operator1949 (public domain enligt sidan)",
+    "utdrag": "178–183 s i källan, 1 gånger långsammare. Växelbord utan händer, Operator Toll Dialing 1949."
+  },
+  {
+    "id": "sal",
+    "src": "sal.mp4",
+    "ss": 0,
+    "t": 6.2,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/OnGuard1956 (public domain enligt sidan)",
+    "utdrag": "294–300 s i källan, 1 gånger långsammare. Ansikten i skenet från SAGE-konsoler, On Guard! 1956."
+  },
+  {
+    "id": "ljus",
+    "src": "ljus.mp4",
+    "ss": 0,
+    "t": 4.8,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/OnGuard1956 (public domain enligt sidan)",
+    "utdrag": "557.6–562.2 s i källan, 1 gånger långsammare. Lampvägg som tänds, On Guard! 1956."
+  },
+  {
+    "id": "upp",
+    "src": "upp.mp4",
+    "ss": 0,
+    "t": 3.88,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ValleyTo1940 (public domain enligt sidan)",
+    "utdrag": "1146.9–1150.1 s i källan, 1.15 gånger långsammare. En man ser upp, Valley Town 1940."
+  },
+  {
+    "id": "skorsten",
+    "src": "skorsten.mp4",
+    "ss": 0,
+    "t": 4.33,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ValleyTo1940 (public domain enligt sidan)",
+    "utdrag": "1176.3–1180.05 s i källan, 1.1 gånger långsammare. Fabriksskorstenen faller, Valley Town 1940."
+  },
+  {
+    "id": "tomma",
+    "src": "tomma.mp4",
+    "ss": 0,
+    "t": 5.4,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ValleyTo1940 (public domain enligt sidan)",
+    "utdrag": "1350.6–1355.8 s i källan, 1 gånger långsammare. Händer utan arbete, Valley Town 1940."
+  },
+  {
+    "id": "gata",
+    "src": "gata.mp4",
+    "ss": 0,
+    "t": 4.49,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CityTheP1939_2 (public domain enligt sidan)",
+    "utdrag": "174.6–178.5 s i källan, 1.1 gånger långsammare. Wall Street utan människor, The City 1939."
+  },
+  {
+    "id": "gata2",
+    "src": "gata2.mp4",
+    "ss": 0,
+    "t": 3.94,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CityTheP1939_2 (public domain enligt sidan)",
+    "utdrag": "179.1–182.5 s i källan, 1.1 gånger långsammare. Tom gata, The City 1939."
+  },
+  {
+    "id": "maskinhand",
+    "src": "maskinhand.mp4",
+    "ss": 0,
+    "t": 6.08,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://images.nasa.gov/details/ksc_081704_robonaut (NASA)",
+    "utdrag": "73.4–78.1 s i källan, 1.25 gånger långsammare. Robonauts arm, NASA 2004."
+  },
+  {
+    "id": "sista",
+    "src": "sista.mp4",
+    "ss": 0,
+    "t": 4.25,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/gov.fdr.352.1.2 (public domain enligt sidan)",
+    "utdrag": "31.0–33.7 s i källan, 1.5 gånger långsammare. En ensam hand faller, Hands 1934."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4.55,
+    "t": 5.55,
+    "cx": 0.5,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "4,55–10,1 s: bara jorden. Före ligger en skymt av rymdskeppet, och efter cirka 10,3 s klipper källan till månen."
+  }
+]
