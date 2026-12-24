@@ -5,6 +5,25 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-24 – TRAINING DATA ersätter PEOPLE: 4
+
+**Vad**
+
+- Nytt paket `packages/film-minne` (64 s): ett fotoalbum av riktiga hemfilmer. `packages/film-rec` är borttaget
+  (finns i git-historiken, commit ”PEOPLE: 4 …”).
+
+**Varför**
+
+- Grundaren underkände PEOPLE: 4: moderna klipp med VHS-filter, för övertydligt, och text som berättade handlingen
+  (”SHE SLEPT FOR ONE MINUTE”). Önskan: subtilt, sorgset, stämningen i en stilla pianolåt.
+
+**Fällor**
+
+- Gammalt ska vara gammalt på riktigt. Lägg inte åldrande filter på ny stockfilm.
+- Prelingers hemfilmer saknar ofta licensuppgift. Sök med `licenseurl:*publicdomain*` och använd bara de träffarna.
+
+---
+
 ## 2026-12-24 – PEOPLE: 4: VHS-skräck där kameran är mördaren
 
 **Vad**
