@@ -5,6 +5,27 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-24 – PEOPLE: 4: VHS-skräck där kameran är mördaren
+
+**Vad**
+
+- Nytt paket `packages/film-rec` (63 s): ett band från 1987, en AI-kamera som ritar rutor och räknar. Tre vänner i
+  bild, räknaren säger 4. Egen VHS-shader och kameratext i punkttecken. Se paketets README.
+
+**Varför**
+
+- Grundaren ville ha 80-talsskräck med AI-fokus. Siffran bär berättelsen, så texten är bara fem korta repliker.
+- Slutsiffran i huset är 1, inte 0: kameran räknar sig själv.
+
+**Fällor**
+
+- Mixkit 44290–44316 är en serie med samma skådespelare. Licensen skiljer mellan klipp, kolla `data-license` på
+  varje sida (lägereldarna med vänner var inte fria och används inte).
+- `grupp`, `grupp2` och `spring` är ihoptryckta i sidled så att alla ryms på höjden. Rutorna räknar med `RATIO`.
+- `camera()` i `timeline.ts` och `mitt` i shadern måste ändras ihop, annars glider rutorna från ansiktena.
+
+---
+
 ## 2026-12-22 – 10 935 M: djuphavet som insidan av en AI
 
 **Vad**

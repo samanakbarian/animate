@@ -34,6 +34,7 @@ Läs inte hela kodbasen. Gå direkt till filen som kartan nedan pekar på.
 | `packages/film-307`                  | 3:07 AM (54 s, 9:16): en nattlig chatt, 2023–2028, där AI:n tar över           | 3:07 AM                                  |
 | `packages/film-karusell`             | KARUSELLEN (93/74 s, 9:16): svartvit musikfilm till grundarens egen låt        | KARUSELLEN                               |
 | `packages/film-djup`                 | 10 935 M (66 s, 9:16): djuphavet som insidan av en AI, NOAA-film               | 10 935 M                                 |
+| `packages/film-rec`                  | PEOPLE: 4 (63 s, 9:16): VHS-skräck, en AI-kamera från 1987 räknar människor    | PEOPLE: 4                                |
 | `packages/module-<slug>`             | En förklarmodul: manus (`timeline.ts`) + scen (`scene.ts`), se ADR 0004        | en moduls film eller interaktion         |
 | `apps/web/src/lib/interactive.ts`    | Register: vilka moduler som har film + reglage                                 | ny modul ska synas på sajten             |
 | `packages/game-<slug>`               | Ett lärspel (`game: GameDefinition`), se ADR 0007                              | ett spel                                 |
