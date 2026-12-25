@@ -16,8 +16,14 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 - Grundaren ville visa hur 2027 kommer att kännas, mot bakgrund av prognoserna om AI som förbättrar sig själv. Och:
   ”lite mer AI-inslag utan symbolik”. Därför riktiga robotar i stället för fler liknelser.
 
+**Omklippt samma dag**
+
+- Grundaren underkände salamanderägget (obehagligt), strandöppningen, det datorgjorda ansiktet och robotormen i snön.
+  Nu: nöjesparken på natten, riktig celldelning i mikroskop och en kvinna från 1940 som stopp.
+
 **Bra att veta**
 
+- Figshares API (`api.figshare.com/v2`) går att söka i och filtrera på licens. Zenodo och Dryad svarar 403 härifrån.
 - National Science Foundations serie Science Nation på archive.org är märkt CC0 och full av robotar. Sök där först.
 - Många av robotarna har varumärken på sig (Intel, flaskor, bilmärken). Granska varje utsnitt.
 - `cam` har här både x och y. `uv.y` räknas nerifrån, så högre y visar mer av bildens överkant.

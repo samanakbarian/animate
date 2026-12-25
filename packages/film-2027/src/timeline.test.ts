@@ -24,6 +24,6 @@ describe('2027 tidslinje', () => {
   });
   it('innehåller inga ord, och alla klipp har en fri källa', () => {
     for (const s of SHOTS) expect(s.caption).toBeUndefined();
-    for (const k of klipp) if (k.id !== 'jorden') expect(k.kalla).toMatch(/public domain|NASA/);
+    for (const k of klipp) if (k.id !== 'jorden') expect(k.kalla).toMatch(/public domain|NASA|CC0/);
   });
 });

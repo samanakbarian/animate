@@ -1,33 +1,53 @@
 [
   {
-    "id": "strand",
-    "src": "strand.mp4",
+    "id": "lampor",
+    "src": "lampor.mp4",
     "ss": 0,
-    "t": 3.85,
+    "t": 4.77,
     "cx": 0.5,
     "hel": true,
     "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
-    "utdrag": "43.45–45.85 s i källan, tid gånger 1.6. Stranden på Coney Island."
+    "utdrag": "543.6–548.3 s i källan, tid gånger 1. Lampor och ett hjul på natten."
   },
   {
-    "id": "par",
-    "src": "par.mp4",
+    "id": "kvinnor",
+    "src": "kvinnor.mp4",
     "ss": 0,
-    "t": 3.77,
+    "t": 3.31,
     "cx": 0.5,
     "hel": true,
     "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
-    "utdrag": "38.6–41.1 s i källan, tid gånger 1.5. Ett par i solen."
+    "utdrag": "508.1–510.15 s i källan, tid gånger 1.6. Unga kvinnor går mot kameran."
   },
   {
-    "id": "leende",
-    "src": "leende.mp4",
+    "id": "skratt",
+    "src": "skratt.mp4",
     "ss": 0,
-    "t": 3.39,
+    "t": 2.48,
     "cx": 0.5,
     "hel": true,
     "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
-    "utdrag": "307.1–308.8 s i källan, tid gånger 2. Unga kvinnor ler."
+    "utdrag": "482.6–483.95 s i källan, tid gånger 1.8. Passagerare skrattar på väg upp."
+  },
+  {
+    "id": "blick",
+    "src": "blick.mp4",
+    "ss": 0,
+    "t": 7.1,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "318.05–320.5 s i källan. Först 1,8 gånger långsammare, sedan 7 gånger när ridån sluter sig. En kvinna ser in i kameran."
+  },
+  {
+    "id": "svarm",
+    "src": "svarm.mp4",
+    "ss": 0,
+    "t": 3.43,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationGlowingSquid (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "41.2–43.6 s i källan, tid gånger 1.4. Självlysande bakterier."
   },
   {
     "id": "klang1",
@@ -48,16 +68,6 @@
     "hel": true,
     "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
     "utdrag": "451.3–454.9 s i källan, tid gånger 1.2. Backen fyller bilden."
-  },
-  {
-    "id": "skratt",
-    "src": "skratt.mp4",
-    "ss": 0,
-    "t": 3.77,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
-    "utdrag": "481–484.1 s i källan, tid gånger 1.2. Passagerare skrattar på väg upp."
   },
   {
     "id": "skrik",
@@ -108,56 +118,6 @@
     "hel": true,
     "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
     "utdrag": "517.2–521.7 s i källan, tid gånger 1. Tom karusell med lampor på natten."
-  },
-  {
-    "id": "agg1",
-    "src": "agg1.mp4",
-    "ss": 0,
-    "t": 4.31,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
-    "utdrag": "105.5–115.5 s i källan, tid gånger 0.42. Ett salamanderägg blir två celler."
-  },
-  {
-    "id": "agg2",
-    "src": "agg2.mp4",
-    "ss": 0,
-    "t": 2.89,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
-    "utdrag": "127–141 s i källan, tid gånger 0.2. Två celler blir fyra."
-  },
-  {
-    "id": "agg3",
-    "src": "agg3.mp4",
-    "ss": 0,
-    "t": 2.52,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
-    "utdrag": "150–172 s i källan, tid gånger 0.11. Fyra celler blir åtta."
-  },
-  {
-    "id": "agg4",
-    "src": "agg4.mp4",
-    "ss": 0,
-    "t": 2.27,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
-    "utdrag": "172–190 s i källan, tid gånger 0.12. Cellerna blir för många att räkna."
-  },
-  {
-    "id": "agg5",
-    "src": "agg5.mp4",
-    "ss": 0,
-    "t": 2.52,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
-    "utdrag": "200–230 s i källan, tid gånger 0.08. Ytan blir slät igen."
   },
   {
     "id": "ratt",
@@ -220,26 +180,6 @@
     "utdrag": "97.6–102.6 s i källan, tid gånger 1. Robotarm fångar en boll."
   },
   {
-    "id": "gripa",
-    "src": "gripa.mp4",
-    "ss": 0,
-    "t": 2.64,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/ScienceNationRoboticArms (National Science Foundation, public domain CC0 enligt sidan)",
-    "utdrag": "23.4–25.0 s i källan, tid gånger 1.6. Robothand griper."
-  },
-  {
-    "id": "ansikte",
-    "src": "ansikte.mp4",
-    "ss": 0,
-    "t": 9.39,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://archive.org/details/ScienceNationVirtualSelf (National Science Foundation, public domain CC0 enligt sidan)",
-    "utdrag": "67.3–77.4 s i källan, tid gånger 1. Datorgjort ansikte."
-  },
-  {
     "id": "kropp",
     "src": "kropp.mp4",
     "ss": 0,
@@ -260,16 +200,6 @@
     "utdrag": "86–97.5 s i källan, tid gånger 0.5. Mars-roverns egen karta över terrängen, medan den väljer väg själv."
   },
   {
-    "id": "orm",
-    "src": "orm.mp4",
-    "ss": 0,
-    "t": 7.56,
-    "cx": 0.5,
-    "hel": true,
-    "kalla": "https://images.nasa.gov/details/JPL-20240508-EELSf-0001-EELS_Media_Reel (NASA)",
-    "utdrag": "115–122.5 s i källan, tid gånger 1. NASA:s robotorm EELS sänks ner i en glaciär."
-  },
-  {
     "id": "sal",
     "src": "sal.mp4",
     "ss": 0,
@@ -288,6 +218,36 @@
     "hel": true,
     "kalla": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb (NASA)",
     "utdrag": "112–122 s i källan, tid gånger 0.5. Kablar i superdatorn."
+  },
+  {
+    "id": "cell1",
+    "src": "cell1.mp4",
+    "ss": 0,
+    "t": 4.64,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://doi.org/10.6084/m9.figshare.11352311.v1 (CC BY 4.0 + CC0, Rajeev m.fl. 2019)",
+    "utdrag": "En levande cell delar sig i två."
+  },
+  {
+    "id": "cell2",
+    "src": "cell2.mp4",
+    "ss": 0,
+    "t": 3.18,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://doi.org/10.6084/m9.figshare.5816967.v1 (CC BY 4.0 + CC0, Mchedlishvili m.fl. 2018)",
+    "utdrag": "Cellens inre ordnar sig inför delningen."
+  },
+  {
+    "id": "cell3",
+    "src": "cell3.mp4",
+    "ss": 0,
+    "t": 2.6,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://doi.org/10.6084/m9.figshare.5816967.v1 (CC BY 4.0 + CC0, Mchedlishvili m.fl. 2018)",
+    "utdrag": "Cellen slits isär."
   },
   {
     "id": "jorden",
