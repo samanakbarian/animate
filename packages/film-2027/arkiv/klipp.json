@@ -1,0 +1,301 @@
+[
+  {
+    "id": "strand",
+    "src": "strand.mp4",
+    "ss": 0,
+    "t": 3.85,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "43.45–45.85 s i källan, tid gånger 1.6. Stranden på Coney Island."
+  },
+  {
+    "id": "par",
+    "src": "par.mp4",
+    "ss": 0,
+    "t": 3.77,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "38.6–41.1 s i källan, tid gånger 1.5. Ett par i solen."
+  },
+  {
+    "id": "leende",
+    "src": "leende.mp4",
+    "ss": 0,
+    "t": 3.39,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "307.1–308.8 s i källan, tid gånger 2. Unga kvinnor ler."
+  },
+  {
+    "id": "klang1",
+    "src": "klang1.mp4",
+    "ss": 0,
+    "t": 4.35,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "447.6–451.2 s i källan, tid gånger 1.2. Berg-och-dalbanan närmar sig backen."
+  },
+  {
+    "id": "klang2",
+    "src": "klang2.mp4",
+    "ss": 0,
+    "t": 4.35,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "451.3–454.9 s i källan, tid gånger 1.2. Backen fyller bilden."
+  },
+  {
+    "id": "skratt",
+    "src": "skratt.mp4",
+    "ss": 0,
+    "t": 3.77,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "481–484.1 s i källan, tid gånger 1.2. Passagerare skrattar på väg upp."
+  },
+  {
+    "id": "skrik",
+    "src": "skrik.mp4",
+    "ss": 0,
+    "t": 3.27,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "486.6–489.8 s i källan, tid gånger 1. Samma passagerare i fart."
+  },
+  {
+    "id": "fart1",
+    "src": "fart1.mp4",
+    "ss": 0,
+    "t": 3.64,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "466.6–470.2 s i källan, tid gånger 1. Vagnen störtar."
+  },
+  {
+    "id": "fart2",
+    "src": "fart2.mp4",
+    "ss": 0,
+    "t": 3.85,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "491.6–495.4 s i källan, tid gånger 1. Vagnen störtar igen."
+  },
+  {
+    "id": "hjul",
+    "src": "hjul.mp4",
+    "ss": 0,
+    "t": 5.27,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "549–554.2 s i källan, tid gånger 1. Pariserhjulet på natten."
+  },
+  {
+    "id": "natt",
+    "src": "natt.mp4",
+    "ss": 0,
+    "t": 4.56,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ConeyIsl1940 (public domain enligt sidan)",
+    "utdrag": "517.2–521.7 s i källan, tid gånger 1. Tom karusell med lampor på natten."
+  },
+  {
+    "id": "agg1",
+    "src": "agg1.mp4",
+    "ss": 0,
+    "t": 4.31,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
+    "utdrag": "105.5–115.5 s i källan, tid gånger 0.42. Ett salamanderägg blir två celler."
+  },
+  {
+    "id": "agg2",
+    "src": "agg2.mp4",
+    "ss": 0,
+    "t": 2.89,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
+    "utdrag": "127–141 s i källan, tid gånger 0.2. Två celler blir fyra."
+  },
+  {
+    "id": "agg3",
+    "src": "agg3.mp4",
+    "ss": 0,
+    "t": 2.52,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
+    "utdrag": "150–172 s i källan, tid gånger 0.11. Fyra celler blir åtta."
+  },
+  {
+    "id": "agg4",
+    "src": "agg4.mp4",
+    "ss": 0,
+    "t": 2.27,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
+    "utdrag": "172–190 s i källan, tid gånger 0.12. Cellerna blir för många att räkna."
+  },
+  {
+    "id": "agg5",
+    "src": "agg5.mp4",
+    "ss": 0,
+    "t": 2.52,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Developm1920 (public domain enligt sidan)",
+    "utdrag": "200–230 s i källan, tid gånger 0.08. Ytan blir slät igen."
+  },
+  {
+    "id": "ratt",
+    "src": "ratt.mp4",
+    "ss": 0,
+    "t": 3.93,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationCarsWithoutDrivers (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "85.6–88.8 s i källan, tid gånger 1.2. Ratten rör sig i en bil utan förare."
+  },
+  {
+    "id": "ratt2",
+    "src": "ratt2.mp4",
+    "ss": 0,
+    "t": 3.1,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationCarsWithoutDrivers (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "117.6–120.1 s i källan, tid gånger 1.2. Tomt förarsäte."
+  },
+  {
+    "id": "huvud",
+    "src": "huvud.mp4",
+    "ss": 0,
+    "t": 2.64,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationHerbTheRoboticButler (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "15.5–16.5 s i källan, tid gånger 2.6. Robotens laserskanner vrider sig som ett huvud."
+  },
+  {
+    "id": "oga",
+    "src": "oga.mp4",
+    "ss": 0,
+    "t": 3.14,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationHerbTheRoboticButler (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "88.35–90.05 s i källan, tid gånger 1.8. Robotens kameraöga."
+  },
+  {
+    "id": "hand",
+    "src": "hand.mp4",
+    "ss": 0,
+    "t": 4.47,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationRoboticArms (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "137–139.75 s i källan, tid gånger 1.6. Robothand mot svart."
+  },
+  {
+    "id": "fangar",
+    "src": "fangar.mp4",
+    "ss": 0,
+    "t": 5.1,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationRoboticArms (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "97.6–102.6 s i källan, tid gånger 1. Robotarm fångar en boll."
+  },
+  {
+    "id": "gripa",
+    "src": "gripa.mp4",
+    "ss": 0,
+    "t": 2.64,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationRoboticArms (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "23.4–25.0 s i källan, tid gånger 1.6. Robothand griper."
+  },
+  {
+    "id": "ansikte",
+    "src": "ansikte.mp4",
+    "ss": 0,
+    "t": 9.39,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationVirtualSelf (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "67.3–77.4 s i källan, tid gånger 1. Datorgjort ansikte."
+  },
+  {
+    "id": "kropp",
+    "src": "kropp.mp4",
+    "ss": 0,
+    "t": 3.27,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/ScienceNationAcrobaticRobots (National Science Foundation, public domain CC0 enligt sidan)",
+    "utdrag": "132.6–135.8 s i källan, tid gånger 1. Humanoid robot."
+  },
+  {
+    "id": "syn",
+    "src": "syn.mp4",
+    "ss": 0,
+    "t": 5.85,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://images.nasa.gov/details/JPL-20220405-M2020f-0001-How_Perseverance_Drives_on_Mars-1080cc (NASA)",
+    "utdrag": "86–97.5 s i källan, tid gånger 0.5. Mars-roverns egen karta över terrängen, medan den väljer väg själv."
+  },
+  {
+    "id": "orm",
+    "src": "orm.mp4",
+    "ss": 0,
+    "t": 7.56,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://images.nasa.gov/details/JPL-20240508-EELSf-0001-EELS_Media_Reel (NASA)",
+    "utdrag": "115–122.5 s i källan, tid gånger 1. NASA:s robotorm EELS sänks ner i en glaciär."
+  },
+  {
+    "id": "sal",
+    "src": "sal.mp4",
+    "ss": 0,
+    "t": 7.02,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb (NASA)",
+    "utdrag": "78–89.5 s i källan, tid gånger 0.6. NASA:s superdatorhall."
+  },
+  {
+    "id": "kablar",
+    "src": "kablar.mp4",
+    "ss": 0,
+    "t": 5.1,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb (NASA)",
+    "utdrag": "112–122 s i källan, tid gånger 0.5. Kablar i superdatorn."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4.55,
+    "t": 5.55,
+    "cx": 0.5,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "4,55–10,1 s: bara jorden. Före ligger en skymt av rymdskeppet, och efter cirka 10,3 s klipper källan till månen."
+  }
+]

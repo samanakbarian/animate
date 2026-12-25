@@ -1,0 +1,19 @@
+{
+  "name": "@nastasteg/film-2027",
+  "version": "0.1.0",
+  "private": true,
+  "description": "2027 – året före krönet. Nöjesfält 1940, ett ägg som delar sig och riktig AI. Stående 9:16, utan ord.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "arkiv": "node ../../tools/render/arkiv.mjs --film 2027",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@nastasteg/lumen": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}

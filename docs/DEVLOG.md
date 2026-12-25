@@ -5,6 +5,25 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-25 – 2027: året före krönet
+
+**Vad**
+
+- Nytt paket `packages/film-2027` (70 s, utan ord): berg-och-dalbana 1940, celldelning och riktiga AI-system.
+
+**Varför**
+
+- Grundaren ville visa hur 2027 kommer att kännas, mot bakgrund av prognoserna om AI som förbättrar sig själv. Och:
+  ”lite mer AI-inslag utan symbolik”. Därför riktiga robotar i stället för fler liknelser.
+
+**Bra att veta**
+
+- National Science Foundations serie Science Nation på archive.org är märkt CC0 och full av robotar. Sök där först.
+- Många av robotarna har varumärken på sig (Intel, flaskor, bilmärken). Granska varje utsnitt.
+- `cam` har här både x och y. `uv.y` räknas nerifrån, så högre y visar mer av bildens överkant.
+
+---
+
 ## 2026-12-24 – SINGULARITY: vägen dit utan ord
 
 **Vad**

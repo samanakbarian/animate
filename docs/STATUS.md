@@ -24,6 +24,7 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 - **10 935 M** (66 s, 9:16, utan ljud): `packages/film-djup`, djuphavet som insidan av en AI. Bara NOAA-film och Apollos jord.
 - **TRAINING DATA** (64 s, 9:16, utan ljud): `packages/film-minne`, fotoalbum av riktiga amatörfilmer. Prelinger (public domain) och Apollos jord.
 - **SINGULARITY** (70 s, 9:16, utan ljud och ord): `packages/film-singularity`, händer och maskiner i arkivfilm 1934–2004.
+- **2027** (70 s, 9:16, utan ljud och ord): `packages/film-2027`, Coney Island 1940 mot riktiga forskningsrobotar.
 - **KARUSELLEN** (93 s, kortversion 74 s, 9:16, svartvit, med ljud): `packages/film-karusell`, musikfilm till grundarens egen låt om kapitalets karusell.
   Klippt på slagen, public domain-film. Byggd 2026-12-22.
 - **3:07 AM** (54 s, 9:16, engelsk text): `packages/film-307`, en natt 2023–2028 där hon lämnar över mer och mer till AI:n,
