@@ -5,6 +5,7 @@ summary: 'En språkmodell gissar nästa ord, och sedan nästa, och nästa.'
 goal: 'Att en språkmodell förutsäger nästa token, och vad temperaturen gör med svaren.'
 interactive: 'Låt en liten modell skriva ord för ord. Se sannolikheterna och ändra temperaturen.'
 stage: mvp
+theme: grunder
 status: publicerad
 filmChapter: gpt3
 quiz:

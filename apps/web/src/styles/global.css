@@ -181,10 +181,6 @@ p {
   background: color-mix(in srgb, var(--ink) 7%, transparent);
   color: var(--dim);
 }
-.chip[data-stage='mvp'] {
-  background: color-mix(in srgb, var(--warm) 16%, transparent);
-  color: var(--ink);
-}
 
 @media (prefers-reduced-motion: reduce) {
   * {

@@ -5,6 +5,7 @@ summary: 'För en dator är en bild bara tal. Små filter hittar kanter, kantern
 goal: 'Hur en dator hittar kanter och former i en bild med filter, hur det blir till ett svar, och varför modellen kan vara säker och ändå ha fel.'
 interactive: 'Välj bild och filter, se var filtret svarar, och lägg till brus tills modellen svarar fel.'
 stage: senare
+theme: bild
 status: publicerad
 quiz:
   - kind: 'förståelse'

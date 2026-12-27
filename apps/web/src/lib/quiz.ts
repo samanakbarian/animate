@@ -46,3 +46,12 @@ export function parseSee(see: string): { part: string; chapter: string } {
   const [part, chapter] = see.split('#');
   return { part, chapter };
 }
+
+/** Ankare till ett kapitel på en modulsida: ”agenten#hinder” → ”del-agenten:hinder”. */
+export const seekHash = (see: string) => `del-${see.replace('#', ':')}`;
+
+/** Motsatsen till seekHash. Ger null om ankaret inte pekar på ett kapitel. */
+export function parseSeekHash(hash: string): string | null {
+  const m = /^#?del-([a-z0-9-]+):([a-z0-9-]+)$/.exec(hash);
+  return m ? `${m[1]}#${m[2]}` : null;
+}

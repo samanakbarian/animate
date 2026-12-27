@@ -18,6 +18,12 @@
     "module": "neuralt-natverk"
   },
   {
+    "id": "bias-neuron",
+    "term": "Bias (i en neuron)",
+    "definition": "Ett tal som läggs till summan i en neuron och avgör hur lätt den tänds. Har inget med snedvridning att göra, trots att ordet är detsamma.",
+    "module": "neuralt-natverk"
+  },
+  {
     "id": "lager",
     "term": "Lager",
     "definition": "En rad neuroner som tar emot samma indata. Ett djupt nätverk har många lager efter varandra.",
@@ -145,7 +151,7 @@
   },
   {
     "id": "bias",
-    "term": "Bias",
+    "term": "Bias (snedvridning)",
     "definition": "Snedvridning. När en modell systematiskt gör fler fel för vissa fall eller grupper, ofta för att de var få eller annorlunda i träningsdatan.",
     "module": "data-och-bias"
   },

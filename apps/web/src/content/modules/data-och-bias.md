@@ -5,11 +5,13 @@ summary: 'En modell lär sig det som finns i datan, även det du inte menade. Oc
 goal: 'Varför en modell kan hitta genvägar i datan, varför ett bra snitt kan dölja att den fungerar sämre för vissa, och vad som hjälper.'
 interactive: 'Ändra hur ofta vargarna står i snö och se vad modellen lär sig. Ändra hur mycket skånska som finns i träningen.'
 stage: senare
+theme: samhalle
 status: publicerad
 quiz:
   - kind: 'förståelse'
     see: 'bias-1#genvag'
     q: 'Varför lärde sig modellen att snö betyder varg?'
+    daily: false
     right: 'I träningsbilderna stod nästan alla vargar i snö, så snön var en enkel genväg'
     why: 'Modellen lär sig det som skiljer grupperna i datan, inte det vi menade att den skulle lära sig.'
     wrong:
@@ -20,6 +22,7 @@ quiz:
   - kind: 'förståelse'
     see: 'bias-2#grupper'
     q: 'Vad kan ett bra snitt dölja?'
+    daily: false
     right: 'Att modellen fungerar sämre för en grupp som är liten i datan'
     why: 'Snittet domineras av den stora gruppen. Delar man upp syns skillnaden.'
     wrong:

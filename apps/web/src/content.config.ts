@@ -5,6 +5,8 @@ import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 export const STAGES = ['mvp', 'v2', 'senare'] as const;
+/** Ämnesgrupper på /moduler, i den ordning de visas. Namnen finns i lib/site.ts. */
+export const THEMES = ['grunder', 'sprak', 'bild', 'agenter', 'samhalle'] as const;
 export const STATUSES = ['planerad', 'under-arbete', 'publicerad'] as const;
 export const QUIZ_KINDS = ['förståelse', 'tillämpning', 'förutsägelse'] as const;
 
@@ -19,6 +21,7 @@ const modules = defineCollection({
     /** Den interaktiva delen. */
     interactive: z.string(),
     stage: z.enum(STAGES),
+    theme: z.enum(THEMES),
     status: z.enum(STATUSES),
     /** Kapitel i filmen som modulen fördjupar (StepId i @nastasteg/film). */
     filmChapter: z.string().optional(),
@@ -33,6 +36,8 @@ const modules = defineCollection({
           kind: z.enum(QUIZ_KINDS),
           see: z.string().regex(/^[a-z0-9-]+#[a-z0-9-]+$/),
           q: z.string(),
+          /** false: frågan förutsätter att man sett filmen och visas inte som Dagens AI-fråga. */
+          daily: z.boolean().default(true),
           right: z.string(),
           why: z.string().max(160),
           wrong: z.array(z.object({ text: z.string(), why: z.string().max(160) })).min(2),

@@ -3,29 +3,36 @@
 // Varje alternativ har en egen förklaring, och fel svar länkar tillbaka till
 // kapitlet i modulens film där saken visas (data-seek, se ModuleStage.astro).
 import { INTERACTIVE_MODULES } from '../lib/interactive';
-import { KIND_LABEL, type QuizQuestion, orderedOptions, parseSee } from '../lib/quiz';
+import { KIND_LABEL, type QuizQuestion, orderedOptions, parseSee, seekHash } from '../lib/quiz';
 
 interface Props {
   slug: string;
-  quiz: QuizQuestion[];
+  /** `module` sätts när frågorna är lånade från andra moduler (testet i en lärväg). */
+  quiz: (QuizQuestion & { module?: string })[];
 }
 const { slug, quiz } = Astro.props;
 
 // Kapitlens namn hämtas från modulens manus vid bygget.
-const load = INTERACTIVE_MODULES[slug];
-const parts = load ? (await load()).parts : [];
-const chapterTitle = (see: string) => {
+const chapterTitle = async (see: string, module: string) => {
+  const load = INTERACTIVE_MODULES[module];
+  const parts = load ? (await load()).parts : [];
   const { part, chapter } = parseSee(see);
   return parts.find((p) => p.id === part)?.chapters.find((c) => c.id === chapter)?.title;
 };
 
-const questions = quiz.map((x) => ({ ...x, options: orderedOptions(x), chapter: chapterTitle(x.see) }));
+const questions = await Promise.all(
+  quiz.map(async (x) => ({ ...x, options: orderedOptions(x), chapter: await chapterTitle(x.see, x.module ?? slug) })),
+);
+const borrowed = quiz.some((x) => x.module);
 ---
 
 <section class="quiz" data-quiz={slug} aria-labelledby={`quiz-${slug}`}>
   <h2 id={`quiz-${slug}`}>Testa dig själv</h2>
   <p class="note">
-    {questions.length} frågor. Två om grunderna, en där du använder det du lärt dig och en där du förutsäger vad som händer.
+    {questions.length} frågor.{' '}
+    {borrowed
+      ? 'Svarar du fel får du en förklaring och en länk till rätt ställe i filmen.'
+      : 'Två om grunderna, en där du använder det du lärt dig och en där du förutsäger vad som händer.'}
   </p>
   <ol>
     {questions.map((x, qi) => (
@@ -54,9 +61,15 @@ const questions = quiz.map((x) => ({ ...x, options: orderedOptions(x), chapter: 
           </p>
           {x.chapter && (
             <p class="back" hidden>
-              <a href={`#del-${parseSee(x.see).part}`} data-seek={x.see}>
-                Se kapitlet ”{x.chapter}” i filmen igen ↑
-              </a>
+              {x.module ? (
+                <a href={`/moduler/${x.module}#${seekHash(x.see)}`} target="_blank" rel="noopener">
+                  Se kapitlet ”{x.chapter}” i filmen igen (öppnas i ny flik)
+                </a>
+              ) : (
+                <a href={`#del-${parseSee(x.see).part}`} data-seek={x.see}>
+                  Se kapitlet ”{x.chapter}” i filmen igen ↑
+                </a>
+              )}
             </p>
           )}
         </div>

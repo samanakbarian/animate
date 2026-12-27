@@ -5,6 +5,7 @@ summary: 'En bildmodell målar inte. Den börjar med brus och tar bort lite i ta
 goal: 'Hur en bildmodell går från brus till bild steg för steg, varför de stora formerna kommer först, och varför samma text ger olika bilder.'
 interactive: 'Välj text och startbrus och dra i stegen från brus till färdig bild.'
 stage: senare
+theme: bild
 status: publicerad
 quiz:
   - kind: 'förståelse'

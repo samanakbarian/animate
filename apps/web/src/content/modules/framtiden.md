@@ -5,6 +5,7 @@ summary: 'Vad AGI och ASI betyder, vad en trend kan och inte kan säga om framti
 goal: 'Vad AGI och ASI är, varför en trend är osäker att förlänga, varför forskare är oense och vad forskning om AI-säkerhet handlar om.'
 interactive: 'Välj hur fort trenden går och vilket år, och se hur långa uppgifter AI skulle klara då.'
 stage: senare
+theme: samhalle
 status: publicerad
 filmChapter: agi
 quiz:

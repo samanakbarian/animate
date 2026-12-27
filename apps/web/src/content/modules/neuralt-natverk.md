@@ -5,6 +5,7 @@ summary: 'Hur många små räkneenheter tillsammans kan lära sig att sortera sa
 goal: 'Vad en artificiell neuron, en vikt och ett lager är, varför de liknas vid hjärnan, och hur några tal in blir ett svar ut.'
 interactive: 'Bestäm om du ska gå ut med hjälp av en neuron. Dra sedan i vikterna och se ett litet nätverk tränas.'
 stage: mvp
+theme: grunder
 status: publicerad
 filmChapter: human
 quiz:
@@ -31,6 +32,7 @@ quiz:
   - kind: 'tillämpning'
     see: 'neuralt-natverk-0#vikter'
     q: 'En neuron ska avgöra om ett mejl är skräppost. Ordet ”gratis” ska göra skräppost mer troligt. Vilken vikt ska ”gratis” ha?'
+    daily: false
     right: 'En positiv vikt'
     why: 'En positiv vikt drar summan uppåt, mot ”ja, skräppost”, precis som solen i del 1.'
     wrong:

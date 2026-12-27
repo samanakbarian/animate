@@ -2,7 +2,7 @@
 
 _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 
-**Senast uppdaterad:** 2026-10-27
+**Senast uppdaterad:** 2026-12-27
 
 ## Nuläge
 
@@ -45,9 +45,15 @@ _Uppdateras i slutet av varje arbetspass. Håll filen under ~50 rader._
 - **Framsteg och märken** på `/framsteg` (B-19): tio märken i `content/badges.json`, regler i `lib/progress.ts`,
   allt läst ur webbläsarens lagring. Quizet säger till när man får ett nytt märke. Länk i sidfoten.
 - Språkgranskning av all synlig text 2026-10-26 (se devloggen).
-- 215 tester gröna. CI kör format, lint, typecheck, test och bygge på `master`.
+- 217 tester gröna. CI kör format, lint, typecheck, test och bygge på `master`.
+
+- **Genomgång av sajten** (december): moduler visas efter ämne (`theme` i frontmatter, `THEME_LABEL`), spelaren har
+  kapitelknappar och visar hela texten när den står still, sökning i ordlistan, 404-sida. Se devloggen.
 
 ## Nästa (i prioritetsordning)
+
+0. **Nybörjarsektion:** en mjukare väg in före `/lar/forsta-ai`, som är för svår som första steg. Upplägget är inte
+   bestämt, stäm av med grundaren först.
 
 1. **Videoreserven:** på en dator med GPU, kör
    `pnpm render -- --w 1280 --h 720 --crf 26 --out apps/web/public/film/nasta-steg.mp4` och committa filen

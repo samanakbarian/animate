@@ -5,6 +5,7 @@ summary: 'AI tar sällan hela jobb. Den tar delar av uppgifter, och någon måst
 goal: 'Varför AI förändrar uppgifter snarare än hela jobb, varför olika jobb påverkas olika mycket, och att granskning blir en ny uppgift.'
 interactive: 'Välj jobb och hur bra AI är, och se vilka uppgifter som påverkas.'
 stage: senare
+theme: samhalle
 status: publicerad
 quiz:
   - kind: 'förståelse'

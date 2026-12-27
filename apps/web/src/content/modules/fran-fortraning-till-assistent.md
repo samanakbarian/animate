@@ -5,6 +5,7 @@ summary: 'Hur en modell som bara fortsätter text blir en assistent som svarar.'
 goal: 'Förträning, finjustering och träning med mänsklig återkoppling.'
 interactive: 'Jämför samma modells svar i tre skeden och se hur människors val flyttar sannolikheterna.'
 stage: v2
+theme: sprak
 status: publicerad
 filmChapter: chatgpt
 quiz:

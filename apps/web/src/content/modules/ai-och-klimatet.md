@@ -5,6 +5,7 @@ summary: 'Varje svar från en AI räknas fram i ett datacenter och kräver el. H
 goal: 'Varför AI kräver el, varför en film kräver mycket mer än ett textsvar, varför användningen till slut kräver mer än träningen, och varför elen avgör utsläppen.'
 interactive: 'Välj vad du gör, hur många gånger per dag och var elen kommer från, och se vad det blir på ett år.'
 stage: senare
+theme: samhalle
 status: publicerad
 quiz:
   - kind: 'förståelse'

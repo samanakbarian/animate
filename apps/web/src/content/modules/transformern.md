@@ -5,6 +5,7 @@ summary: 'Byggstenen från 2017 som dagens språkmodeller vilar på.'
 goal: 'Hur modellen avgör vilka ord i en mening som hör ihop.'
 interactive: 'Välj en mening och ett ord och se vilka andra ord det ”tittar på”.'
 stage: v2
+theme: sprak
 status: publicerad
 filmChapter: transformer
 quiz:

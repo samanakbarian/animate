@@ -6,7 +6,10 @@
     "goal": "Eleverna kan förklara vad en artificiell neuron gör, och att träning betyder att vikterna justeras efter felen.",
     "modules": ["neuralt-natverk", "traning"],
     "games": ["dra-gransen", "lar-maskinen"],
-    "prep": ["Testa modul 1 del 1 och spelet Lär maskinen själv.", "Projektor eller storskärm för den gemensamma genomgången."],
+    "prep": [
+      "Testa del 1 av modulen Neuralt nätverk och spelet Lär maskinen själv.",
+      "Projektor eller storskärm för den gemensamma genomgången."
+    ],
     "plan": [
       {
         "minutes": 5,
@@ -30,7 +33,7 @@
       },
       {
         "minutes": 5,
-        "what": "Avslut: quizet i modul 1, var och en på egen enhet."
+        "what": "Avslut: quizet i modulen Neuralt nätverk, var och en på egen enhet."
       }
     ],
     "discussion": [

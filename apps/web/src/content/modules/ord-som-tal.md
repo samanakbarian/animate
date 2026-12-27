@@ -5,6 +5,7 @@ summary: 'Hur text delas upp i bitar och hur varje bit blir en lista med tal.'
 goal: 'Tokens och inbäddningar, och varför ord som används på liknande sätt hamnar nära varandra.'
 interactive: 'Dela upp långa ord i tokens och räkna med ord på en karta: kung − man + kvinna.'
 stage: v2
+theme: sprak
 status: publicerad
 quiz:
   - kind: 'förståelse'

@@ -11,6 +11,11 @@ const modules = new Map((await getCollection('modules')).map((m) => [m.id, m.dat
     <header class="prose">
       <p class="eyebrow">{terms.length} begrepp</p>
       <h1>Ordlista</h1>
+      <div class="search" data-search hidden>
+        <label for="sok">Sök ett ord</label>
+        <input id="sok" type="search" autocomplete="off" placeholder="till exempel token" />
+        <p class="note" role="status" data-hits></p>
+      </div>
     </header>
     <dl class="list">
       {terms.map((t) => (
@@ -30,11 +35,50 @@ const modules = new Map((await getCollection('modules')).map((m) => [m.id, m.dat
   </div>
 </Base>
 
+<script>
+  // Filtrerar listan medan man skriver. Träffar i själva ordet visas före träffar i förklaringen.
+  const box = document.querySelector<HTMLElement>('[data-search]')!;
+  const input = box.querySelector('input')!;
+  const hits = box.querySelector<HTMLElement>('[data-hits]')!;
+  const list = document.querySelector<HTMLElement>('.list')!;
+  const terms = [...list.querySelectorAll<HTMLElement>('.term')];
+  const low = (el: Element | null) => (el?.textContent ?? '').toLocaleLowerCase('sv');
+  const rows = terms.map((el) => ({ el, term: low(el.querySelector('dt')), text: low(el.querySelector('dd')) }));
+  box.hidden = false;
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLocaleLowerCase('sv');
+    const inTerm = rows.filter((r) => r.term.includes(q));
+    const inText = rows.filter((r) => !r.term.includes(q) && r.text.includes(q));
+    const shown = q ? [...inTerm, ...inText] : rows;
+    rows.forEach((r) => (r.el.hidden = !shown.includes(r)));
+    list.append(...shown.map((r) => r.el));
+    hits.textContent = !q
+      ? ''
+      : shown.length
+        ? `${shown.length} av ${rows.length} begrepp`
+        : 'Inget begrepp matchar. Prova ett kortare ord.';
+  });
+</script>
+
 <style>
   .page {
     display: grid;
     gap: 2.5rem;
     padding-block: 4rem;
+  }
+  .search {
+    display: grid;
+    gap: 0.35rem;
+  }
+  .search input {
+    max-width: 26rem;
+    min-height: 48px;
+    padding: 0.5rem 0.9rem;
+    font: inherit;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
   }
   .list {
     margin: 0;
@@ -50,15 +94,16 @@ const modules = new Map((await getCollection('modules')).map((m) => [m.id, m.dat
     border-top-color: var(--warm);
   }
   dt {
-    font-weight: 500;
+    font-weight: 700;
   }
   dd {
     margin: 0.3rem 0 0;
     color: var(--dim);
   }
   .link {
-    display: inline-block;
-    margin-left: 0.4em;
+    display: block;
+    width: fit-content;
+    padding-block: 0.35rem;
     font-size: var(--step--1);
   }
 </style>

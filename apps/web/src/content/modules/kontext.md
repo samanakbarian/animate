@@ -5,6 +5,7 @@ summary: 'En chattbot ser bara det som får plats i dess kontextfönster. Det so
 goal: 'Vad ett kontextfönster är, varför en chattbot glömmer början av ett långt samtal, och hur ”minne” i chattjänster fungerar.'
 interactive: 'Ändra fönstrets storlek, hur långt samtalet är och om minnet är på, och se när modellen glömmer.'
 stage: senare
+theme: sprak
 status: publicerad
 quiz:
   - kind: 'förståelse'

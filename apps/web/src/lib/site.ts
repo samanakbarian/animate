@@ -17,10 +17,16 @@ export const SITE = {
 
 export const STATUS_LABEL = { planerad: 'Kommer senare', 'under-arbete': 'Under arbete', publicerad: 'Klar' } as const;
 /**
- * `stage` i modulernas frontmatter är releaseplanen (mvp, v2, senare). Besökaren ser
- * i stället en nivå. Alla tre grupperna är publicerade – ”på gång” får inte stå här.
+ * Modulernas ämnesgrupper (`theme` i frontmatter), det besökaren ser.
+ * `stage` (mvp, v2, senare) är bara releaseplanen och visas aldrig.
  */
-export const STAGE_LABEL = { mvp: 'Grunderna', v2: 'Fördjupning', senare: 'Agenter och säkerhet' } as const;
+export const THEME_LABEL = {
+  grunder: 'Grunderna',
+  sprak: 'Så fungerar en chattbot',
+  bild: 'Träning och bilder',
+  agenter: 'Verktyg och agenter',
+  samhalle: 'AI i samhället',
+} as const;
 
 /** En egen färg per modul (efter ordning), så att korten inte ser likadana ut. Fungerar i alla teman. */
 export const MODULE_COLORS = [

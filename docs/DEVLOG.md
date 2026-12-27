@@ -5,6 +5,29 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 ---
 
+## 2026-12-27 – Genomgång och förbättring av hela sajten
+
+**Vad**
+
+- **Spelaren** (alla moduler): knappar för föregående/nästa kapitel (`skipChapter`), hela kapiteltexten syns när
+  filmen står still, ”Fortsätt filmen” och ”Återställ reglagen” syns bara när besökaren styr. På mobil har
+  tidslinjen en egen rad och texten en mörk platta, så att den inte krockar med grafiken.
+- **Moduler efter ämne:** nytt fält `theme` (grunder, sprak, bild, agenter, samhalle). Förut låg klimat, lagen och
+  bilder under ”Agenter och säkerhet”. Numren är borttagna ur gränssnittet (grunderna hette nr 1, 5, 8, 11), korten
+  visar filmens längd. Verktyg har bytt `order` med Flera agenter. Målet står före filmen på modulsidan.
+- **Testet i lärvägarna:** fel svar länkar nu till kapitlet (`/moduler/<slug>#del-<del>:<kapitel>`, ny flik). Länken
+  saknades förut. Introtexten beskrev modulquizet och stämde inte.
+- **Startsidan:** Dagens fråga ligger sist. Den visar inte längre frågor som kräver filmen eller reglagen
+  (förutsägelser, `daily: false`). Det du lär dig i första lärvägen är skrivet utan facktermer, även på diplomet.
+- **Ordlistan:** sökfält. Bias fanns bara som snedvridning, nu också som talet i en neuron. Ny 404-sida.
+
+**Återstår**
+
+- Nybörjarsektionen (se STATUS). Första lärvägen börjar med vikter och bias, det är för svårt som första steg.
+- Inte provat på riktiga telefoner, bara i Chromium med mobilstorlek.
+
+---
+
 ## 2026-10-27 – Modul 20: Framtiden (B-30, åttonde av åtta)
 
 **Vad**

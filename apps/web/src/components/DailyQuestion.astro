@@ -4,7 +4,10 @@
 import { getCollection } from 'astro:content';
 
 const modules = (await getCollection('modules')).sort((a, b) => a.data.order - b.data.order);
-const pool = modules.flatMap((m) => (m.data.quiz ?? []).map((q) => ({ ...q, module: m.id, moduleTitle: m.data.title })));
+// Förutsägelsefrågorna handlar om modulens reglage och går inte att förstå utan dem.
+const pool = modules.flatMap((m) =>
+  (m.data.quiz ?? []).filter((q) => q.daily && q.kind !== 'förutsägelse').map((q) => ({ ...q, module: m.id, moduleTitle: m.data.title })),
+);
 ---
 
 <section class="daily" aria-labelledby="dagens-fraga" data-daily={JSON.stringify(pool)}>

@@ -5,6 +5,7 @@ summary: 'EU:s AI-förordning delar in AI efter hur stor risken är. Det mesta �
 goal: 'Hur AI-förordningen delar in AI i risknivåer, vilka krav som gäller på varje nivå, och vilka rättigheter du har enligt GDPR.'
 interactive: 'Välj exempel och se var det hamnar i pyramiden och vilka krav som gäller.'
 stage: senare
+theme: samhalle
 status: publicerad
 quiz:
   - kind: 'förståelse'
