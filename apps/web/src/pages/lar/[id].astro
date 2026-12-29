@@ -22,7 +22,7 @@ const questionsFor = (refs: string[] = []): QuizQuestion[] =>
     const [slug, i] = ref.split(':');
     const q = modules.find((m) => m.id === slug)?.data.quiz?.[Number(i)];
     if (!q) throw new Error(`Lärvägen ${path.id}: frågan ${ref} finns inte`);
-    return q;
+    return { ...q, module: slug };
   });
 
 const steps = path.data.steps.map((s) => ({

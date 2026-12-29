@@ -1,16 +1,22 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { STAGE_LABEL, STATUS_LABEL } from '../../lib/site';
+import { STATUS_LABEL, THEME_LABEL } from '../../lib/site';
+import { THEMES } from '../../content.config';
 import ModuleStage from '../../components/ModuleStage.astro';
 import ModuleQuiz from '../../components/ModuleQuiz.astro';
 
 export async function getStaticPaths() {
-  const modules = (await getCollection('modules')).sort((a, b) => a.data.order - b.data.order);
+  // Samma ordning som på /moduler: ämne för ämne.
+  const modules = (await getCollection('modules')).sort(
+    (a, b) => THEMES.indexOf(a.data.theme) - THEMES.indexOf(b.data.theme) || a.data.order - b.data.order,
+  );
   return modules.map((m, i) => ({ params: { slug: m.id }, props: { module: m, next: modules[i + 1] } }));
 }
 
 const { module: m, next } = Astro.props;
+/** Har texten ett eget avsnitt om reglagen behövs inte sammanfattningen också. */
+const describesInteractive = m.body?.includes('## Du provar själv') ?? false;
 const { Content } = await render(m);
 const terms = (await getCollection('glossary')).filter((g) => g.data.module === m.id);
 const games = (await getCollection('games')).filter((g) => g.data.module === m.id);
@@ -19,29 +25,30 @@ const games = (await getCollection('games')).filter((g) => g.data.module === m.i
 <Base title={m.data.title} description={m.data.summary}>
   <article class="wrap page">
     <header class="prose">
-      <p class="eyebrow">modul nr {m.data.order}</p>
+      <p class="eyebrow">{THEME_LABEL[m.data.theme]}</p>
       <h1>{m.data.title}</h1>
       <p class="lead">{m.data.summary}</p>
-      <p class="chips">
-        <span class="chip" data-stage={m.data.stage}>
-          {STAGE_LABEL[m.data.stage]}
-        </span>
-        {m.data.status !== 'publicerad' && <span class="chip">{STATUS_LABEL[m.data.status]}</span>}
-      </p>
+      {m.data.status !== 'publicerad' && (
+        <p>
+          <span class="chip">{STATUS_LABEL[m.data.status]}</span>
+        </p>
+      )}
     </header>
-
-    <ModuleStage slug={m.id} />
 
     <dl class="facts">
       <div>
         <dt class="eyebrow">Efteråt vet du</dt>
         <dd>{m.data.goal}</dd>
       </div>
-      <div>
-        <dt class="eyebrow">Du provar själv</dt>
-        <dd>{m.data.interactive}</dd>
-      </div>
+      {!describesInteractive && (
+        <div>
+          <dt class="eyebrow">Du provar själv</dt>
+          <dd>{m.data.interactive}</dd>
+        </div>
+      )}
     </dl>
+
+    <ModuleStage slug={m.id} />
 
     {games.length > 0 && (
       <p class="play">
@@ -96,11 +103,6 @@ const games = (await getCollection('games')).filter((g) => g.data.module === m.i
   .lead {
     font-size: var(--step-1);
     color: var(--dim);
-  }
-  .chips {
-    display: flex;
-    gap: 0.4rem;
-    flex-wrap: wrap;
   }
   .facts {
     display: grid;

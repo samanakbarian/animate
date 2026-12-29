@@ -46,6 +46,8 @@ export function mountModulePlayer(
     </div>
     <div class="nsm-bar">
       <button type="button" class="nsm-play" aria-label="Spela">▶</button>
+      <button type="button" class="nsm-prev" aria-label="Föregående kapitel">‹</button>
+      <button type="button" class="nsm-next" aria-label="Nästa kapitel">›</button>
       <span class="nsm-time">0:00 / ${fmtTime(def.duration)}</span>
       <div class="nsm-scrub">
         <input type="range" min="0" max="${def.duration}" step="0.01" value="0" aria-label="Tid i filmen" />
@@ -117,6 +119,8 @@ export function mountModulePlayer(
     sound.unlock();
     ctl.toggle();
   });
+  q<HTMLButtonElement>('.nsm-prev').addEventListener('click', () => ctl.skipChapter(-1));
+  q<HTMLButtonElement>('.nsm-next').addEventListener('click', () => ctl.skipChapter(1));
   soundBtn.addEventListener('click', () => {
     sound.setEnabled(!sound.enabled);
     showSound();
@@ -127,11 +131,13 @@ export function mountModulePlayer(
       ctl.setParam(s.dataset.param!, Number(s.value));
       emit('interact');
     });
-  q<HTMLButtonElement>('.nsm-resume').addEventListener('click', () => {
+  const resumeBtn = q<HTMLButtonElement>('.nsm-resume');
+  resumeBtn.addEventListener('click', () => {
     sound.unlock();
     ctl.play();
   });
-  q<HTMLButtonElement>('.nsm-reset').addEventListener('click', () => ctl.resetParams());
+  const resetBtn = q<HTMLButtonElement>('.nsm-reset');
+  resetBtn.addEventListener('click', () => ctl.resetParams());
   const onKey = (e: KeyboardEvent) => {
     if (!root.contains(document.activeElement) || (document.activeElement as HTMLElement)?.dataset?.param) return;
     if (e.key === ' ' || e.key === 'k') {
@@ -162,17 +168,20 @@ export function mountModulePlayer(
     scene.render(t, params, mode);
     sound.update(t, ctl.isPlaying && mode === 'film');
 
-    // berättartext
+    // berättartext: skrivs fram när filmen spelas, visas hel när den står still
     const ci = chapterIndexAt(def.chapters, t);
     const ch = def.chapters[ci];
     const title = mode === 'explore' ? 'Utforska' : ch.title;
-    const text = mode === 'explore' ? def.exploreCaption : typed(ch.caption, ch.start, t);
+    const text = mode === 'explore' ? def.exploreCaption : ctl.isPlaying ? typed(ch.caption, ch.start, t) : ch.caption;
     if (chapterEl.textContent !== title) chapterEl.textContent = title;
     if (text !== lastText) textEl.textContent = lastText = text;
     const full = mode === 'explore' ? `Utforska. ${def.exploreCaption}` : `${ch.title}. ${ch.caption}`;
-    if (full !== srKey && (ctl.isPlaying || mode === 'explore')) srEl.textContent = srKey = full;
+    if (full !== srKey && (ctl.isPlaying || mode === 'explore' || t > 0)) srEl.textContent = srKey = full;
     if (ctl.isPlaying) emit('start');
     if (mode === 'film' && t >= def.duration - 0.05) emit('end');
+
+    // knapparna under reglagen gäller bara när besökaren styr
+    resumeBtn.hidden = resetBtn.hidden = mode !== 'explore';
 
     // uppspelningsrad
     const playing = ctl.isPlaying;

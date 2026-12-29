@@ -1,0 +1,35 @@
+---
+// Visas av Netlify för adresser som inte finns (dist/404.html).
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Sidan finns inte" description="Adressen leder ingenstans.">
+  <div class="wrap page prose">
+    <h1>Sidan finns inte</h1>
+    <p>Länken kan vara gammal eller felstavad. Härifrån hittar du vidare:</p>
+    <ul>
+      <li>
+        <a href="/lar/forsta-ai">Lärvägen för dig som är ny</a>
+      </li>
+      <li>
+        <a href="/moduler">Alla moduler</a>
+      </li>
+      <li>
+        <a href="/spel">Alla spel</a>
+      </li>
+      <li>
+        <a href="/ordlista">Ordlistan</a>
+      </li>
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .page {
+    padding-block: 4rem;
+  }
+  li a {
+    display: inline-block;
+    padding-block: 0.35rem;
+  }
+</style>

@@ -2,8 +2,8 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ModuleCard from '../../components/ModuleCard.astro';
-import { STAGE_LABEL } from '../../lib/site';
-import { STAGES } from '../../content.config';
+import { THEME_LABEL } from '../../lib/site';
+import { THEMES } from '../../content.config';
 
 const modules = (await getCollection('modules')).sort((a, b) => a.data.order - b.data.order);
 ---
@@ -21,12 +21,12 @@ const modules = (await getCollection('modules')).sort((a, b) => a.data.order - b
         Ny här? <a href="/lar/forsta-ai">Gå lärvägen ”Förstå hur AI fungerar på 20 minuter”</a>, så väljer vi ordningen åt dig.
       </p>
     </header>
-    {STAGES.map((stage) => (
-      <section aria-label={STAGE_LABEL[stage]}>
-        <h2 class="stage">{STAGE_LABEL[stage]}</h2>
+    {THEMES.map((theme) => (
+      <section aria-label={THEME_LABEL[theme]}>
+        <h2 class="stage">{THEME_LABEL[theme]}</h2>
         <div class="grid">
           {modules
-            .filter((m) => m.data.stage === stage)
+            .filter((m) => m.data.theme === theme)
             .map((m) => (
               <ModuleCard module={m} />
             ))}

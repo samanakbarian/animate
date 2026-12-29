@@ -5,11 +5,13 @@ summary: 'Hur frågan du ställer formar svaret, och varför du alltid ska läsa
 goal: 'Vad en bra fråga (prompt) innehåller, varför en vag fråga ger ett vagt eller påhittat svar, och vad du alltid måste kontrollera.'
 interactive: 'Bygg en fråga del för del och se hur svaret ändras. Det som modellen hittar på markeras.'
 stage: mvp
+theme: grunder
 status: publicerad
 quiz:
   - kind: 'förståelse'
     see: 'att-prata-med-ai#uppgift'
     q: 'Varför hittar modellen ibland på detaljer, som en feber du aldrig haft?'
+    daily: false
     right: 'Den fyller luckor i frågan med det som brukar stå i liknande texter'
     why: 'Modellen gissar det troligaste. Saknas uppgifter blir gissningen allmän eller påhittad.'
     wrong:
@@ -65,6 +67,6 @@ Ta med eller ta bort delar av frågan och se hur mejlet ändras.
 
 ## Vad vi förenklar här
 
-- Svaren i modulen är förskrivna för att visa idén. En riktig modell svarar olika varje gång och kan göra andra misstag.
+- Svaren i modulen är skrivna i förväg. En riktig modell svarar olika varje gång och kan göra andra misstag.
 - Det finns inga magiska ord. Det som hjälper är att vara tydlig, ge sammanhang och säga vad du vill ha.
 - Skriv aldrig in känsliga uppgifter om dig själv eller andra i en AI-tjänst utan att veta vart de tar vägen.

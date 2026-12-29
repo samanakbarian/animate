@@ -5,6 +5,7 @@ summary: 'Hur ett nätverk blir bättre genom att mäta sina fel och ändra vikt
 goal: 'Fel, lutning och upprepning. Varför träning liknar att gå nedför i dimma.'
 interactive: 'En boll som rullar nedför ett fellandskap. Du väljer startpunkt och steglängd.'
 stage: v2
+theme: bild
 status: publicerad
 quiz:
   - kind: 'förståelse'

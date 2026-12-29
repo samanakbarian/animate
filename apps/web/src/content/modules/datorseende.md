@@ -5,6 +5,7 @@ summary: 'För en dator är en bild bara tal. Små filter hittar kanter, kantern
 goal: 'Hur en dator hittar kanter och former i en bild med filter, hur det blir till ett svar, och varför modellen kan vara säker och ändå ha fel.'
 interactive: 'Välj bild och filter, se var filtret svarar, och lägg till brus tills modellen svarar fel.'
 stage: senare
+theme: bild
 status: publicerad
 quiz:
   - kind: 'förståelse'
@@ -31,7 +32,7 @@ quiz:
     see: 'seende#brus'
     q: 'En kamera på en fabrik ska hitta trasiga delar. På natten blir bilderna brusiga, och modellen säger ofta ”hel” med 95 % säkerhet. Vad är klokast?'
     right: 'Testa modellen på brusiga nattbilder och träna den på sådana, och lita inte blint på säkerheten'
-    why: 'Säkerheten säger hur lika bilden är det modellen sett, inte om den har rätt.'
+    why: 'Säkerheten säger hur lik bilden är det modellen sett, inte om den har rätt.'
     wrong:
       - text: 'Lita på svaret, 95 % är väldigt säkert'
         why: 'En modell kan vara säker och ändå ha fel, särskilt på bilder som skiljer sig från träningen.'

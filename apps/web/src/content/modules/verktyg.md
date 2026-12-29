@@ -1,10 +1,11 @@
 ---
 title: Verktyg
-order: 16
+order: 9
 summary: 'En språkmodell kan inte räkna exakt eller se dagens väder. Men den kan be programmet runt sig att köra ett verktyg.'
 goal: 'Hur en språkmodell använder verktyg: den skriver ett anrop, programmet kör verktyget, och modellen svarar med resultatet.'
 interactive: 'Välj fråga och vilka verktyg modellen får, och stega igenom anrop, resultat och svar.'
 stage: senare
+theme: agenter
 status: publicerad
 quiz:
   - kind: 'förståelse'

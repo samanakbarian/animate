@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { ModuleDefinition } from '@nastasteg/engine/module/types';
 import { INTERACTIVE_MODULES } from './interactive';
-import { type QuizQuestion, orderedOptions, parseSee } from './quiz';
+import { type QuizQuestion, orderedOptions, parseSee, parseSeekHash, seekHash } from './quiz';
 
 const files = import.meta.glob<string>('../content/modules/*.md', { query: '?raw', import: 'default', eager: true });
 /** Plockar ut `see`-raderna ur frontmattern (räcker för att kontrollera länkarna). */
@@ -52,5 +52,14 @@ describe('quiz', () => {
         ).toBe(true);
       }
     }
+  });
+});
+
+describe('ankare till kapitel', () => {
+  it('går att läsa tillbaka, och vanliga ankare ger null', () => {
+    expect(seekHash('agenten#hinder')).toBe('del-agenten:hinder');
+    expect(parseSeekHash('#del-agenten:hinder')).toBe('agenten#hinder');
+    expect(parseSeekHash('#del-agenten')).toBeNull();
+    expect(parseSeekHash('')).toBeNull();
   });
 });

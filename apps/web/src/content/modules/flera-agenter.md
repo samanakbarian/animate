@@ -1,10 +1,11 @@
 ---
 title: Flera agenter
-order: 9
+order: 16
 summary: 'När flera agenter delar upp arbetet, och var människan kommer in.'
 goal: 'Hur arbete fördelas mellan agenter och vad ”människa i loopen” betyder.'
 interactive: 'Slå av och på mänsklig granskning och se vad som händer med resultatet.'
 stage: senare
+theme: agenter
 status: publicerad
 filmChapter: today
 quiz:

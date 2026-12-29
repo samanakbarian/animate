@@ -5,6 +5,7 @@ summary: 'En språkmodell som får ett mål och verktyg, och jobbar på tills m�
 goal: 'Vad som skiljer en agent från en chatt: mål, verktyg och en loop.'
 interactive: 'Följ en agent som bokar ett möte. Låt rummet vara upptaget eller kräv att en människa godkänner.'
 stage: mvp
+theme: grunder
 status: publicerad
 filmChapter: today
 quiz:

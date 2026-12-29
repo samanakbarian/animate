@@ -2,7 +2,7 @@
 // Klockan injiceras så att logiken går att testa deterministiskt.
 
 import { clamp } from '../core/math';
-import { clampParam, evaluateParams } from './params';
+import { chapterIndexAt, clampParam, evaluateParams } from './params';
 import type { Mode, ModuleDefinition, Params } from './types';
 
 export class ModuleController {
@@ -53,6 +53,15 @@ export class ModuleController {
     this.pausedAt = tt;
     this.startClock = this.clock() - tt;
     if (this.currentMode === 'explore') this.currentMode = 'film';
+  }
+
+  /** Hoppa ett kapitel framåt eller bakåt. Spelar filmen fortsätter den från det nya kapitlet. */
+  skipChapter(dir: 1 | -1) {
+    const starts = this.def.chapters.map((c) => c.start);
+    const i = chapterIndexAt(this.def.chapters, this.time);
+    // Bakåt går först till kapitlets början, och till förra kapitlet om man redan är där.
+    const back = this.time - starts[i] > 2 ? starts[i] : starts[Math.max(0, i - 1)];
+    this.seek(dir === 1 ? (starts[i + 1] ?? this.def.duration) : back);
   }
 
   /** Pausa och låt besökaren ta över – reglagen startar där filmen var. */

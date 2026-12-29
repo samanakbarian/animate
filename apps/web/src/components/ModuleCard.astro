@@ -1,16 +1,20 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { INTERACTIVE_MODULES } from '../lib/interactive';
 import { STATUS_LABEL, moduleColor } from '../lib/site';
 
 interface Props {
   module: CollectionEntry<'modules'>;
 }
 const { module: m } = Astro.props;
+const load = INTERACTIVE_MODULES[m.id];
+const seconds = load ? (await load()).parts.reduce((sum, p) => sum + p.duration, 0) : 0;
+const minutes = Math.ceil(seconds / 60);
 const color = moduleColor(m.data.order);
 ---
 
 <a class="card" href={`/moduler/${m.id}`} style={`--c: ${color}`}>
-  <span class="num">nr {m.data.order}</span>
+  {seconds > 0 && <span class="num">{minutes} min film</span>}
   <h3>{m.data.title}</h3>
   <p>{m.data.summary}</p>
   {m.data.status !== 'publicerad' && <span class="chip">{STATUS_LABEL[m.data.status]}</span>}

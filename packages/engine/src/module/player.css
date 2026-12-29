@@ -41,8 +41,8 @@
   text-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
 }
 .ns-module .nsm-chapter {
-  font: 400 0.72rem / 1.4 var(--m-mono);
-  letter-spacing: 0.16em;
+  font: 400 0.8rem / 1.4 var(--m-mono);
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--m-dim);
 }
@@ -91,6 +91,15 @@
 }
 .ns-module .nsm-play {
   min-width: 2.6rem;
+}
+.ns-module .nsm-prev,
+.ns-module .nsm-next {
+  min-width: 2.4rem;
+  font-size: 1.1rem;
+  line-height: 0.7;
+}
+.ns-module [hidden] {
+  display: none;
 }
 .ns-module .nsm-time {
   font-variant-numeric: tabular-nums;
@@ -183,11 +192,35 @@
   .ns-module .nsm-stage {
     aspect-ratio: 4 / 5;
   }
+  /* Texten blir ofta tre rader här. En mörk platta skiljer den från grafiken bakom. */
+  .ns-module .nsm-caption {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-width: none;
+    padding: 0.5rem 4% 0.9rem;
+    background: rgba(5, 7, 9, 0.9);
+  }
   .ns-module .nsm-text {
-    font-size: 0.92rem;
+    font-size: 0.95rem;
   }
   .ns-module .nsm-mode {
     display: none;
+  }
+  /* Tidslinjen får en egen rad, annars blir den för kort för att träffa. */
+  .ns-module .nsm-bar {
+    flex-wrap: wrap;
+    gap: 0.5rem 0.6rem;
+  }
+  .ns-module .nsm-bar button {
+    min-height: 40px;
+  }
+  .ns-module .nsm-scrub {
+    order: -1;
+    flex: 1 0 100%;
+  }
+  .ns-module .nsm-sound {
+    margin-left: auto;
   }
 }
 

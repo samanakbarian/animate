@@ -26,24 +26,28 @@ const interactive = hasInteractive(slug);
   import { type ModulePlayerHandle, mountModulePlayer } from '@nastasteg/engine/module/player';
   import type { ModuleDefinition } from '@nastasteg/engine/module/types';
   import { track } from '../lib/track';
+  import { parseSee, parseSeekHash } from '../lib/quiz';
   import { exploredKey } from '../lib/progress';
 
   // Länkar med data-seek="<del-id>#<kapitel-id>" (t.ex. från quizet) hoppar till kapitlet.
   const players = new Map<string, { def: ModuleDefinition; handle: ModulePlayerHandle; section: HTMLElement }>();
   document.addEventListener('click', (e) => {
     const a = (e.target as Element | null)?.closest<HTMLElement>('[data-seek]');
-    if (!a) return;
-    const [part, chapter] = (a.dataset.seek ?? '').split('#');
+    if (a && seekTo(a.dataset.seek ?? '')) e.preventDefault();
+  });
+
+  function seekTo(see: string): boolean {
+    const { part, chapter } = parseSee(see);
     const p = players.get(part);
     const ch = p?.def.chapters.find((c) => c.id === chapter);
-    if (!p || !ch) return;
-    e.preventDefault();
+    if (!p || !ch) return false;
     p.handle.controller.seek(ch.start);
     p.handle.controller.pause();
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     p.section.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     p.section.querySelector<HTMLElement>('.nsm-play')?.focus({ preventScroll: true });
-  });
+    return true;
+  }
 
   for (const host of document.querySelectorAll<HTMLElement>('[data-module]')) {
     const load = INTERACTIVE_MODULES[host.dataset.module ?? ''];
@@ -75,6 +79,9 @@ const interactive = hasInteractive(slug);
           });
           players.set(def.id, { def, handle, section });
         }
+        // Länk från testet i en lärväg: /moduler/<slug>#del-<del>:<kapitel>
+        const see = parseSeekHash(location.hash);
+        if (see) seekTo(see);
       })
       .catch((e) => {
         console.error(e);

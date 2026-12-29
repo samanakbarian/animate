@@ -92,4 +92,23 @@ describe('ModuleController', () => {
     expect(ctl.mode).toBe('film');
     expect(ctl.time).toBe(2);
   });
+
+  it('hoppar mellan kapitel utan att ändra om filmen spelar', () => {
+    const ctl = new ModuleController(def, () => 0);
+    ctl.skipChapter(1);
+    expect(ctl.time).toBe(def.chapters[1].start);
+    expect(ctl.isPlaying).toBe(false);
+    ctl.skipChapter(-1);
+    expect(ctl.time).toBe(0);
+    ctl.seek(def.chapters[1].start + 3);
+    ctl.skipChapter(-1);
+    expect(ctl.time).toBe(def.chapters[1].start);
+    ctl.seek(def.chapters.at(-1)!.start);
+    ctl.skipChapter(1);
+    expect(ctl.time).toBe(def.duration);
+    ctl.seek(0);
+    ctl.play();
+    ctl.skipChapter(1);
+    expect(ctl.isPlaying).toBe(true);
+  });
 });

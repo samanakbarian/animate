@@ -5,6 +5,7 @@ summary: 'Varför det hjälper att räkna i steg innan man svarar.'
 goal: 'Att mellansteg och kontroller ger fler rätta svar på svåra uppgifter, och vad det kostar.'
 interactive: 'Ge modellen fler eller färre tankesteg och se hur ofta den svarar rätt.'
 stage: v2
+theme: sprak
 status: publicerad
 filmChapter: reasoning
 quiz:
