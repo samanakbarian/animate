@@ -1,0 +1,19 @@
+{
+  "name": "@nastasteg/film-ingen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "INGEN – människorna finns bara så länge man ser dem. Arkivfilm 1949–1962, stående 9:16, utan ord.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "arkiv": "node ../../tools/render/arkiv.mjs --film ingen",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@nastasteg/lumen": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}

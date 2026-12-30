@@ -37,6 +37,7 @@ Läs inte hela kodbasen. Gå direkt till filen som kartan nedan pekar på.
 | `packages/film-minne`                | TRAINING DATA (64 s, 9:16): fotoalbum av riktiga hemfilmer, mamman är ny varje gång | TRAINING DATA                            |
 | `packages/film-singularity`          | SINGULARITY (70 s, 9:16): vägen dit berättad med händer i arkivfilm, helt utan ord  | SINGULARITY                              |
 | `packages/film-2027`                 | 2027 (70 s, 9:16): nöjesfält 1940, en cell som delar sig och riktig AI, utan ord    | 2027                                     |
+| `packages/film-ingen`                | INGEN (78 s, 9:16): människorna löses upp men rummen står kvar, utan ord            | INGEN                                    |
 | `packages/module-<slug>`             | En förklarmodul: manus (`timeline.ts`) + scen (`scene.ts`), se ADR 0004             | en moduls film eller interaktion         |
 | `apps/web/src/lib/interactive.ts`    | Register: vilka moduler som har film + reglage                                      | ny modul ska synas på sajten             |
 | `packages/game-<slug>`               | Ett lärspel (`game: GameDefinition`), se ADR 0007                                   | ett spel                                 |

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "bord",
+    "src": "bord.mp4",
+    "ss": 0,
+    "t": 9.02,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/castaoca_000131 (public domain enligt sidan)",
+    "utdrag": "11–20 s i källan, tid gånger 1. Släkten runt ett dukat bord i en trädgård."
+  },
+  {
+    "id": "flicka",
+    "src": "flicka.mp4",
+    "ss": 0,
+    "t": 3.02,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/castaoca_000131 (public domain enligt sidan)",
+    "utdrag": "50.6–52.2 s i källan, tid gånger 1.9. Någon skrattar i solen."
+  },
+  {
+    "id": "bla",
+    "src": "bla.mp4",
+    "ss": 0,
+    "t": 5.56,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/castaoca_000131 (public domain enligt sidan)",
+    "utdrag": "75–80 s i källan, tid gånger 1.1. En kvinna ser in i kameran och ler."
+  },
+  {
+    "id": "hall",
+    "src": "hall.mp4",
+    "ss": 0,
+    "t": 6.06,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "120.5–126.5 s i källan, tid gånger 1. Familjen samlad i hallen."
+  },
+  {
+    "id": "gar",
+    "src": "gar.mp4",
+    "ss": 0,
+    "t": 17.56,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "196.5–214.0 s i källan, tid gånger 1. En efter en går de ut, tills en är kvar."
+  },
+  {
+    "id": "stol",
+    "src": "stol.mp4",
+    "ss": 0,
+    "t": 6.64,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "594–600 s i källan, tid gånger 1.1. Han sitter ensam bredvid telefonen."
+  },
+  {
+    "id": "pojke",
+    "src": "pojke.mp4",
+    "ss": 0,
+    "t": 6.68,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "682.5–687.1 s i källan, tid gånger 1.1. En pojke löses upp. Krukan står kvar."
+  },
+  {
+    "id": "soffa",
+    "src": "soffa.mp4",
+    "ss": 0,
+    "t": 8.18,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "713.5–719.45 s i källan, tid gånger 1.1. En man löses upp. Soffan står kvar."
+  },
+  {
+    "id": "syster",
+    "src": "syster.mp4",
+    "ss": 0,
+    "t": 6.77,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "727–731.7 s i källan, tid gånger 1.1. En kvinna löses upp. Tavlorna hänger kvar."
+  },
+  {
+    "id": "ansikte",
+    "src": "ansikte.mp4",
+    "ss": 0,
+    "t": 5.56,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "742.8–747.4 s i källan, tid gånger 1.2. Han ser det hända."
+  },
+  {
+    "id": "tomhall",
+    "src": "tomhall.mp4",
+    "ss": 0,
+    "t": 4.43,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/Friendsh1949 (public domain enligt sidan)",
+    "utdrag": "269.9–271.4 s i källan, tid gånger 3. Hallen, tom."
+  },
+  {
+    "id": "dorr",
+    "src": "dorr.mp4",
+    "ss": 0,
+    "t": 11.56,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CarnivalofSouls (public domain enligt sidan)",
+    "utdrag": "2919–2930.5 s i källan, tid gånger 1. En gestalt i en dörröppning går in i mörkret."
+  },
+  {
+    "id": "sal",
+    "src": "sal.mp4",
+    "ss": 0,
+    "t": 5.52,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CarnivalofSouls (public domain enligt sidan)",
+    "utdrag": "2961.3–2965.5 s i källan, tid gånger 1.3. Ett övergivet nöjespalats."
+  },
+  {
+    "id": "torg",
+    "src": "torg.mp4",
+    "ss": 0,
+    "t": 9.06,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CarnivalofSouls (public domain enligt sidan)",
+    "utdrag": "4291.5–4300.5 s i källan, tid gånger 1. En ensam människa under hundratals lampor."
+  },
+  {
+    "id": "flod",
+    "src": "flod.mp4",
+    "ss": 0,
+    "t": 4.64,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CarnivalofSouls (public domain enligt sidan)",
+    "utdrag": "330.66–331.56 s i källan, tid gånger 5.4. En ensam gestalt vid en stilla flod."
+  },
+  {
+    "id": "slatt",
+    "src": "slatt.mp4",
+    "ss": 0,
+    "t": 9.52,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CarnivalofSouls (public domain enligt sidan)",
+    "utdrag": "4632.5–4642.0 s i källan, tid gånger 1. En ödslig slätt med rester av en brygga."
+  },
+  {
+    "id": "fonster",
+    "src": "fonster.mp4",
+    "ss": 0,
+    "t": 5.22,
+    "cx": 0.5,
+    "hel": true,
+    "kalla": "https://archive.org/details/CarnivalofSouls (public domain enligt sidan)",
+    "utdrag": "3792.6–3797.8 s i källan, tid gånger 1. Ett enda litet fönster i allt det svarta."
+  },
+  {
+    "id": "jorden",
+    "src": "jorden.mp4",
+    "ss": 4.55,
+    "t": 5.55,
+    "cx": 0.5,
+    "kalla": "APOLLO 16MM ONBOARD SELECT VIEWS (short), NASA, https://archive.org/details/APOLLO_16MM_ONBOARD_SELECT_VIEWS_short – allmän egendom (NASA).",
+    "utdrag": "4,55–10,1 s: bara jorden. Före ligger en skymt av rymdskeppet, och efter cirka 10,3 s klipper källan till månen."
+  }
+]
