@@ -71,4 +71,61 @@ vec3 scene(vec2 uv, vec2 p) {
 }`,
 };
 
-export const SCENES: Record<string, SceneDef> = { arkiv, efterbild };
+/**
+ * Ansiktet smälter: allt är vanlig film, men ögon, näsa och mun flyter ut tills man bara nästan känner igen personen. uP: x = mitt i källan,
+ * y = ansiktets halva höjd (del av bildhöjden), z och w = ansiktets mitt på skärmen.
+ */
+const ansiktslos: SceneDef = {
+  frag: /* glsl */ `
+vec3 scene(vec2 uv, vec2 p) {
+  float w = uAspect / (uTex0Size.x / uTex0Size.y);
+  vec2 d = (uv - uP.zw) * vec2(uAspect, 1.0) / (uP.y * vec2(0.78, 1.0));
+  float g = smoothstep(0.7, 3.2, uT) * smoothstep(1.25, 0.7, length(d));
+  float r = 0.002 + uP.y * 0.46 * g;
+  vec3 c = vec3(0.0);
+  float vikt = 0.0;
+  for (int i = 0; i < 96; i++) {
+    float f = float(i) + 0.5;
+    float a = f * 2.39996;
+    vec2 u = uv + vec2(cos(a) / uAspect, sin(a)) * sqrt(f / 96.0) * r;
+    vec3 s = texture(uTex0, clamp(vec2(uP.x + (u.x - 0.5) * w, u.y), 0.002, 0.998)).rgb;
+    // Huden väger lite tyngre än ögon och mun, så att dragen bleknar men huvudets skuggor finns kvar.
+    float k = mix(1.0, 0.4 + 0.6 * smoothstep(0.3, 0.7, s.g), g) * exp(-2.2 * f / 96.0);
+    c += s * k;
+    vikt += k;
+  }
+  c = max(c / vikt - 0.045, 0.0) * 1.06;
+  // Ljuset sjunker medan hon står kvar.
+  return pow(c, vec3(2.05)) * 1.45 * (1.0 - 0.72 * smoothstep(2.2, 4.8, uT));
+}`,
+};
+
+/** Hela rummet krymper bort i mörkret tills det är en prick, där jorden sedan tänds. uP: x = mitt i källan, w = ljus. */
+const krymp: SceneDef = {
+  frag: /* glsl */ `
+vec3 scene(vec2 uv, vec2 p) {
+  float w = uAspect / (uTex0Size.x / uTex0Size.y);
+  float s = mix(1.0, 0.045, pow(smoothstep(0.8, 6.2, uT), 0.75));
+  // Pricken hamnar där jorden sedan tänds.
+  vec2 u = (uv - mix(vec2(0.305, 0.55), vec2(0.5), s)) / s;
+  vec2 q = vec2(uP.x + u.x * w, 0.5 + u.y);
+  float rund = smoothstep(0.5, 0.18, length(u * vec2(uAspect * 1.3, 1.0)));
+  float hel = 1.0 - smoothstep(0.0, 1.0, uT);
+  vec3 c = texture(uTex0, clamp(q, 0.002, 0.998)).rgb;
+  c = pow(max(c - 0.045, 0.0) * 1.06, vec3(2.05)) * 1.55 * uP.w;
+  float inne = step(0.0, q.x) * step(q.x, 1.0) * step(0.0, q.y) * step(q.y, 1.0);
+  return c * inne * max(rund, hel);
+}`,
+};
+
+const jorden: SceneDef = {
+  frag: /* glsl */ `
+vec3 scene(vec2 uv, vec2 p) {
+  vec2 q = (uv - 0.5) / (1.0 + 0.006 * uT) + 0.5;
+  vec3 c = texture(uTex0, clamp(q, 0.002, 0.998)).rgb;
+  c = pow(max(c - 0.05, 0.0) * 1.15, vec3(1.35)) * 1.5;
+  return c * smoothstep(0.2, 2.6, uT);
+}`,
+};
+
+export const SCENES: Record<string, SceneDef> = { arkiv, efterbild, ansiktslos, krymp, jorden };

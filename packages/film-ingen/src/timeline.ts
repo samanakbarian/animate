@@ -1,6 +1,7 @@
 // INGEN – klipplista. Stående 9:16, 24 bilder/s. Inga ord.
 // Människorna finns bara så länge man ser dem. En familj går, vinkar, och löses upp en efter en. Han försöker minnas dem,
-// men varje efterbild glöms fortare än den förra. Sedan är de hemma igen: de var bara borta en stund. Och så vinkar de.
+// men varje efterbild glöms fortare än den förra. Mamman ser ut att vara
+// tillbaka, men ansiktet smälter bort. Till sist är han själv borta, och rummet krymper till en prick: jorden.
 
 import type { Shot } from '@nastasteg/lumen/reel';
 import type { Look } from '@nastasteg/lumen/film';
@@ -11,7 +12,9 @@ export const COUNT: Record<string, number> = {
   flicka: 70,
   gar: 419,
   hall: 143,
-  hem: 227,
+  ansikte: 131,
+  ensam: 194,
+  jorden: 133,
   mamma: 163,
   pojke: 158,
   soffa: 194,
@@ -28,6 +31,9 @@ interface Take {
   fade?: number;
   /** Visas som efterbild i mörkret i stället för som film: [mitt x, ljus, glömt, glöms per sekund]. */
   after?: Cam;
+  /** Egen scen med egna parametrar, se scenes.ts. */
+  scene?: string;
+  params?: Cam;
 }
 
 /** Utsnitt per klipp: [mitt x, mitt y, zoom, ljus]. Zoom under 1 visar mer; kanterna går då ut i svart. */
@@ -40,7 +46,8 @@ export const CAM: Record<string, Cam> = {
   pojke: [0.52, 0.5, 1, 1.15],
   soffa: [0.48, 0.5, 1, 0.95],
   syster: [0.52, 0.5, 1, 1.1],
-  hem: [0.52, 0.5, 0.9, 1.15],
+  ansikte: [0.44, 0.5, 1, 0.8],
+  jorden: [0.5, 0.5, 1, 1],
 };
 
 const TAKES: Take[] = [
@@ -60,10 +67,14 @@ const TAKES: Take[] = [
   { id: 'pojke', d: 3.6, fade: 0.8, after: [0.52, 1.3, 0.04, 0.17] },
   { id: 'mamma', d: 4, from: 65, fade: 0.8, after: [0.56, 1, 0.26, 0.14] },
   { id: 'bord', d: 4, from: 20, fade: 0.9, after: [0.5, 2.1, 0.02, 0.24] },
-  // Dörren öppnas. De hade bara varit borta en stund.
-  { id: 'hem', d: 6.2, from: 34 },
-  // Och nästa gång
-  { id: 'gar', d: 4, from: 256, speed: 1 },
+  // Är hon tillbaka? Nej.
+  { id: 'mamma', d: 4.8, speed: 0.5, scene: 'ansiktslos', params: [0.56, 0.25, 0.6, 0.58] },
+  { id: 'pojke', d: 3.8, speed: 0.5, scene: 'ansiktslos', params: [0.52, 0.125, 0.52, 0.67] },
+  // Ingen ser honom, så han slutar också finnas
+  { id: 'ansikte', d: 2.4, from: 24 },
+  { id: 'ansikte', d: 3.2, from: 48, fade: 0.8, after: [0.44, 1.15, 0.05, 0.2] },
+  { id: 'ensam', d: 6.6, fade: 0.8, scene: 'krymp', params: [0.62, 0, 0, 1.2] },
+  { id: 'jorden', d: 8.6, speed: 0.6, fade: 0.6 },
 ];
 
 export interface Cue extends Take {
@@ -75,25 +86,28 @@ for (const x of TAKES) {
   CUES.push({ ...x, start: before ? before.start + before.d - (x.fade ?? 0) : 0 });
 }
 const LAST = CUES.at(-1)!;
-/** När de är hemma igen, med ett klipp ur mörkret. */
-export const HOME = CUES.find((c) => c.id === 'hem')!.start;
-/** Klipp till svart mitt i avskedet. Sedan börjar filmen om. */
-export const GONE = LAST.start + LAST.d - 0.5;
+/** När mamman ser ut att vara tillbaka, med ett klipp ur mörkret. */
+export const BACK = CUES.find((c) => c.scene === 'ansiktslos')!.start;
 export const DURATION = LAST.start + LAST.d;
 
 export const SHOTS: Shot[] = CUES.map((c, i) => ({
   start: c.start,
   end: c.start + c.d,
-  scene: c.after ? 'efterbild' : 'arkiv',
+  scene: c.scene ?? (c.after ? 'efterbild' : c.id === 'jorden' ? 'jorden' : 'arkiv'),
   fadeIn: c.fade ?? 0,
   fadeOut: CUES[i + 1]?.fade ?? 0,
-  params: c.after ?? CAM[c.id],
+  params: c.params ?? c.after ?? CAM[c.id],
   clip: { dir: `frames/${c.id}`, count: COUNT[c.id], from: c.from ?? 1, speed: c.speed ?? 1 },
 }));
 
+const sstep = (a: number, b: number, x: number) => {
+  const u = Math.min(1, Math.max(0, (x - a) / (b - a)));
+  return u * u * (3 - 2 * u);
+};
+
 export function lookAt(t: number): Partial<Look> {
   return {
-    exposure: t >= GONE ? -12 : 0,
+    exposure: -9 * sstep(DURATION - 2, DURATION - 0.2, t),
     saturation: 0.95,
     warmth: 0.02,
     lift: 0.001,

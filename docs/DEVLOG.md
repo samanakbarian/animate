@@ -9,7 +9,7 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 **Vad**
 
-- Nytt paket `packages/film-ingen` (57 s, utan ord). En familj går, en efter en löses upp, rummen står kvar.
+- Nytt paket `packages/film-ingen` (73 s, utan ord). En familj går, en efter en löses upp, rummen står kvar.
 
 **Varför**
 
@@ -25,7 +25,9 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 - Bara gemenskapen, avskedet och upplösningarna fungerade. Ödsliga platser säger ”ensam”, inte ”bandet försvinner”.
 - Grundaren ville blanda arkiv med eget. Nu: scenen `efterbild`, där familjens egna ansikten består av filmkorn som
-  glöms. Först dragen, sedan formen. Därefter hemkomsten, och nästa avsked. Filmen går runt.
+  glöms. Först dragen, sedan formen.
+- Hemkomsten ströks: grundaren ville ha skräck, ensamhet och jorden på slutet. Ingen tröst.
+- `ansiktslos`: helt utsuddade ansikten ser ut som ägg. Stanna när man nästan känner igen personen.
 - Rita korn i flera lager som är vridna åt olika håll. Ett enda rutnät ser ut som väv.
 
 ## 2026-12-25 – 2027: året före krönet
