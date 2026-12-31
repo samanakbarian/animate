@@ -9,7 +9,7 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 
 **Vad**
 
-- Nytt paket `packages/film-ingen` (78 s, utan ord). En familj går, en efter en löses upp, rummen står kvar.
+- Nytt paket `packages/film-ingen` (57 s, utan ord). En familj går, en efter en löses upp, rummen står kvar.
 
 **Varför**
 
@@ -20,7 +20,13 @@ Nyaste överst. En post per arbetspass. Skriv för nästa agent: **vad**, **varf
 - Upplösningarna är gjorda på riktigt i _Friendship Begins at Home_ (1949). Lägg inte till egna effekter.
 - De tomma rummen är förlängda genom att sista bildrutan fryses (`tpad`). Tomheten måste synas i minst en sekund.
 - archive.org har ofta flera MP4-filer. Den största kan ha lägst upplösning (`_edit.mp4`, 320 × 240). Kolla höjden.
-- Den andra versionen är samma rendering, kapad före `RETURN`.
+
+**Omklippt efter grundarens svar**
+
+- Bara gemenskapen, avskedet och upplösningarna fungerade. Ödsliga platser säger ”ensam”, inte ”bandet försvinner”.
+- Grundaren ville blanda arkiv med eget. Nu: scenen `efterbild`, där familjens egna ansikten består av filmkorn som
+  glöms. Först dragen, sedan formen. Därefter hemkomsten, och nästa avsked. Filmen går runt.
+- Rita korn i flera lager som är vridna åt olika håll. Ett enda rutnät ser ut som väv.
 
 ## 2026-12-25 – 2027: året före krönet
 

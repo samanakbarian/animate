@@ -1,30 +1,21 @@
 // INGEN – klipplista. Stående 9:16, 24 bilder/s. Inga ord.
-// Människorna finns bara så länge man ser dem. Först en familj i färg. Sedan går de ut genom dörren, och en efter en
-// löses de upp medan rummen står kvar. Sist är ingenting kvar, bara jorden. Där vänder filmen: i en enda sekund är alla
-// tillbaka runt bordet, för de fanns där hela tiden.
+// Människorna finns bara så länge man ser dem. En familj går, vinkar, och löses upp en efter en. Han försöker minnas dem,
+// men varje efterbild glöms fortare än den förra. Sedan är de hemma igen: de var bara borta en stund. Och så vinkar de.
 
 import type { Shot } from '@nastasteg/lumen/reel';
 import type { Look } from '@nastasteg/lumen/film';
 
 export const COUNT: Record<string, number> = {
-  ansikte: 131,
   bla: 131,
   bord: 214,
-  dorr: 275,
   flicka: 70,
-  flod: 109,
-  fonster: 123,
   gar: 419,
   hall: 143,
-  jorden: 133,
+  hem: 227,
+  mamma: 163,
   pojke: 158,
-  sal: 130,
-  slatt: 226,
   soffa: 194,
-  stol: 157,
   syster: 160,
-  tomhall: 104,
-  torg: 215,
 };
 
 type Cam = readonly [number, number, number, number];
@@ -35,6 +26,8 @@ interface Take {
   speed?: number;
   /** Övertoning från föregående bild, i sekunder. 0 = klipp. */
   fade?: number;
+  /** Visas som efterbild i mörkret i stället för som film: [mitt x, ljus, glömt, glöms per sekund]. */
+  after?: Cam;
 }
 
 /** Utsnitt per klipp: [mitt x, mitt y, zoom, ljus]. Zoom under 1 visar mer; kanterna går då ut i svart. */
@@ -44,46 +37,33 @@ export const CAM: Record<string, Cam> = {
   bla: [0.6, 0.5, 1, 0.6],
   hall: [0.45, 0.5, 0.8, 0.95],
   gar: [0.52, 0.5, 0.8, 0.95],
-  stol: [0.52, 0.5, 1, 0.8],
   pojke: [0.52, 0.5, 1, 1.15],
-  ansikte: [0.44, 0.5, 1, 0.8],
   soffa: [0.48, 0.5, 1, 0.95],
   syster: [0.52, 0.5, 1, 1.1],
-  tomhall: [0.55, 0.5, 1, 0.8],
-  dorr: [0.5, 0.5, 1, 0.9],
-  sal: [0.45, 0.5, 0.8, 1],
-  torg: [0.52, 0.5, 0.8, 1.9],
-  flod: [0.5, 0.5, 1, 0.55],
-  slatt: [0.45, 0.5, 0.8, 2.6],
-  fonster: [0.38, 0.5, 1, 1.6],
-  jorden: [0.5, 0.5, 1, 1],
+  hem: [0.52, 0.5, 0.9, 1.15],
 };
 
 const TAKES: Take[] = [
   // De finns
-  { id: 'bord', d: 5, fade: 1.5 },
+  { id: 'bord', d: 4.6, fade: 1.2 },
   { id: 'flicka', d: 2.8, fade: 0.6 },
-  { id: 'bla', d: 4, fade: 0.6 },
-  { id: 'hall', d: 3.4, from: 40, fade: 0.9 },
-  // De går, en helt vanlig dag
-  { id: 'gar', d: 8, from: 120, speed: 1.4, fade: 0.5 },
-  { id: 'stol', d: 3.2, from: 75, fade: 0.5 },
+  { id: 'bla', d: 3.6, fade: 0.6 },
+  { id: 'hall', d: 2.8, from: 40, fade: 0.8 },
+  // De går, en helt vanlig dag, och vinkar
+  { id: 'gar', d: 8.2, from: 130, speed: 1.35, fade: 0.5 },
   // De slutar finnas. Rummen står kvar.
   { id: 'pojke', d: 5.2, from: 30, fade: 0.8 },
   { id: 'soffa', d: 5.2, from: 58, fade: 0.8 },
-  { id: 'ansikte', d: 3.4, from: 30, fade: 0.5 },
-  { id: 'syster', d: 5, from: 34, fade: 0.8 },
-  { id: 'tomhall', d: 3.8, from: 57, speed: 0.5, fade: 0.8 },
-  // Tomheten
-  { id: 'dorr', d: 6.4, from: 110, fade: 0.8 },
-  { id: 'sal', d: 3.2, fade: 0.5 },
-  { id: 'torg', d: 7.4, from: 32, fade: 0.8 },
-  { id: 'flod', d: 4.4, fade: 0.9 },
-  { id: 'slatt', d: 5, from: 90, fade: 1 },
-  { id: 'fonster', d: 3.4, from: 40, fade: 1 },
-  { id: 'jorden', d: 9.4, speed: 0.55 },
-  // De fanns där hela tiden
-  { id: 'bord', d: 1.2, from: 20 },
+  { id: 'syster', d: 5.2, from: 32, fade: 0.8 },
+  // Efterbilderna: han försöker minnas dem. Varje försök är kortare och suddigare.
+  { id: 'mamma', d: 5.6, fade: 1, after: [0.56, 1, 0, 0.08] },
+  { id: 'pojke', d: 3.6, fade: 0.8, after: [0.52, 1.3, 0.04, 0.17] },
+  { id: 'mamma', d: 4, from: 65, fade: 0.8, after: [0.56, 1, 0.26, 0.14] },
+  { id: 'bord', d: 4, from: 20, fade: 0.9, after: [0.5, 2.1, 0.02, 0.24] },
+  // Dörren öppnas. De hade bara varit borta en stund.
+  { id: 'hem', d: 6.2, from: 34 },
+  // Och nästa gång
+  { id: 'gar', d: 4, from: 256, speed: 1 },
 ];
 
 export interface Cue extends Take {
@@ -95,19 +75,19 @@ for (const x of TAKES) {
   CUES.push({ ...x, start: before ? before.start + before.d - (x.fade ?? 0) : 0 });
 }
 const LAST = CUES.at(-1)!;
-/** När alla är tillbaka. Den andra versionen av filmen slutar precis här, i svart. */
-export const RETURN = LAST.start;
-/** När de försvinner igen, med ett klipp. */
-export const GONE = RETURN + 1.1;
-export const DURATION = LAST.start + LAST.d + 0.8;
+/** När de är hemma igen, med ett klipp ur mörkret. */
+export const HOME = CUES.find((c) => c.id === 'hem')!.start;
+/** Klipp till svart mitt i avskedet. Sedan börjar filmen om. */
+export const GONE = LAST.start + LAST.d - 0.5;
+export const DURATION = LAST.start + LAST.d;
 
 export const SHOTS: Shot[] = CUES.map((c, i) => ({
   start: c.start,
-  end: c === LAST ? DURATION : c.start + c.d,
-  scene: c.id === 'jorden' ? 'jorden' : 'arkiv',
+  end: c.start + c.d,
+  scene: c.after ? 'efterbild' : 'arkiv',
   fadeIn: c.fade ?? 0,
   fadeOut: CUES[i + 1]?.fade ?? 0,
-  params: CAM[c.id],
+  params: c.after ?? CAM[c.id],
   clip: { dir: `frames/${c.id}`, count: COUNT[c.id], from: c.from ?? 1, speed: c.speed ?? 1 },
 }));
 

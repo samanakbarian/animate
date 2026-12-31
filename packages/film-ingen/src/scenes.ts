@@ -22,15 +22,53 @@ vec3 scene(vec2 uv, vec2 p) {
 }`,
 };
 
-const jorden: SceneDef = {
+/**
+ * Efterbild: människan finns kvar i mörkret som filmkorn, en stund. uP: x = mitt i källan, y = ljus, z = hur mycket som
+ * redan är glömt (0–1), w = hur mycket mer som glöms per sekund. Först går ansiktet, sedan formen, sedan allt.
+ */
+const efterbild: SceneDef = {
   frag: /* glsl */ `
+float ljus(vec2 q, float r) {
+  // Mjukt medelvärde på en spiral. Större radie: dragen i ansiktet går inte längre att se.
+  float s = 0.0;
+  for (int i = 0; i < 28; i++) {
+    float f = float(i) + 0.5;
+    float a = f * 2.39996;
+    s += dot(texture(uTex0, clamp(q + vec2(cos(a), sin(a) * uTex0Size.x / uTex0Size.y) * sqrt(f / 28.0) * r, 0.002, 0.998)).rgb, vec3(0.3, 0.5, 0.2));
+  }
+  return s / 28.0;
+}
 vec3 scene(vec2 uv, vec2 p) {
-  vec2 q = (uv - 0.5) / (1.0 + 0.006 * uT) + 0.5;
-  vec3 c = texture(uTex0, clamp(q, 0.002, 0.998)).rgb;
-  c = pow(max(c - 0.05, 0.0) * 1.15, vec3(1.35)) * 1.5;
-  // Tänds långsamt och slocknar helt, så att nästa bild kommer ur svart.
-  return c * smoothstep(0.6, 2.8, uT) * (1.0 - smoothstep(6.4, 8.4, uT));
+  float g = clamp(uP.z + uP.w * uT, 0.0, 1.0);
+  float w = uAspect / (uTex0Size.x / uTex0Size.y);
+  // Varje korn sitter på sin plats och driver sedan iväg, uppåt och åt sidan, ju mer som är glömt.
+  vec3 sum = vec3(0.0);
+  for (int lager = 0; lager < 5; lager++) {
+    float l = float(lager);
+    float m = 470.0 - 45.0 * l;
+    // Varje lager är vridet åt sitt håll, annars syns rutnätet som en väv.
+    float a = 0.5 + l * 1.17;
+    mat2 R = mat2(cos(a), sin(a), -sin(a), cos(a));
+    vec2 skarm = vec2((uv.x - 0.5) * uAspect, uv.y - 0.5);
+    vec2 drift = vec2(vnoise(uv * 3.0 + vec2(uT * 0.25, l * 7.0)) - 0.5, vnoise(uv * 3.0 + vec2(l * 3.0 + 9.0, uT * 0.2)) - 0.7) * g * g * (0.1 + 0.05 * l);
+    vec2 cell = R * (skarm + drift) * m;
+    vec2 id = floor(cell);
+    vec2 h = hash22(id + l * 31.0);
+    vec2 mitt = 0.25 + 0.5 * h;
+    vec2 u = ((id + mitt) / m) * R;
+    vec2 q = vec2(uP.x + u.x / uAspect * w, u.y + 0.5);
+    float inne = step(0.0, q.x) * step(q.x, 1.0);
+    float v = ljus(q, 0.004 + 0.085 * smoothstep(0.08, 0.8, g));
+    v = smoothstep(0.34, 0.92, v * uP.y);
+    // Kornet slocknar när glömskan når dess egen gräns.
+    float egen = hash12(id + l * 17.0);
+    float kvar = smoothstep(0.0, 0.15, egen * 0.6 + v * 0.75 - g * 1.3);
+    float prick = smoothstep(0.34, 0.08, length(cell - id - mitt) / (0.6 + 0.9 * h.y));
+    float blink = 0.6 + 0.8 * hash12(id + floor(uT * 12.0));
+    sum += vec3(v * kvar * prick * blink * (0.35 + 1.1 * egen) * inne);
+  }
+  return sum * vec3(1.0, 0.95, 0.87) * 0.85;
 }`,
 };
 
-export const SCENES: Record<string, SceneDef> = { arkiv, jorden };
+export const SCENES: Record<string, SceneDef> = { arkiv, efterbild };
